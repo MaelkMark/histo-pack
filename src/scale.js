@@ -30,19 +30,26 @@ function timelineData() {
 function scaleTicks(left,span,width,yearText) {
   const ticks = [];
   const pad=n=>String(n).padStart(2,'0');
+  // Month and day ticks: 1066.10.14. in Hungarian, 10/14/1066 (14/10/1066 for en-GB) in English.
+  const locale=en && (topic.lang.split('-')[0]==='en'?topic.lang:'en-US');
+  const numeric=(y,m,day)=>{
+    if(!en) return yearText(y)+'.'+pad(m+1)+'.'+(day?pad(day)+'.':'');
+    const format=new Intl.DateTimeFormat(locale,{year:'numeric',month:'2-digit',day:day?'2-digit':undefined});
+    return format.formatToParts(new Date(2000,m,day||1)).map(p=>p.type==='year'?yearText(y):p.value).join('');
+  };
   if(span<.7) {
     for(let y=Math.floor(left);y<=Math.floor(left+span);y++){
       for(let m=0;m<12;m++){
         for(const day of [1,6,11,16,21,26]){
           const t=instant(String(civilYear(y))+'-'+(m+1)+'-'+day);
-          if(t>=left && t<=left+span) ticks.push([t,yearText(y)+'.'+pad(m+1)+'.'+pad(day)+'.']);
+          if(t>=left && t<=left+span) ticks.push([t,numeric(y,m,day)]);
         }
       }
     }
   } else if(span<2) {
     for(let i=Math.ceil(left*12);i<=(left+span)*12;i++){
       const y=Math.floor(i/12), m=i-y*12;
-      ticks.push([i/12,yearText(y)+'.'+pad(m+1)+'.']);
+      ticks.push([i/12,numeric(y,m)]);
     }
   } else {
     const target=span/Math.max(1,width/155);
