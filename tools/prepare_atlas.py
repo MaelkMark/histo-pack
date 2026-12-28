@@ -1,7 +1,6 @@
 """Build a dated, offline CShapes inspection layer. Python 3.10+, standard library."""
 import argparse
 import csv
-from atlas_ids import identify
 from datetime import date
 import hashlib
 import json
@@ -106,6 +105,7 @@ def prepare(config, cache=CACHE, download=False, edition=None, north=None):
     if north is not None:
         scope['bounds'][3]=north
     layer = extract(source_file(source,cache,download),scope)
+    from atlas_ids import identify
     identify(layer,read(config.parent/'crosswalk.json'))
     layer['source'] = source
     notes = config.with_name(config.stem+'-notes.json')

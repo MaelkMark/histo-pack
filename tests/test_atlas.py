@@ -4,7 +4,8 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'tools'))
-from prepare_atlas import ATLAS, CACHE, clip, identify, prepare, read, rings, source_file
+from atlas_ids import identify
+from prepare_atlas import ATLAS, CACHE, clip, prepare, read, rings, source_file
 
 
 def contains(path,x,y):

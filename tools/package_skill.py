@@ -41,25 +41,27 @@ def minify_viewer(viewer):
     return viewer
 
 
-def package(*, lightweight=False):
+def package_files(*, lightweight=False):
     files = ['SKILL.md', 'LICENSE', 'THIRD_PARTY_NOTICES.md', 'dist/viewer.html', 'atlas/source.json', 'templates/schema.json']
     files.extend(f'tools/{name}.py' for name in (
-        'atlas_ids', 'bundle', 'campaign', 'dates', 'exam', 'fetch_images', 'make_atlas',
+        'bundle', 'campaign', 'dates', 'exam', 'fetch_images', 'make_atlas',
         'markup', 'prepare_atlas', 'scale', 'scenes', 'shot', 'validate', 'version', 'workbook'))
     patterns = ['licenses/*.txt', 'templates/*.md']
-    if lightweight:
-        files.extend(('tools/atlas_corrections.py', 'tools/edition.py', 'atlas/crosswalk.json'))
-        patterns.append('atlas/central*.json')
-    else:
+    if not lightweight:
         patterns.extend(f'examples/norman-conquest/**/*.{kind}' for kind in ('md', 'json', 'jpg', 'png'))
     for pattern in patterns:
         files.extend(p.relative_to(ROOT).as_posix() for p in ROOT.glob(pattern))
+    return sorted(files)
+
+
+def package(*, lightweight=False):
+    files = package_files(lightweight=lightweight)
     if lightweight:
         package_lightweight(files)
         return
     archive = ROOT / 'dist/histo-pack.skill'
     with ZipFile(archive, 'w', compression=ZIP_DEFLATED) as out:
-        for name in sorted(files):
+        for name in files:
             out.write(ROOT / name, 'histo-pack/' + name)
     shutil.copyfile(archive, archive.with_suffix('.zip'))
     print(f'{archive} and .zip ({len(files)} files, {archive.stat().st_size:,} bytes each)')
@@ -69,7 +71,7 @@ def package_lightweight(files):
     viewer = minify_viewer((ROOT / 'dist/viewer.html').read_text('utf-8'))
     archive = BytesIO()
     with ZipFile(archive, 'w', compression=ZIP_DEFLATED, compresslevel=9) as out:
-        for name in sorted(files):
+        for name in files:
             path = ROOT / name
             data = path.read_bytes()
             if name == 'dist/viewer.html':
