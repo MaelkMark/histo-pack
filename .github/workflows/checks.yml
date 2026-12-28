@@ -1,0 +1,70 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Cache atlas data
+        uses: actions/cache@v6
+        with:
+          path: |
+            .review/CShapes-2.0.csv
+            .cache
+          key: atlas-${{ hashFiles('atlas/source.json', 'tools/make_atlas.py') }}
+
+      # Also verifies the pinned digest of a cached copy.
+      - name: Prepare atlas data
+        run: |
+          if [ -f .review/CShapes-2.0.csv ]; then
+            python tools/prepare_atlas.py
+          else
+            python tools/prepare_atlas.py --download
+          fi
+
+      - name: Check that the viewer and demo are up to date
+        run: |
+          python tools/bundle.py --build examples/norman-conquest demos/norman-conquest.html
+          if ! git diff --exit-code --stat dist/viewer.html demos/norman-conquest.html; then
+            echo "::error::Run 'python tools/bundle.py --build examples/norman-conquest demos/norman-conquest.html' and commit the result."
+            exit 1
+          fi
+
+      - name: Python tests
+        run: python -m unittest discover -s tests
+
+      - name: Node tests
+        run: node --test tests/*.mjs
+
+      - name: Package
+        run: |
+          python tools/package_skill.py
+          python tools/package_skill.py --lightweight
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release-files
+          path: |
+            dist/histo-pack.skill
+            dist/histo-pack.zip
+            dist/histo-pack-lightweight.zip
+            demos/norman-conquest.html
+          if-no-files-found: error
