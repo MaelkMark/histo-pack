@@ -1,0 +1,211 @@
+{
+  "Bucharest": {"x":26.10626,"y":44.43225,"hu":"Bukarest","en":"Bucharest","alt":"București","geo":683506},
+  "Budapest": {
+    "x": 19.04045,
+    "y": 47.49835,
+    "hu": "Budapest",
+    "en": "Budapest",
+    "alt": "Budapest",
+    "geo": 3054643
+  },
+  "Bratislava": {
+    "x": 17.10674,
+    "y": 48.14816,
+    "hu": "Pozsony",
+    "en": "Bratislava",
+    "alt": "Bratislava",
+    "geo": 3060972
+  },
+  "Cluj-Napoca": {
+    "x": 23.6,
+    "y": 46.76667,
+    "hu": "Kolozsvár",
+    "en": "Cluj-Napoca",
+    "alt": "Cluj-Napoca",
+    "geo": 681290
+  },
+  "Zagreb": {
+    "x": 15.97798,
+    "y": 45.81444,
+    "hu": "Zágráb",
+    "en": "Zagreb",
+    "alt": "Zagreb",
+    "geo": 3186886
+  },
+  "Vienna": {
+    "x": 16.37208,
+    "y": 48.20849,
+    "hu": "Bécs",
+    "en": "Vienna",
+    "alt": "Wien",
+    "geo": 2761369
+  },
+  "Kosice": {
+    "x": 21.25802,
+    "y": 48.71441,
+    "hu": "Kassa",
+    "en": "Košice",
+    "alt": "Košice",
+    "geo": 724443
+  },
+  "Novi Sad": {
+    "x": 19.83694,
+    "y": 45.25167,
+    "hu": "Újvidék",
+    "en": "Novi Sad",
+    "alt": "Novi Sad",
+    "geo": 3194360
+  },
+  "Uzhhorod": {
+    "x": 22.2947,
+    "y": 48.6242,
+    "hu": "Ungvár",
+    "en": "Uzhhorod",
+    "alt": "Uzhhorod",
+    "geo": 690548
+  },
+  "Sopron": {
+    "x": 16.59049,
+    "y": 47.68501,
+    "hu": "Sopron",
+    "en": "Sopron",
+    "alt": "Sopron",
+    "geo": 3045190
+  },
+  "Szeged": {
+    "x": 20.14824,
+    "y": 46.253,
+    "hu": "Szeged",
+    "en": "Szeged",
+    "alt": "Szeged",
+    "geo": 715429
+  },
+  "Gyor": {
+    "x": 17.63512,
+    "y": 47.68333,
+    "hu": "Győr",
+    "en": "Győr",
+    "alt": "Győr",
+    "geo": 3052009
+  },
+  "Oradea": {
+    "x": 21.91833,
+    "y": 47.0458,
+    "hu": "Nagyvárad",
+    "en": "Oradea",
+    "alt": "Oradea",
+    "geo": 671768
+  },
+  "Rijeka": {
+    "x": 14.44241,
+    "y": 45.32673,
+    "hu": "Fiume",
+    "en": "Rijeka",
+    "alt": "Rijeka",
+    "geo": 3191648
+  },
+  "Prague": {
+    "x": 14.42076,
+    "y": 50.08804,
+    "hu": "Prága",
+    "en": "Prague",
+    "alt": "Praha",
+    "geo": 3067696
+  },
+  "Belgrade": {
+    "x": 20.46513,
+    "y": 44.80401,
+    "hu": "Belgrád",
+    "en": "Belgrade",
+    "alt": "Beograd",
+    "geo": 792680
+  },
+  "Miskolc": {
+    "x": 20.77806,
+    "y": 48.10327,
+    "hu": "Miskolc",
+    "en": "Miskolc",
+    "alt": "Miskolc",
+    "geo": 717582
+  },
+  "Presov": {
+    "x": 21.2355,
+    "y": 48.99923,
+    "hu": "Eperjes",
+    "en": "Prešov",
+    "alt": "Prešov",
+    "geo": 723819
+  },
+  "Mukachevo": {
+    "x": 22.718,
+    "y": 48.44248,
+    "hu": "Munkács",
+    "en": "Mukachevo",
+    "alt": "Mukachevo",
+    "geo": 700646
+  },
+  "Pecs": {
+    "x": 18.22814,
+    "y": 46.07617,
+    "hu": "Pécs",
+    "en": "Pécs",
+    "alt": "Pécs",
+    "geo": 3046526
+  },
+  "Debrecen": {
+    "x": 21.62444,
+    "y": 47.53167,
+    "hu": "Debrecen",
+    "en": "Debrecen",
+    "alt": "Debrecen",
+    "geo": 721472
+  },
+  "Subotica": {
+    "x": 19.66667,
+    "y": 46.1,
+    "hu": "Szabadka",
+    "en": "Subotica",
+    "alt": "Subotica",
+    "geo": 3189595
+  },
+  "Targu Mures": {
+    "x": 24.55747,
+    "y": 46.54245,
+    "hu": "Marosvásárhely",
+    "en": "Târgu Mureş",
+    "alt": "Târgu Mureş",
+    "geo": 665004
+  },
+  "Satu Mare": {
+    "x": 22.86255,
+    "y": 47.79926,
+    "hu": "Szatmárnémeti",
+    "en": "Satu Mare",
+    "alt": "Satu Mare",
+    "geo": 667873
+  },
+  "Timisoara": {
+    "x": 21.22571,
+    "y": 45.75372,
+    "hu": "Temesvár",
+    "en": "Timişoara",
+    "alt": "Timişoara",
+    "geo": 665087
+  },
+  "Paris": {
+    "x": 2.3488,
+    "y": 48.85341,
+    "hu": "Párizs",
+    "en": "Paris",
+    "alt": "Paris",
+    "geo": 2988507
+  },
+  "Versailles": {
+    "x": 2.13424,
+    "y": 48.80359,
+    "hu": "Versailles",
+    "en": "Versailles",
+    "alt": "Versailles",
+    "geo": 2969679
+  }
+}

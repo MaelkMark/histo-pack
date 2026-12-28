@@ -1,0 +1,275 @@
+{
+  "dates": [
+    "1914-01-01",
+    "1918-10-27",
+    "1918-10-28",
+    "1918-11-02",
+    "1918-11-05",
+    "1918-11-11",
+    "1918-12-01",
+    "1919-09-10",
+    "1920-06-03",
+    "1920-06-04",
+    "1921-07-25",
+    "1921-07-26",
+    "1929-10-03",
+    "1938-03-12",
+    "1938-03-13",
+    "1938-09-30",
+    "1938-11-01",
+    "1938-11-02",
+    "1939-04-01",
+    "1940-09-30",
+    "1941-12-31"
+  ],
+  "notes": [
+    [
+      "1914-01-01",
+      "1918-11-02",
+      "A Monarchia egy egység. Magyarország belső határa nem látható.",
+      "Austria-Hungary is one unit. No internal Hungarian border is shown."
+    ],
+    [
+      "1918-11-03",
+      "1918-11-10",
+      "Adathiány Prága körül: a sraffozás nem államhatár.",
+      "Missing coverage around Prague: hatching is not a border."
+    ],
+    [
+      "1918-11-11",
+      "1920-06-03",
+      "Az átalakuló határok hiányosak. Ez nem a történelmi Magyarország teljes területe.",
+      "Incomplete transition. This is not the full territory of historical Hungary."
+    ],
+    [
+      "1920-06-04",
+      "1921-07-25",
+      "Trianon: a forrás már az aláíráskor átírja a határt. Hatálybalépés: 1921. július 26.",
+      "Trianon: the source changes borders at signature. Entry into force: 26 July 1921."
+    ],
+    [
+      "1921-07-26",
+      "1938-03-11",
+      "A béke hatályba lépett. A kisebb határkiigazítások hiányozhatnak.",
+      "The treaty is in force. Smaller boundary adjustments may be missing."
+    ],
+    [
+      "1938-03-12",
+      "1938-11-01",
+      "Az Anschluss ellenére Ausztria külön szerepel az adatbázisban.",
+      "The dataset still shows Austria separately despite the Anschluss."
+    ],
+    [
+      "1938-11-02",
+      "1939-02-28",
+      "Az első bécsi döntés megjelenik, az Anschluss nem.",
+      "The First Vienna Award appears; the Anschluss does not."
+    ],
+    [
+      "1939-03-01",
+      "1940-08-29",
+      "A forrás nem követi az 1939. márciusi változásokat Kárpátalján és Csehszlovákiában.",
+      "March 1939 changes are absent. Subcarpathian Rus and Czechoslovakia may be misleading."
+    ],
+    [
+      "1940-08-30",
+      "1941-03-31",
+      "Észak-Erdély átcsatolását a forrás nem mutatja. A magyar határ 1938 óta változatlan.",
+      "Northern Transylvania’s transfer is missing. Hungary’s outline is frozen in 1938."
+    ],
+    [
+      "1941-04-01",
+      "1941-12-31",
+      "Az 1939–1941-es magyar területváltozások hiányoznak. Más országok határai is eltérhetnek.",
+      "Hungary’s 1939–1941 territorial changes are absent, including those in Yugoslavia."
+    ]
+  ],
+  "correctionNotes": {
+  "prague": [
+    "Csehszlovákia: az 1918. október 28-i függetlenségi nyilatkozattól a november 11-i körvonalat használjuk. Ez becslés, nem az akkori végleges határ.",
+    "Czechoslovakia: the 11 November outline is used from the declaration of independence on 28 October 1918. This is an estimate, not a settled border."
+  ],
+  "trianon": [
+    "A forrás 1920. június 4-én változtatja meg a magyar határt. A Magyarországtól Romániához és a délszláv államhoz kerülő területeknél a béke hatálybalépését (1921. július 26.) alkalmazzuk. Ez nem a tényleges birtokbavétel napja. Románia keleti határa külön változik.",
+    "The source changes Hungary’s border on 4 June 1920. For the transfers from Hungary to Romania and the South Slav state we use entry into force (26 July 1921), not the date of actual control. Romania’s eastern border changes independently."
+  ],
+  "anschluss": [
+    "Az Anschluss: a német csapatok 1938. március 12-én vonultak be. A térkép március 13-tól, a bekebelezés kihirdetésétől egyesíti a két ország körvonalát. Ez nem jelenti a bekebelezés jogszerűségének elismerését.",
+    "Anschluss: German troops entered Austria on 12 March 1938. The outlines merge from the proclamation of annexation on 13 March. This does not imply the annexation was lawful."
+  ]
+},
+  "adjustedNotes": [
+  [
+    "1918-10-28",
+    "1918-11-10",
+    "Csehszlovákia becsült határa a november 11-i adatok alapján.",
+    "Estimated Czechoslovak outline based on 11 November data."
+  ],
+  [
+    "1920-06-04",
+    "1921-07-25",
+    "Trianon: a szerződést aláírták. A magyar határ változása itt 1921. július 26-án lép életbe.",
+    "Trianon has been signed. Entry into force: 26 July 1921. Hungary’s outline changes then."
+  ],
+  [
+    "1938-03-12",
+    "1938-03-12",
+    "Német bevonulás Ausztriába. A bekebelezést másnap hirdették ki.",
+    "German troops entered Austria. Annexation was proclaimed the next day."
+  ],
+  [
+    "1938-03-13",
+    "1938-11-01",
+    "Az Anschluss után Ausztria és Németország közös körvonallal jelenik meg.",
+    "Austria and Germany share one outline after the Anschluss."
+  ],
+  [
+    "1938-11-02",
+    "1939-02-28",
+    "Az Anschluss és az első bécsi döntés is látható.",
+    "The Anschluss and the First Vienna Award are both shown."
+  ]
+],
+  "borderIssues": [
+    {"from":"1918-10-28","to":"1918-11-02","rawOnly":true,"ids":["monarchia"],"hu":"Csehszlovákia kiválása még nem látható.","en":"Czechoslovakia’s separation is missing."},
+    {"from":"1920-06-04","to":"1921-07-25","rawOnly":true,"ids":["magyarorszag","romania","shs"],"hu":"A forrás a trianoni határt már a hatálybalépés előtt mutatja.","en":"The source shows the Treaty of Trianon border before entry into force."},
+    {"from":"1938-03-13","rawOnly":true,"ids":["ausztria","nemetorszag"],"hu":"Az Anschluss nem látható.","en":"The Anschluss is missing."},
+    {"from":"1939-03-16","ids":["csehszlovakia"],"hu":"Csehszlovákia felbomlása nem látható.","en":"The dissolution of Czechoslovakia is missing."},
+    {"from":"1939-03-18","ids":["magyarorszag"],"hu":"Kárpátalja átcsatolása nem látható.","en":"The change in Subcarpathian Rus is missing."},
+    {"from":"1940-08-30","ids":["magyarorszag","romania"],"hu":"Észak-Erdély átcsatolása nem látható.","en":"Northern Transylvania’s transfer is missing."},
+    {"from":"1941-04-11","ids":["magyarorszag","jugoszlavia"],"hu":"A délvidéki területváltozások hiányoznak.","en":"Territorial changes in northern Yugoslavia are missing."}
+  ],
+  "dateTitles": {
+  "1914-01-01": [
+    "Háború előtti Európa",
+    "Prewar Europe"
+  ],
+  "1918-10-27": [
+    "Kikiáltás előtti nap",
+    "Before independence"
+  ],
+  "1918-10-28": [
+    "Csehszlovákia kikiáltása",
+    "Czechoslovak independence"
+  ],
+  "1918-11-02": [
+    "Monarchia utolsó forrásnapja",
+    "Final imperial record"
+  ],
+  "1918-11-05": [
+    "Csehszlovák határbecslés",
+    "Estimated Czechoslovak borders"
+  ],
+  "1918-11-11": [
+    "Lengyel függetlenség",
+    "Polish independence"
+  ],
+  "1918-12-01": [
+    "Délszláv királyság megalakulása",
+    "South Slav unification"
+  ],
+  "1919-09-10": [
+    "Saint-Germain-i béke",
+    "Saint-Germain treaty"
+  ],
+  "1920-06-03": [
+    "Trianon előestéje",
+    "Before Trianon"
+  ],
+  "1920-06-04": [
+    "Trianon aláírása",
+    "Trianon signed"
+  ],
+  "1921-07-25": [
+    "Hatálybalépés előtti nap",
+    "Before treaty implementation"
+  ],
+  "1921-07-26": [
+    "Trianon hatálybalépése",
+    "Trianon takes effect"
+  ],
+  "1929-10-03": [
+    "Jugoszlávia névfelvétele",
+    "Yugoslavia renamed"
+  ],
+  "1938-03-12": [
+    "Bevonulás Ausztriába",
+    "Troops enter Austria"
+  ],
+  "1938-03-13": [
+    "Ausztria bekebelezése",
+    "Austria annexed"
+  ],
+  "1938-09-30": [
+    "Müncheni egyezmény",
+    "Munich Agreement"
+  ],
+  "1938-11-01": [
+    "Döntés előtti nap",
+    "Before Vienna Award"
+  ],
+  "1938-11-02": [
+    "Első bécsi döntés",
+    "First Vienna Award"
+  ],
+  "1939-04-01": [
+    "Kárpátalja elfoglalása után",
+    "After Subcarpathian takeover"
+  ],
+  "1940-09-30": [
+    "Észak-Erdély átcsatolása után",
+    "After Transylvanian transfer"
+  ],
+  "1941-12-31": [
+    "Délvidéki bevonulás után",
+    "After Yugoslav campaign"
+  ]
+},
+  "links": [
+    ["Lengyel függetlenség · Gov.pl","Polish independence · Gov.pl","https://www.gov.pl/web/un/national-independence-day"],
+    ["Délszláv egyesülés · FRUS","South Slav unification · FRUS","https://history.state.gov/historicaldocuments/frus1919v02/d831"],
+    ["Saint-Germain · FRUS","Saint-Germain · FRUS","https://history.state.gov/historicaldocuments/frus1919Parisv03/d14"],
+    ["Müncheni egyezmény · USHMM","Munich Agreement · USHMM","https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1933-1938/munich-agreement"],
+    ["Kárpátalja · Veritas Évkönyv","Subcarpathian Rus · Veritas Yearbook","https://karpataljaiadatbank.com/wp-content/uploads/2022/12/veritasEvkonyv55201904-1.pdf#page=6"],
+    ["Délvidék · Rubicon","Northern Yugoslavia · Rubicon","https://rubicon.hu/hu/kalendarium/1941-aprilis-11-a-delvidek-visszafoglalasa"],
+    ["Csehszlovákia megalakulása · cseh külügyminisztérium","Czechoslovak independence · Czech Foreign Ministry","https://mzv.gov.cz/shanghai/en/news/october_28th_czechoslovak_independence.html"],
+    ["Az Anschluss időrendje · USHMM","Anschluss chronology · USHMM","https://encyclopedia.ushmm.org/content/en/article/nazi-territorial-aggression-the-anschluss"],
+    ["Lengyelország · USHMM","Poland · USHMM","https://encyclopedia.ushmm.org/content/en/gallery/aaron-lejzerowicz-maps"],
+    ["A második bécsi döntés · Rubicon","Second Vienna Award · Rubicon","https://rubicon.hu/hu/kalendarium/1940-augusztus-30-a-masodik-becsi-dontes"],
+    [
+      "Trianon · 27. cikk",
+      "Trianon · Article 27",
+      "https://net.jogtar.hu/jogszabaly?docid=92100033.TV"
+    ],
+    [
+      "Hatálybalépés · FRUS",
+      "Entry into force · FRUS",
+      "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch5"
+    ],
+    [
+      "Területváltozások · USHMM, 1. táblázat",
+      "Territorial changes · USHMM, Table 1",
+      "https://encyclopedia.ushmm.org/content/en/article/the-holocaust-in-hungary"
+    ],
+    [
+      "Anschluss · USHMM",
+      "Anschluss · USHMM",
+      "https://encyclopedia.ushmm.org/content/en/map/anschluss-march-1938"
+    ],
+    [
+      "Csehszlovákia · USHMM",
+      "Czechoslovakia · USHMM",
+      "https://encyclopedia.ushmm.org/content/en/article/czechoslovakia"
+    ],
+    [
+      "Jugoszlávia neve · 78. o.",
+      "Yugoslav name · p. 78",
+      "https://www.pravo.unizg.hr/wp-content/uploads/2023/02/The_Little_Lexicon_of_Croatian_Legal_History.pdf#page=78"
+    ],
+    [
+      "A Szovjetunió megalakulása",
+      "Formation of the USSR",
+      "https://www.history.com/this-day-in-history/December-30/ussr-established"
+    ]
+  ]
+}

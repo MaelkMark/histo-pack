@@ -1,0 +1,6 @@
+__pycache__/
+.cache/
+.review/
+topics/
+dist/*.zip
+dist/*.skill

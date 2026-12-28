@@ -1,0 +1,52 @@
+.mapCanvas>.peerMap,.peerMap>svg{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+.sceneArt path,.sceneArt polyline{stroke-linejoin:round;stroke-linecap:round}
+.historicLine{stroke:#f3c764;stroke-width:2.6;stroke-dasharray:6 4;fill:#c9a14a55}
+.modernLine{fill:none;stroke:#9fd3c1;stroke-width:2.3;stroke-dasharray:3 5}
+.treatyLine{fill:none;stroke:#f7d284;stroke-width:2.2;stroke-dasharray:8 4}
+.routeArrow{fill:none;stroke:#f7a58d;stroke-width:3}
+.locatorGrid{stroke:#8fb4d944;stroke-width:1.6;stroke-dasharray:6 6}
+.mapCity{cursor:help;outline:none}
+.mapCity circle{fill:#f4e3bf;stroke:#3e3426;stroke-width:1.5}
+.mapCity:is(:hover,:focus-visible) circle{stroke:#ffcf61;stroke-width:3;fill:#fff}
+.mapCanvas .cityName{font:500 14px var(--ui);stroke-width:3px;text-anchor:start;dominant-baseline:central;pointer-events:visiblePainted}
+.mapLegend:has(.mapLegendRows:empty){display:none}
+.mapLegend .lost{border:1px solid var(--person);background:repeating-linear-gradient(45deg,transparent 0 3px,var(--person) 3px 4px)}
+.mapLegend .historic,.mapLegend .modern,.mapLegend .route{height:0;border-top:2px dashed var(--person)}
+.mapLegend .modern{border-color:var(--term)}
+.mapLegend .route{border-color:#f7a58d}
+.mapViewport .mapCompareOpen,.mapViewport .preset,.mapViewport .applyCompare{justify-content:flex-start;background:none;border:0;color:var(--ink);height:auto;padding:7px 0;width:100%;text-align:left}
+.mapViewport .mapCompareOpen{height:26px;padding:0;color:var(--person)}
+.mapViewport :is(.preset,.applyCompare,.mapCompareOpen):hover{color:var(--person);background:#ffffff0b}
+.mapViewport .applyCompare{justify-content:center;color:var(--person);border:1px solid var(--rule);margin:10px 0 6px}
+.compareTools,.compareBadge,.locatorBadge{position:absolute;background:#120f0bf5;border-radius:8px;border:1px solid var(--rule);color:var(--ink)}
+.compareTools{z-index:4;right:12px;top:56px;padding:12px;width:min(338px,100% - 24px);max-height:calc(100% - 68px);overflow:auto;overscroll-behavior:contain}
+.compareFields{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:7px}
+.compareColumn{min-width:0}
+.compareColumn .mapDates{margin-top:6px;position:static}
+.compareColumn .mapDates .chip{padding:0 6px;font-size:12px}
+.compareColumn .mapDates .filterMenu{position:fixed;inset:auto;margin:0;color:var(--ink);overflow:auto}
+.compareFields input{margin-top:5px;width:100%;min-width:0;padding:0 6px;font-variant-numeric:tabular-nums}
+.compareBadge,.locatorBadge{z-index:2;top:12px;left:50%;transform:translateX(-50%);display:flex;align-items:center;font-size:12px;padding:4px 8px;white-space:nowrap;gap:7px}
+.locatorBadge{white-space:normal;text-align:center;max-width:60%;width:max-content;color:var(--person);pointer-events:none}
+.compareBadge button{background:transparent;border:none;font-variant-numeric:tabular-nums;gap:7px}
+.dateA{color:var(--person)}.dateB{color:var(--term)}
+.compareHandle{position:absolute;top:0;bottom:60px;width:20px;transform:translateX(-50%);touch-action:none;cursor:ew-resize;z-index:1;display:grid;place-items:center}
+.compareHandle:before{content:'';position:absolute;inset:0 9px;background:#edd395;box-shadow:0 0 4px #15110d}
+.compareHandle span{display:flex;gap:2px;background:#16120f;border:1px solid var(--brass);color:var(--person);border-radius:8px;padding:7px 2px;z-index:1}
+.compareHandle svg{width:11px;transform:rotate(90deg)}
+.compareHandle svg+svg{transform:rotate(-90deg)}
+.mapViewport:has(.compareHandle:not([hidden])) .mapLegend{z-index:1}
+.mapViewport .mapZoom,.mapViewport .mapTools,.mapViewport .mapTime{z-index:2}
+.mapSources summary{cursor:pointer;color:var(--person)}
+@container (height < 350px){
+ .compareTools{inset:6px;max-height:none;width:auto}
+ .compareHandle{bottom:44px}
+}
+@container (width < 490px){
+ .compareBadge,.locatorBadge{top:52px;font-size:11px}
+ .compareBadge button{font-size:11px}
+}
+@container (height < 230px){
+ .compareBadge,.locatorBadge{top:37px;padding:1px 5px}
+ .compareHandle span{padding:3px}
+}

@@ -1,0 +1,10 @@
+{
+  "name": "CShapes 2.0 · Gleditsch & Ward",
+  "url": "https://icr.ethz.ch/data/cshapes/CShapes-2.0.csv",
+  "sha256": "e78d0b3a40605631f5a136c6155e0dd5290996c59765999e159385fdeaf7b157",
+  "authors": "Guy Schvitz, Seraina Rüegger, Luc Girardin, Lars-Erik Cederman, Nils Weidmann & Kristian Skrede Gleditsch (2022). Mapping the International System, 1886–2017: The CShapes 2.0 Dataset. Journal of Conflict Resolution 66(1), 144–161.",
+  "license": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "publisher": "https://icr.ethz.ch/data/cshapes/",
+  "codebook": "https://icr.ethz.ch/data/cshapes/CShapes-2.0_Codebook.pdf#page=3"
+}

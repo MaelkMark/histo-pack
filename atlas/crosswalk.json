@@ -1,0 +1,22 @@
+[
+  {"code":"291","name":"Danzig","start":"1914-01-01","end":"1941-12-31","id":"danzig","hu":"Danzig","en":"Danzig"},
+  {"code":"367","name":"Latvia","start":"1914-01-01","end":"1941-12-31","id":"lettorszag","hu":"Lettország","en":"Latvia"},
+  {"code":"368","name":"Lithuania","start":"1914-01-01","end":"1941-12-31","id":"litvania","hu":"Litvánia","en":"Lithuania"},
+  {"code":"380","name":"Sweden","start":"1914-01-01","end":"1941-12-31","id":"svedorszag","hu":"Svédország","en":"Sweden"},
+  {"code":"390","name":"Denmark","start":"1914-01-01","end":"1941-12-31","id":"dania","hu":"Dánia","en":"Denmark"},
+  {"code":"255","name":"Germany (Prussia)","start":"1914-01-01","end":"1941-12-31","id":"nemetorszag","hu":"Németország","en":"Germany"},
+  {"code":"290","name":"Poland","start":"1914-01-01","end":"1941-12-31","id":"lengyelorszag","hu":"Lengyelország","en":"Poland"},
+  {"code":"300","name":"Austria-Hungary","start":"1914-01-01","end":"1941-12-31","id":"monarchia","hu":"Osztrák–Magyar Monarchia","en":"Austria-Hungary"},
+  {"code":"305","name":"Austria","start":"1914-01-01","end":"1941-12-31","id":"ausztria","hu":"Ausztria","en":"Austria"},
+  {"code":"310","name":"Hungary","start":"1914-01-01","end":"1941-12-31","id":"magyarorszag","hu":"Magyarország","en":"Hungary"},
+  {"code":"315","name":"Czechoslovakia","start":"1914-01-01","end":"1941-12-31","id":"csehszlovakia","hu":"Csehszlovákia","en":"Czechoslovakia"},
+  {"code":"325","name":"Italy/Sardinia","start":"1914-01-01","end":"1941-12-31","id":"olaszorszag","hu":"Olaszország","en":"Italy"},
+  {"code":"340","name":"Serbia","start":"1914-01-01","end":"1941-12-31","id":"szerbia","hu":"Szerbia","en":"Serbia"},
+  {"code":"341","name":"Montenegro","start":"1914-01-01","end":"1941-12-31","id":"montenegro","hu":"Montenegró","en":"Montenegro"},
+  {"code":"345","name":"Yugoslavia","start":"1914-01-01","end":"1929-10-02","id":"shs","hu":"Szerb–Horvát–Szlovén Királyság","en":"Kingdom of Serbs, Croats and Slovenes"},
+  {"code":"345","name":"Yugoslavia","start":"1929-10-03","end":"1941-12-31","id":"jugoszlavia","hu":"Jugoszlávia","en":"Yugoslavia"},
+  {"code":"355","name":"Bulgaria","start":"1914-01-01","end":"1941-12-31","id":"bulgaria","hu":"Bulgária","en":"Bulgaria"},
+  {"code":"360","name":"Rumania","start":"1914-01-01","end":"1941-12-31","id":"romania","hu":"Románia","en":"Romania"},
+  {"code":"365","name":"Russia (Soviet Union)","start":"1914-01-01","end":"1922-12-29","id":"oroszorszag","hu":"Oroszország","en":"Russia"},
+  {"code":"365","name":"Russia (Soviet Union)","start":"1922-12-30","end":"1941-12-31","id":"szovjetunio","hu":"Szovjetunió","en":"Soviet Union"}
+]

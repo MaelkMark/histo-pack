@@ -1,0 +1,23 @@
+{
+  "england": {
+    "title": "England",
+    "summary": "The kingdom at stake in 1066. Its crown was claimed from both Normandy and Norway.",
+    "sources": [
+      "conquest"
+    ]
+  },
+  "kingdom-of-france": {
+    "title": "Kingdom of France",
+    "summary": "The duchy of Normandy, ruled by William, lay in the north of this kingdom.",
+    "sources": [
+      "william"
+    ]
+  },
+  "scandinavia": {
+    "title": "Scandinavian kingdoms",
+    "summary": "The historical map shows Norway and Denmark as one area. Harald Hardrada was king of Norway.",
+    "sources": [
+      "hardrada"
+    ]
+  }
+}

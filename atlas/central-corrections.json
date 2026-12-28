@@ -1,0 +1,60 @@
+[
+  {
+    "id": "prague",
+    "first": "1918-10-28",
+    "last": "1918-11-02",
+    "replace": {
+      "monarchia": [
+        "monarchia",
+        "csehszlovakia@1918-11-11"
+      ],
+      "csehszlovakia": [
+        "csehszlovakia@1918-11-11"
+      ]
+    }
+  },
+  {
+    "id": "prague",
+    "first": "1918-11-03",
+    "last": "1918-11-10",
+    "replace": {
+      "csehszlovakia": [
+        "csehszlovakia@1918-11-11"
+      ]
+    }
+  },
+  {
+    "id": "trianon",
+    "first": "1920-06-04",
+    "last": "1921-07-25",
+    "replace": {
+      "magyarorszag": [
+        "magyarorszag@1920-06-03"
+      ],
+      "romania": [
+        "romania",
+        "romania@1920-06-04",
+        "romania@1920-06-03"
+      ],
+      "shs": [
+        "shs",
+        "magyarorszag@1920-06-03",
+        "magyarorszag@1920-06-04",
+        "romania@1920-06-03",
+        "romania@1920-06-04"
+      ]
+    }
+  },
+  {
+    "id": "anschluss",
+    "first": "1938-03-13",
+    "last": "1941-12-31",
+    "replace": {
+      "nemetorszag": [
+        "nemetorszag",
+        "ausztria"
+      ],
+      "ausztria": []
+    }
+  }
+]

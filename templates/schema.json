@@ -1,0 +1,104 @@
+{
+  "topic": {
+    "required": [
+      "title"
+    ],
+    "optional": [
+      "lang",
+      "uiLang",
+      "start",
+      "sidebar",
+      "timeline"
+    ]
+  },
+  "source": {
+    "required": [
+      "title",
+      "url"
+    ],
+    "optional": [
+      "locator"
+    ]
+  },
+  "country": {
+    "required": [
+      "title",
+      "sources",
+      "summary"
+    ],
+    "optional": [
+      "color"
+    ]
+  },
+  "event": {
+    "required": [
+      "title",
+      "sources",
+      "date",
+      "category"
+    ],
+    "optional": [
+      "end",
+      "place",
+      "short",
+      "countries"
+    ]
+  },
+  "person": {
+    "required": [
+      "title",
+      "sources"
+    ],
+    "optional": [
+      "roles",
+      "groups",
+      "role",
+      "born",
+      "died",
+      "countries",
+      "portrait",
+      "portraitSource"
+    ]
+  },
+  "term": {
+    "required": [
+      "title",
+      "sources",
+      "type"
+    ],
+    "optional": [
+      "map",
+      "aliases"
+    ]
+  },
+  "section": {
+    "required": [
+      "title",
+      "sources",
+      "chapter",
+      "order"
+    ],
+    "optional": [
+      "event"
+    ]
+  },
+  "types": {
+    "order": "positive integer",
+    "sources": "ids",
+    "aliases": "strings",
+    "roles": "roles",
+    "groups": "strings",
+    "map": "boolean",
+    "date": "date",
+    "end": "date",
+    "born": "date",
+    "died": "date",
+    "countries": "ids"
+  },
+  "folders": {
+    "events": "event",
+    "people": "person",
+    "terms": "term",
+    "sections": "section"
+  }
+}

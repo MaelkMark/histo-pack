@@ -1,0 +1,129 @@
+/* Phones: nothing scrolls sideways, headings shrink, and panels stack or open full screen. */
+.phoneOnly{display:none}
+@media (max-width:959px), (max-height:500px) and (pointer:coarse){
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  body{overflow:hidden;font-size:16px}
+  #viewer{min-width:0;min-height:0;grid-template:auto minmax(0,1fr) / minmax(0,1fr);overflow:hidden}
+  #viewer.examLocked{grid-template-rows:minmax(0,1fr)}
+  .grip,.fold,.railToggle{display:none!important}
+
+  /* No header: the title goes, and search opens full screen from the button beside the tabs. */
+  header{display:none}
+  article{grid-area:2/1}
+  nav{padding:0 8px;min-width:0}
+  .searchButton.phoneOnly{display:grid;place-items:center;flex:none;width:32px;height:32px;padding:0;border:0;background:none;color:var(--brass)}
+  .searchButton svg{width:15px;height:15px}
+  #viewer.searching header{display:flex;position:fixed;inset:0;z-index:130;align-items:flex-start;gap:8px;height:auto;padding:8px;border:0;background:var(--paper)}
+  .searching h1{display:none}
+  .searching header .sr{flex:1}
+  .searching header input{width:100%;height:40px;font-size:16px}
+  .searching header .sr svg{top:13px}
+  /* One cross is enough: the browser's own would sit beside the close button. */
+  .searching header input::-webkit-search-cancel-button{display:none}
+  .searching .searchClose.phoneOnly{display:grid;place-items:center;flex:none;width:40px;height:40px;padding:0;border:0;background:none;color:var(--brass);font-size:26px}
+  .searching .results{left:8px!important;right:8px;bottom:8px;width:auto;max-height:none}
+  nav{flex-wrap:wrap;align-items:center;column-gap:4px;min-height:34px}
+  [role=tablist]{min-width:0;overflow:auto hidden}
+  [role=tab]{height:34px;padding:0 8px;font-size:12px;letter-spacing:.02em}
+  @media (max-width:420px){[role=tab]{padding:0 4px;font-size:11px;letter-spacing:0}}
+  .tools{flex-wrap:wrap;justify-content:flex-end;margin-left:auto;gap:6px;padding:3px 0;max-width:100%}
+  .tools input{width:175px;height:28px}
+  .tools .sr svg{top:7px}
+  .chip{min-height:28px}
+  nav .filterMenu{position:fixed;inset:auto 8px 8px!important;width:auto;min-width:0;max-width:none;max-height:calc(100dvh - 90px);z-index:120}
+
+  .prose h2,.eventHeading h2,.examPage h2{font-size:23px;line-height:1.15}
+  .compact h2{font-size:21px}
+  .examCard h3{font-size:18px}
+  .examCard,.examCard.intro{padding:14px;margin-block:12px}
+  .examPage{margin-top:12px}
+  .examPage h2:not(:first-child){margin-top:24px}
+  .prose,.reader .prose{padding:14px 14px 24px}
+  .detail .prose:is([data-kind=person],[data-kind=term]){padding-inline:14px}
+  .prose .lead,.sheet .prose>.lead{font-size:17px}
+  .monogram,.compact .monogram{width:64px;height:64px;font-size:22px}
+  .prose table{display:block;overflow-x:auto}
+  .insert{max-width:100%;overflow-x:auto}
+  .tree{gap:12px;padding:8px 0;justify-content:safe center}
+  .branches{padding-left:12px;min-width:0}
+  .tree .chip,.branch{min-width:0;overflow-wrap:anywhere}
+  .generation{flex-wrap:wrap}
+  .pair{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}
+  .battleHolder{height:min(430px,70dvh)}
+  .examPage .choiceMenu{min-width:0}
+  .examBar{padding:6px 12px}
+
+  .fact{white-space:normal;overflow-wrap:normal}
+  .sidebar.overlay,#view0 .overlay{position:fixed;top:var(--appTop,70px);left:0;right:0;bottom:0;width:auto!important;z-index:60;border-left:0}
+
+  /* Events, People and Terms: the whole tab is one vertical page. */
+  article:not(#view3){display:block;overflow:hidden auto;container-type:size;overscroll-behavior:contain}
+  article.leaving:not(#view3)[hidden]{display:block!important}
+  article:not(#view3) .columns{display:grid;grid-template-columns:minmax(0,1fr)!important;min-height:0}
+  article:not(#view3) .detail{min-height:0}
+  article:not(#view3) .detail .scroll{position:static;overflow:visible;scrollbar-gutter:auto}
+  #view0 .strip{height:clamp(190px,62cqh,340px)}
+  #view1 .strip,#view2 .strip{background:#211b14}
+  #view0 .detail{display:block;container-type:normal}
+  #view0 .eventHeading{max-height:none;overflow:visible;padding:12px 14px 0}
+  #view0 .eventPager{max-height:none;overflow:visible;padding:10px 14px 16px}
+  #view0 .map,#view2:not(.noMap) .map{height:clamp(220px,55cqh,420px);border-right:0;border-bottom:1px solid var(--edge)}
+  .cardLine,.closed .cardLine{position:static;display:flex;flex-wrap:wrap;align-items:center;padding:6px 10px 0}
+  .cardLine>span{margin-left:4px}
+  .letter{min-width:24px;min-height:26px}
+  .recordList.personList,.recordList.termList{position:static;display:flex;height:132px;padding:6px 10px 10px;gap:8px;scroll-padding-inline:10px}
+  .personList .record,.termList .record{width:220px;height:100%;padding:9px 10px;gap:8px}
+  .record b{font-size:16px}
+  .record .ey{font-size:10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .personList .excerpt{-webkit-line-clamp:1}
+  .termList .excerpt{-webkit-line-clamp:2}
+  .record .monogram{width:40px;height:40px;font-size:15px;margin:0}
+
+  /* Textbook: only the text; contents, timeline and map are opened from the toolbar. */
+  #view3{grid-template-rows:minmax(0,1fr)}
+  #view3 .columns{display:block;grid-row:1;height:100%;min-height:0}
+  #view3 .reader{position:absolute;inset:0}
+  /* The text keeps a left gutter for the floating contents button. */
+  #view3 .reader .prose{padding-left:52px}
+  #view3 .tocMenu{display:grid;place-items:center;position:absolute;left:8px;top:10px;z-index:20;width:36px;height:36px;padding:0;border:1px solid var(--rule);border-radius:8px;background:var(--panel);color:var(--brass)}
+  .tocMenu svg{width:16px;height:16px}
+  #view3 .toc{position:absolute;inset:0 auto 0 0;width:min(320px,85%);z-index:30;visibility:hidden;transform:translateX(-100%);border-right:1px solid var(--rule);box-shadow:10px 0 30px #0008}
+  #view3 .toc .sectionList{top:36px}
+  #view3[data-drawer=toc] .toc{visibility:visible;transform:none}
+  #view3 .drawerShade{position:absolute;inset:0;z-index:28;border:0;border-radius:0;background:#090705aa}
+  #view3[data-drawer=toc] .drawerShade{display:block}
+  #view3 .strip,#view3 aside{position:absolute;inset:0;z-index:25;visibility:hidden;opacity:0;pointer-events:none;border:0;background:var(--paper)}
+  #view3[data-drawer=timeline] .strip,#view3[data-drawer=side] aside{visibility:visible;opacity:1;pointer-events:auto}
+  #view3 .strip .ph,#view3 .bookMap .ph{height:36px;cursor:default}
+  #view3 .strip .chronology{top:36px;visibility:inherit}
+  #view3 aside{display:grid;grid-template:minmax(0,1fr) / minmax(0,1fr)}
+  /* "In this section" closes the page here instead of sharing the map's space. */
+  .sheet .related{clear:both;margin-top:28px;border:1px solid var(--edge);border-radius:8px;overflow:hidden}
+  .sheet .related:has(.scroll:empty){display:none}
+  .sheet .related .scroll{position:static;overflow:visible;padding:0 12px 12px}
+  #view3 .bookMap{border-right:0}
+  #view3 .bookMap .mapViewport{display:block;top:36px}
+  .drawerClose.phoneOnly{display:grid;place-items:center;width:36px;height:34px;padding:0;border:0;background:none;color:var(--brass);font-size:22px;margin-left:auto}
+  #view3 .toc>.drawerClose{position:absolute;right:4px;top:1px}
+  .drawerButtons.phoneOnly{display:flex;gap:4px}
+  nav .tools .chip{padding-inline:7px}
+  @media (max-width:420px){nav .tools{gap:4px}nav .tools .chip:not(.bookReset){padding-inline:5px}nav .tools :is(.chip,.switch,.score),.drawerButtons .chip{font-size:11px}nav .tools .switch i{margin-right:-3px}nav .tools .switch{gap:6px}}
+  nav .tools .bookReset{font-size:0;width:30px;justify-content:center;padding:0;gap:0}
+  .drawerButtons [aria-expanded=true]{color:var(--person);border-color:var(--brass)}
+  /* Floats, so that appearing under a finger it never shifts what was tapped. */
+  nav .resumeSync{display:none}
+
+  .chronology{touch-action:pan-y}
+  @media (prefers-reduced-motion:no-preference){
+    #view3 .toc{transition:transform 220ms ease,visibility 220ms}
+  }
+}
+/* Sideways: the map stays beside the text while the page scrolls. */
+@media (orientation:landscape) and (max-width:959px), (orientation:landscape) and (max-height:500px) and (pointer:coarse){
+  [role=tab]{height:32px}
+  nav{min-height:32px}
+  #viewer #view0 .columns,#viewer #view2:not(.noMap) .columns{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}
+  #view0 .map,#view2:not(.noMap) .map{position:sticky;top:0;align-self:start;height:100cqh;border-bottom:0;border-right:1px solid var(--edge)}
+  .recordList.personList,.recordList.termList{height:124px}
+  .sheet .prose,.detail .prose:is([data-kind=person],[data-kind=term]){max-width:760px;margin-inline:auto}
+}

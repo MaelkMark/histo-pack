@@ -1,0 +1,61 @@
+{
+  "edward-dies": {
+    "places": [
+      "london"
+    ],
+    "activeCountries": [],
+    "relatedCountries": []
+  },
+  "fulford": {
+    "places": [
+      "york"
+    ],
+    "activeCountries": [
+      "england"
+    ],
+    "relatedCountries": [
+      "scandinavia"
+    ]
+  },
+  "stamford-bridge": {
+    "places": [
+      "york"
+    ],
+    "activeCountries": [
+      "england"
+    ],
+    "relatedCountries": [
+      "scandinavia"
+    ]
+  },
+  "invasion": {
+    "places": [
+      "saint-valery",
+      "pevensey",
+      "battle",
+      "london"
+    ],
+    "activeCountries": [
+      "england"
+    ],
+    "relatedCountries": [
+      "kingdom-of-france"
+    ]
+  },
+  "coronation": {
+    "places": [
+      "london"
+    ],
+    "activeCountries": [],
+    "relatedCountries": []
+  },
+  "domesday": {
+    "focus": [
+      -1.5,
+      52.8,
+      4
+    ],
+    "activeCountries": [],
+    "relatedCountries": []
+  }
+}

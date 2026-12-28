@@ -1,0 +1,14 @@
+{
+  "title": "The Norman Conquest · 1066",
+  "lang": "en",
+  "start": "invasion",
+  "timeline": {
+    "first": 1066,
+    "last": 1086,
+    "categories": [
+      "Succession",
+      "War",
+      "Government"
+    ]
+  }
+}

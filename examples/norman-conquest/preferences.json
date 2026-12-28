@@ -1,0 +1,53 @@
+{
+  "topic": "The Norman Conquest",
+  "period": "1066–1086",
+  "region": "England, northern France and Scandinavia",
+  "lang": "en",
+  "length": "short",
+  "depth": "overview",
+  "descriptions": {
+    "length": "short",
+    "depth": "overview",
+    "style": "narrative",
+    "tone": "neutral"
+  },
+  "textbook": {
+    "include": true,
+    "scope": "1066",
+    "length": "short",
+    "depth": "overview",
+    "difficulty": "secondary school",
+    "style": "narrative",
+    "tone": "neutral",
+    "quizzesPerChapter": 4,
+    "quizTypes": [
+      "single",
+      "match",
+      "order",
+      "map"
+    ],
+    "figuresPerChapter": 2,
+    "mapsPerChapter": 1
+  },
+  "battleMaps": true,
+  "test": {
+    "include": true,
+    "difficulty": "intermediate",
+    "scope": "whole topic",
+    "questions": 12,
+    "types": [
+      "single",
+      "multiple",
+      "boolean",
+      "match",
+      "order",
+      "group",
+      "chain",
+      "gap",
+      "source",
+      "figure",
+      "map",
+      "input"
+    ]
+  }
+}

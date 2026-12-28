@@ -1,0 +1,21 @@
+{
+  "focus": "magyarorszag",
+  "countries": {
+    "magyarorszag":"#89692e", "monarchia":"#876b42", "ausztria":"#6b5b72",
+    "csehszlovakia":"#506f84", "romania":"#527873", "shs":"#865d50",
+    "jugoszlavia":"#865d50", "lengyelorszag":"#69794e", "nemetorszag":"#5a5951",
+    "szerbia":"#795865", "bulgaria":"#806b55", "montenegro":"#606c4f",
+    "olaszorszag":"#5b7467", "oroszorszag":"#785853", "szovjetunio":"#825550"
+  },
+  "alliances": [
+    {
+      "hu":"Kisantant", "en":"Little Entente", "color":"#506f84",
+      "from":"1921-06-07", "untilMonth":"1938-10",
+      "members":["csehszlovakia","romania","shs","jugoszlavia"],
+      "sources":[
+        ["A kisantant létrejötte · Rubicon","Formation of the Little Entente · Rubicon","https://rubicon.hu/hu/kalendarium/1921-junius-7-megalakul-a-kisantant"],
+        ["A kisantant felbomlása · Rubicon","Dissolution of the Little Entente · Rubicon","https://rubicon.hu/hu/cikkek/a-kisantant"]
+      ]
+    }
+  ]
+}

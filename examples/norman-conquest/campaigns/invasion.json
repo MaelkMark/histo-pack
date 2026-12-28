@@ -1,0 +1,123 @@
+{
+  "event": "invasion",
+  "focus": [
+    0.5,
+    51.0,
+    6
+  ],
+  "forces": {
+    "nor": [
+      "Normannok",
+      "Normans",
+      "#ed9369"
+    ],
+    "eng": [
+      "Angolok",
+      "English",
+      "#8fb4d9"
+    ]
+  },
+  "stages": [
+    [
+      "1066-09-28",
+      "Partraszállás Pevenseynél",
+      "Landing at Pevensey"
+    ],
+    [
+      "1066-10-14",
+      "Hastingsi csata",
+      "Battle of Hastings"
+    ]
+  ],
+  "sources": {
+    "hastings": {
+      "title": "Wikipedia · Battle of Hastings",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings"
+    },
+    "william": {
+      "title": "Wikipedia · William the Conqueror",
+      "url": "https://en.wikipedia.org/wiki/William_the_Conqueror"
+    }
+  },
+  "moves": [
+    {
+      "start": 0,
+      "end": 0,
+      "force": "nor",
+      "hu": "Vilmos flottája",
+      "en": "William’s fleet",
+      "type": "advance",
+      "path": [
+        [
+          1.63,
+          50.19
+        ],
+        [
+          0.9,
+          50.4
+        ],
+        [
+          0.33,
+          50.82
+        ]
+      ]
+    },
+    {
+      "start": 1,
+      "end": 1,
+      "force": "eng",
+      "hu": "Harold menete",
+      "en": "Harold’s march",
+      "type": "advance",
+      "path": [
+        [
+          -0.13,
+          51.51
+        ],
+        [
+          0.2,
+          51.3
+        ],
+        [
+          0.49,
+          50.91
+        ]
+      ]
+    }
+  ],
+  "sites": [
+    {
+      "title": "Pevensey",
+      "first": "1066-09-28",
+      "last": "1066-09-28",
+      "x": 0.33,
+      "y": 50.82,
+      "forces": [
+        "nor"
+      ],
+      "icon": "anchor",
+      "summary": "The Norman army lands.",
+      "body": "The fleet had sailed from Saint-Valery. The arrow is schematic, not a recorded course.",
+      "sources": [
+        "william"
+      ]
+    },
+    {
+      "title": "Battle",
+      "first": "1066-10-14",
+      "last": "1066-10-14",
+      "x": 0.49,
+      "y": 50.91,
+      "forces": [
+        "nor",
+        "eng"
+      ],
+      "icon": "khanda",
+      "summary": "Harold is defeated and killed.",
+      "body": "The town of Battle grew up near the battlefield. Army sizes are unknown.",
+      "sources": [
+        "hastings"
+      ]
+    }
+  ]
+}

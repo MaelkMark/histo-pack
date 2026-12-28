@@ -1,0 +1,223 @@
+{
+  "defaultFocus":[19.52,47.2,1.35],
+  "defaultPlaces":["Budapest","Bratislava","Cluj-Napoca","Zagreb","Vienna","Kosice","Novi Sad","Uzhhorod","Sopron"],
+  "highlights": {
+    "1939-03-14":["Szlovákia függetlensége","Slovak independence"],
+    "1939-03-18":["Kárpátalja birtokbavétele","Subcarpathian takeover"],
+    "1939-04-04":["Szlovák–magyar határmegállapodás","Slovak–Hungarian boundary agreement"],
+    "1940-08-30":["Második bécsi döntés","Second Vienna Award"],
+    "1941-04-11":["Délvidéki bevonulás kezdete","Southern campaign begins"],
+    "1941-04-13":["Bácskai hadművelet vége","Bačka campaign concludes"],
+    "1941-04-16":["Muravidéki bevonulás","Prekmurje entry"]
+  },
+  "presets": [
+    {"hu":"Történelmi Magyarország / Trianon után","en":"Prewar / after Trianon","a":"1914-01-01","b":"1922-01-01"},
+    {"hu":"Hatálybalépés előtt és után","en":"Entry into force","a":"1921-07-25","b":"1921-07-26"}
+  ],
+  "colors":{"szlovakia":"#517084","csehfold":"#786383"},
+  "issues":[
+    {"from":"1939-03-14","to":"1939-03-17","ids":["szlovakia"],"hu":"Kárpátalja átmeneti helyzete nincs elkülönítve.","en":"Transitional Subcarpathia is not separated."},
+    {"from":"1941-04-10","ids":["jugoszlavia"],"hu":"A délszláv térség további felosztása hiányzik.","en":"The remaining partition of Yugoslavia is not depicted."}
+  ],
+  "changes": [
+    {
+      "from": "1938-11-02",
+      "to": "1939-03-17",
+      "source": "magyarorszag",
+      "region": "hu38"
+    },
+    {
+      "from": "1938-11-02",
+      "to": "1939-03-13",
+      "source": "csehszlovakia",
+      "region": "cs38"
+    },
+    {
+      "from": "1939-03-14",
+      "to": "1941-12-31",
+      "source": "csehszlovakia",
+      "region": "bo",
+      "id": "csehfold",
+      "hu": "Csehország",
+      "en": "Czech lands"
+    },
+    {
+      "from": "1939-03-14",
+      "to": "1939-03-17",
+      "source": "csehszlovakia",
+      "region": "sk",
+      "id": "szlovakia",
+      "hu": "Szlovákia",
+      "en": "Slovakia"
+    },
+    {
+      "from": "1939-03-18",
+      "to": "1939-04-03",
+      "source": "csehszlovakia",
+      "region": "sk39m",
+      "id": "szlovakia",
+      "hu": "Szlovákia",
+      "en": "Slovakia"
+    },
+    {
+      "from": "1939-04-04",
+      "to": "1941-12-31",
+      "source": "csehszlovakia",
+      "region": "sk39a",
+      "id": "szlovakia",
+      "hu": "Szlovákia",
+      "en": "Slovakia"
+    },
+    {
+      "from": "1939-03-18",
+      "to": "1939-04-03",
+      "source": "magyarorszag",
+      "region": "hu39m"
+    },
+    {
+      "from": "1939-04-04",
+      "to": "1940-08-29",
+      "source": "magyarorszag",
+      "region": "hu39a"
+    },
+    {
+      "from": "1940-08-30",
+      "to": "1941-04-12",
+      "source": "magyarorszag",
+      "region": "hu40"
+    },
+    {
+      "from": "1940-08-30",
+      "to": "1940-09-06",
+      "source": "romania",
+      "region": "ro40"
+    },
+    {
+      "from": "1940-09-07",
+      "to": "1941-12-31",
+      "source": "romania",
+      "region": "ro40s"
+    },
+    {
+      "from": "1941-04-13",
+      "to": "1941-04-15",
+      "source": "magyarorszag",
+      "region": "hu41b"
+    },
+    {
+      "from": "1941-04-13",
+      "to": "1941-04-15",
+      "source": "jugoszlavia",
+      "region": "yu41b"
+    },
+    {
+      "from": "1941-04-16",
+      "to": "1941-12-31",
+      "source": "magyarorszag",
+      "region": "hu41"
+    },
+    {
+      "from": "1941-04-16",
+      "to": "1941-12-31",
+      "source": "jugoszlavia",
+      "region": "yu41"
+    }
+  ],
+  "links": [
+    ["Északi hadjárat · Baucsek Csaba","Northern campaign · Csaba Baucsek","https://real-phd.mtak.hu/1012/1/Baucsek_Csaba_disszertacio.pdf#page=140"],
+    ["Apponyi Párizsban · Rubicon","Apponyi in Paris · Rubicon","https://rubicon.hu/hu/cikkek/az-apponyi-beszed"],
+    [
+      "GISta Hungarorum · 1910 · OTKA K 111766 · CC BY-NC",
+      "GISta Hungarorum · 1910 · OTKA K 111766 · CC BY-NC",
+      "https://www.gistory.hu/g/en/gistory/otka"
+    ],
+    [
+      "Jxxy · 1938–1941 · CC0",
+      "Jxxy · 1938–1941 · CC0",
+      "https://commons.wikimedia.org/wiki/File:Territorial_gains_of_Hungary_1938-41_hu.svg"
+    ],
+    [
+      "GeoNames · CC BY 4.0",
+      "GeoNames · CC BY 4.0",
+      "https://www.geonames.org/export/"
+    ],
+    [
+      "HUN-REN · National Atlas of Hungary · VII",
+      "HUN-REN · National Atlas of Hungary · VII",
+      "https://nemzetiatlasz.hu/MNA/National-Atlas-of-Hungary_Vol1_Ch7.pdf"
+    ],
+    [
+      "1939 · Szőlősi · Kárpáti Ukrajna",
+      "1939 · Szőlősi · Kárpáti Ukrajna",
+      "https://dspace.kmf.uz.ua/jspui/bitstream/123456789/2607/1/Szolosi_Nora_Karpati_Ukrajna_es_a_teruleti_revizio_1938_1939_2021.pdf#page=27"
+    ],
+    [
+      "1941 · Botlik · Bácska",
+      "1941 · Botlik · Bácska",
+      "https://epa.oszk.hu/05400/05467/00012/pdf/EPA05467_kozep-europai_kozlemenyek_2011_3-4_068-080.pdf#page=6"
+    ],
+    [
+      "1941 · Varga · Muraköz",
+      "1941 · Varga · Muraköz",
+      "https://epa.oszk.hu/03500/03573/00064/pdf/EPA03573_mn_2011_08_29-41.pdf#page=3"
+    ],
+    [
+      "1938:XXXIV",
+      "1938:XXXIV",
+      "https://net.jogtar.hu/ezer-ev-torveny?docid=93800034.TV"
+    ],
+    [
+      "1939:VI",
+      "1939:VI",
+      "https://net.jogtar.hu/ezer-ev-torveny?docid=93900006.TV"
+    ],
+    [
+      "1940:XXVI",
+      "1940:XXVI",
+      "https://net.jogtar.hu/ezer-ev-torveny?docid=94000026.TV"
+    ],
+    [
+      "1941:XX",
+      "1941:XX",
+      "https://net.jogtar.hu/ezer-ev-torveny?docid=94100020.TV"
+    ]
+  ],
+  "notes": [
+    [
+      "1914-01-01",
+      "1918-10-27",
+      "A szaggatott belső határ az 1910-es vármegyéket követi Horvát-Szlavónország és Fiume nélkül. Nem önálló államhatár.",
+      "The dashed internal line follows the 1910 counties excluding Croatia-Slavonia and Fiume. Not a sovereign frontier."
+    ],
+    [
+      "1938-11-02",
+      "1939-03-13",
+      "Első bécsi döntés: november 2. A magyar törvény november 13-án lépett hatályba.",
+      "First Vienna Award: 2 November. Hungarian law entered into force on 13 November."
+    ],
+    [
+      "1939-03-14",
+      "1939-03-17",
+      "Csehszlovákia felbomlása. A cseh–szlovák választóvonal közelítés; Kárpátalja átmeneti helyzete nincs elkülönítve.",
+      "Czechoslovakia dissolves. Approximate Czech–Slovak division; transitional Subcarpathia is not separated."
+    ],
+    [
+      "1939-03-18",
+      "1940-08-29",
+      "Kárpátalja: március 18-i katonai állapot, április 4-től a további határmódosítással. Magyar törvény: június 23.",
+      "Subcarpathia: 18 March military situation, further adjustment from 4 April. Hungarian statute: 23 June."
+    ],
+    [
+      "1940-08-30",
+      "1941-04-10",
+      "Észak-Erdély: második bécsi döntés, augusztus 30. Magyar törvény: október 8.",
+      "Northern Transylvania: Second Vienna Award on 30 August. Hungarian law: 8 October."
+    ],
+    [
+      "1941-04-11",
+      "1941-12-31",
+      "Délvidék: a bevonulás kezdete április 11., a térkép április 13-án és 16-án változik. Magyar törvény: december 31. Jugoszlávia további felosztása nincs ábrázolva.",
+      "Southern campaign began 11 April. Map updates on 13 and 16 April; Hungarian law: 31 December. Other partitions of Yugoslavia are not shown."
+    ]
+  ]
+}

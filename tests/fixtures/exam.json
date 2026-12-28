@@ -1,0 +1,256 @@
+{
+  "description": "Trianon és következményei",
+  "sections": [
+    {
+      "title": "A békekötés",
+      "questions": [
+        {
+          "type": "single",
+          "topic": "Békekonferencia",
+          "prompt": "Mit javasolt Apponyi az érintett területek jövőjéről?",
+          "options": [
+            "Katonai döntést",
+            "Népszavazást",
+            "Azonnali felosztást"
+          ],
+          "answer": [
+            1
+          ],
+          "points": 2,
+          "explanation": "A lakókra bízta volna a döntést a hovatartozásukról.",
+          "evidence": "népszavazáson",
+          "source": "event:trianon"
+        },
+        {
+          "type": "multiple",
+          "topic": "Katonai előírások",
+          "prompt": "Mely állítások igazak a béke katonai feltételeire?",
+          "options": [
+            "Önkéntes belépés",
+            "Kötelező sorozás",
+            "Létszámkorlát",
+            "A tisztek nem számítottak bele a keretbe"
+          ],
+          "answer": [
+            0,
+            2
+          ],
+          "points": 2,
+          "explanation": "Az általános hadkötelezettség megszűnt, a létszámkorlát a tisztekre is vonatkozott.",
+          "evidence": "csak önként",
+          "source": "event:trianon"
+        },
+        {
+          "type": "boolean",
+          "topic": "Határok és népesség",
+          "prompt": "A régi és az új határokra számolt népesség különbsége a háborús halálesetek számát mutatja.",
+          "options": [
+            "Igaz",
+            "Hamis"
+          ],
+          "answer": [
+            1
+          ],
+          "points": 2,
+          "explanation": "Ugyanazt az 1910-es népességet két különböző területen számolták össze.",
+          "evidence": "halálesetek",
+          "source": "event:trianon"
+        },
+        {
+          "type": "match",
+          "topic": "Békekonferencia",
+          "prompt": "Párosítsd az eseményeket az időpontjukkal!",
+          "options": [
+            "1921. július",
+            "1920. január",
+            "1920. június"
+          ],
+          "answer": [
+            1,
+            2,
+            0
+          ],
+          "points": 3,
+          "explanation": "A januári felszólalást a júniusi aláírás követte. A hatálybalépésre több mint egy évet kellett várni.",
+          "evidence": "hatálybalépés",
+          "source": "event:trianon",
+          "items": [
+            "Apponyi beszéde",
+            "A béke aláírása",
+            "Hatálybalépés"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Összefüggések",
+      "questions": [
+        {
+          "type": "order",
+          "topic": "Békekonferencia",
+          "prompt": "Rendezd időrendbe az eseményeket a legkorábbitól!",
+          "options": [
+            "A béke aláírása",
+            "Apponyi beszéde",
+            "Az első bécsi döntés"
+          ],
+          "answer": [
+            1,
+            0,
+            2
+          ],
+          "points": 2,
+          "explanation": "Az 1920-as tárgyalás és aláírás után 1938-ban került sor a döntésre.",
+          "evidence": "Januári",
+          "source": "event:trianon",
+          "events": [
+            "trianon",
+            "beszed",
+            "becs"
+          ]
+        },
+        {
+          "type": "group",
+          "topic": "Határok és népesség",
+          "prompt": "Melyik határokhoz tartoznak az adatok?",
+          "options": [
+            "Régi határok",
+            "Új határok"
+          ],
+          "answer": [
+            1,
+            0,
+            1
+          ],
+          "points": 3,
+          "explanation": "A kisebb területhez a kisebb népességadat tartozik.",
+          "evidence": "népszámlálásnak",
+          "source": "event:trianon",
+          "items": [
+            "93 000 km²",
+            "18,26 millió fő",
+            "7,62 millió fő"
+          ]
+        },
+        {
+          "type": "chain",
+          "topic": "Határok és népesség",
+          "prompt": "Rendezd ok-okozati sorrendbe a lépéseket a határváltozástól kezdve!",
+          "options": [
+            "A két népességadat eltér.",
+            "Azonos összeírásból más településeket számolunk bele.",
+            "Megváltozik az országhatár."
+          ],
+          "answer": [
+            2,
+            1,
+            0
+          ],
+          "points": 2,
+          "explanation": "Az új határ megváltoztatja az összesítésbe kerülő települések körét, így más lesz az összeg.",
+          "evidence": "új országterületre",
+          "source": "event:trianon"
+        },
+        {
+          "type": "gap",
+          "topic": "Katonai előírások",
+          "prompt": "Egészítsd ki a mondatokat a szóbankból!",
+          "options": [
+            "35 000",
+            "tiszteket",
+            "93 000",
+            "civil lakosokat"
+          ],
+          "answer": [
+            0,
+            1
+          ],
+          "points": 2,
+          "explanation": "A 35 000 fős keretbe a tisztek is beletartoztak.",
+          "evidence": "felső határba",
+          "source": "event:trianon",
+          "items": [
+            "A hadsereg legfeljebb ___ főből állhatott.",
+            "A keretbe a ___ is beleszámították."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Források és ábrák",
+      "questions": [
+        {
+          "type": "source",
+          "topic": "Békekonferencia",
+          "prompt": "Értelmezd a részletet!",
+          "options": [
+            "Apponyi Albert",
+            "Magyarország",
+            "Franciaország",
+            "Horthy Miklós"
+          ],
+          "answer": [
+            0,
+            1
+          ],
+          "points": 2,
+          "explanation": "A magyar küldöttség vezetőjeként Apponyi ismertette a magyar álláspontot.",
+          "evidence": "szóban válaszolt",
+          "source": "event:beszed",
+          "items": [
+            "Ki szólalt fel?",
+            "Melyik államot képviselte?"
+          ],
+          "passage": "A magyar békeküldöttség vezetője Párizsban szóban válaszolt a Magyarországnak átadott békefeltételekre."
+        },
+        {
+          "type": "figure",
+          "topic": "Határok és népesség",
+          "prompt": "Olvasd le az ábráról a változás nagyságát!",
+          "options": [
+            "Kb. egyharmad",
+            "Kb. kétharmad",
+            "Kb. egytized"
+          ],
+          "answer": [
+            0,
+            1
+          ],
+          "points": 2,
+          "explanation": "A 93 ezer km² a korábbi 283 ezernek közel harmada.",
+          "evidence": "kétharmada",
+          "source": "event:trianon",
+          "items": [
+            "Mekkora rész maradt meg?",
+            "Mekkora rész került más államokhoz?"
+          ],
+          "embed": "chart:terulet"
+        },
+        {
+          "type": "map",
+          "topic": "Határok és népesség",
+          "prompt": "Azonosítsd a kiemelt országot és a hozzá tartozó békét!",
+          "options": [
+            "Ausztria",
+            "Magyarország",
+            "Saint-Germain",
+            "Trianon"
+          ],
+          "answer": [
+            1,
+            3
+          ],
+          "points": 2,
+          "explanation": "A térkép Magyarországot emeli ki. A magyar békét a Nagy-Trianon-palotában írták alá.",
+          "evidence": "Nagy-Trianon",
+          "source": "event:trianon",
+          "items": [
+            "Melyik országot jelöli az arany szín?",
+            "Hol írták alá a békéjét?"
+          ],
+          "highlight": "magyarorszag"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "description": "Check the claims, battles and results of the Norman Conquest.",
+  "sections": [
+    {
+      "title": "The year 1066",
+      "questions": [
+        {
+          "type": "single",
+          "topic": "Succession",
+          "prompt": "Who was crowned king straight after Edward the Confessor?",
+          "source": "term:witan",
+          "evidence": "The council of leading nobles and churchmen",
+          "explanation": "The Witan chose Harold.",
+          "options": [
+            "Harold Godwinson",
+            "William of Normandy",
+            "Harald Hardrada",
+            "Tostig"
+          ],
+          "answer": [
+            0
+          ],
+          "points": 1
+        },
+        {
+          "type": "input",
+          "topic": "Chronology",
+          "prompt": "In which year was the Battle of Hastings fought?",
+          "source": "event:invasion",
+          "evidence": "defeated King Harold near Hastings on 14 October 1066",
+          "explanation": "Hastings was fought in 1066.",
+          "inputType": "year",
+          "answer": [
+            "1066"
+          ],
+          "points": 1
+        },
+        {
+          "type": "multiple",
+          "topic": "Battles",
+          "prompt": "Who was killed at Stamford Bridge?",
+          "source": "event:stamford-bridge",
+          "evidence": "and Tostig were killed",
+          "explanation": "Both leaders of the invasion died.",
+          "options": [
+            "Harald Hardrada",
+            "Harold Godwinson",
+            "Tostig",
+            "William of Normandy"
+          ],
+          "answer": [
+            0,
+            2
+          ],
+          "points": 2
+        },
+        {
+          "type": "boolean",
+          "topic": "Battles",
+          "prompt": "William’s fleet sailed as soon as it was ready.",
+          "source": "event:invasion",
+          "evidence": "contrary winds kept it in port until late September",
+          "explanation": "The wind delayed it.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            1
+          ],
+          "points": 1
+        },
+        {
+          "type": "order",
+          "topic": "Chronology",
+          "prompt": "Put the events in order.",
+          "source": "section:north",
+          "evidence": "Harold rode north",
+          "explanation": "The order follows the dates.",
+          "options": [
+            "Norman landing and Hastings",
+            "Edward dies",
+            "Coronation of William",
+            "Battle of Fulford",
+            "Battle of Stamford Bridge"
+          ],
+          "events": [
+            "invasion",
+            "edward-dies",
+            "coronation",
+            "fulford",
+            "stamford-bridge"
+          ],
+          "answer": [
+            1,
+            3,
+            4,
+            0,
+            2
+          ],
+          "points": 4
+        },
+        {
+          "type": "match",
+          "topic": "People",
+          "prompt": "Match each person with a title.",
+          "source": "person:hardrada",
+          "evidence": "King of Norway who invaded northern England",
+          "explanation": "Harald ruled Norway.",
+          "items": [
+            "Harald Hardrada",
+            "William",
+            "Harold"
+          ],
+          "options": [
+            "King of Norway",
+            "Duke of Normandy",
+            "Earl of Wessex",
+            "Earl of Mercia",
+            "King of Denmark"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "points": 3
+        },
+        {
+          "type": "group",
+          "topic": "Battles",
+          "prompt": "Which side did each leader command?",
+          "source": "event:stamford-bridge",
+          "evidence": "attacked the invaders",
+          "explanation": "Harold fought the invaders in the north.",
+          "items": [
+            "Harald Hardrada",
+            "Tostig",
+            "Harold Godwinson"
+          ],
+          "options": [
+            "Invaders",
+            "Defenders"
+          ],
+          "answer": [
+            0,
+            0,
+            1
+          ],
+          "points": 3
+        },
+        {
+          "type": "chain",
+          "topic": "Cause and effect",
+          "prompt": "Build the chain of cause and effect.",
+          "source": "event:fulford",
+          "evidence": "meant that Harold had to come north himself",
+          "explanation": "Each step led to the next.",
+          "options": [
+            "Harold marches north",
+            "The northern earls are defeated",
+            "The south coast is left exposed",
+            "William lands without opposition"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "points": 3
+        },
+        {
+          "type": "gap",
+          "topic": "Terms",
+          "prompt": "Fill the gaps.",
+          "source": "term:shield-wall",
+          "evidence": "A close line of foot soldiers",
+          "explanation": "These are the two key terms.",
+          "items": [
+            "The English stood in a ___.",
+            "Harold was chosen by the ___."
+          ],
+          "options": [
+            "shield wall",
+            "Witan",
+            "castle",
+            "cavalry charge"
+          ],
+          "answer": [
+            0,
+            1
+          ],
+          "points": 2
+        }
+      ]
+    },
+    {
+      "title": "Sources and maps",
+      "questions": [
+        {
+          "type": "source",
+          "topic": "Government",
+          "prompt": "Read the source and answer.",
+          "source": "event:domesday",
+          "evidence": "to establish what was owed to him",
+          "explanation": "The survey served the king’s rights and revenue.",
+          "passage": "Adapted from the Anglo-Saxon Chronicle: the king wanted to know how much each landholder had.",
+          "items": [
+            "Which record did the inquiry produce?",
+            "Who ordered it?"
+          ],
+          "options": [
+            "Domesday Book",
+            "Bayeux Tapestry",
+            "Anglo-Saxon Chronicle",
+            "a list of castles",
+            "William",
+            "Harold",
+            "Edward",
+            "Harald"
+          ],
+          "optionTypes": [
+            "work",
+            "work",
+            "work",
+            "work",
+            "person",
+            "person",
+            "person",
+            "person"
+          ],
+          "answer": [
+            0,
+            4
+          ],
+          "points": 2
+        },
+        {
+          "type": "figure",
+          "topic": "Chronology",
+          "prompt": "Use the chart.",
+          "source": "section:south",
+          "evidence": "Three days after the victory in the north",
+          "explanation": "Read the values in the chart.",
+          "embed": "chart:days",
+          "items": [
+            "Which event came 5 days after Fulford?",
+            "Which came 24 days after it?"
+          ],
+          "options": [
+            "Stamford Bridge",
+            "Hastings",
+            "Norman landing",
+            "Coronation"
+          ],
+          "answer": [
+            0,
+            1
+          ],
+          "points": 2
+        },
+        {
+          "type": "map",
+          "topic": "Geography",
+          "prompt": "Name the numbered areas.",
+          "source": "section:south",
+          "evidence": "landed on the south coast",
+          "explanation": "William crossed from Normandy, in France, to England.",
+          "items": [
+            "Area 1",
+            "Area 2"
+          ],
+          "markers": [
+            {
+              "country": "england"
+            },
+            {
+              "country": "kingdom-of-france"
+            }
+          ],
+          "options": [
+            "England",
+            "Kingdom of France",
+            "Scotland",
+            "Sweden"
+          ],
+          "answer": [
+            0,
+            1
+          ],
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

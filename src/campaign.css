@@ -1,0 +1,78 @@
+.warMap .land{filter:saturate(.38) brightness(.66)}
+.warMap .focusLand{stroke:#302e25;stroke-width:1.55}
+.warMap .placeName,.warMap .focusName{opacity:.68}
+.warMap .axis,.militaryArt>ellipse{pointer-events:none}
+.warMap .axisName{font:600 16px var(--ui);stroke-width:4}
+.warMap .axis.retreat>path:first-child{stroke-dasharray:10 9}
+.warMap .axis.line>path{stroke-dasharray:2 6}
+.warMap .warSite{cursor:pointer;color:var(--ink);outline:none}
+.warSite circle{fill:#15120e;stroke:var(--person);stroke-width:1.5}
+.warSite.past{opacity:.6}
+.warSite:is(:hover,:focus-visible){opacity:1;color:#17130e}
+.warSite:is(:hover,:focus-visible) circle{fill:var(--person);stroke:white}
+.warMap .siteName,.warMap .siteDate{text-anchor:start;font:600 13px var(--ui);stroke-width:3;pointer-events:visiblePainted}
+.warMap .siteDate{fill:var(--person);font-size:11px}
+.warMap .subdued{opacity:.13}
+.warLegend,.warCaption{position:absolute;background:#120f0bf5;border:1px solid var(--rule);border-radius:8px;font:12px var(--ui);color:var(--ink);z-index:1}
+.warLegend{right:12px;bottom:68px;width:158px;max-height:52%;overflow:auto;overscroll-behavior:contain;padding:5px 8px;scrollbar-width:auto}
+.warCaption{top:12px;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 370px);padding:6px 10px;color:var(--person);pointer-events:none;text-align:center}
+@container (width < 640px){.warCaption{top:56px;max-width:calc(100% - 110px)}}
+.warLegend button{width:100%;min-height:25px;padding:4px 0;border:0;background:none;justify-content:flex-start;gap:6px;font-size:12px;line-height:1.25;text-align:left}
+.warLegend .warHead{justify-content:space-between;color:var(--person);font-weight:600}
+.warHead[aria-expanded=true] svg{transform:rotate(180deg)}
+.forceRow:before{content:'';flex:none;width:14px;height:4px;background:var(--team);border-radius:3px}
+.forceRow svg{flex:none;margin-left:auto;color:var(--person);width:10px}
+.forceRow[aria-pressed=false]{opacity:.55}
+.forceRow[aria-pressed=false] svg{visibility:hidden}
+.forceRow:hover{background:#ffffff12}
+.warLegend small{display:block;white-space:pre-line;font-size:11px;color:var(--muted);padding:4px 0;border-top:1px solid var(--edge)}
+.mapTime .warRange{font-size:11px;border:1px solid var(--rule);background:var(--panel);padding:4px 6px}
+.battleSummary{margin-top:5px;color:var(--ink)}
+/* The list stays in view while the legend shrinks over it. */
+.warLegend.gliding .warList{display:block!important}
+@media(prefers-reduced-motion:no-preference){
+ :is(.warHead,.legendHead) svg{transition:transform 220ms ease}
+ .militaryArt{animation:warStage .38s ease-out}
+ .axis>path:first-child:not(:last-child){animation:warPath .55s ease-out}
+ @keyframes warStage{from{opacity:.2}to{opacity:1}}
+ @keyframes warPath{from{stroke-width:1;opacity:.25}}
+}
+@container (height < 350px){
+ .warLegend{right:6px;bottom:48px;max-height:42%;width:135px}
+ .warCaption{top:38px;max-width:calc(100% - 90px);font-size:10px;padding:2px 6px}
+}
+@container (width < 400px){
+ .warLegend{width:128px}
+ .warCaption{top:54px;max-width:calc(100% - 60px)}
+ .mapTime .warRange{font-size:10px;padding:3px}
+}
+.mapViewport.narrowCampaign{--campaign-extra:28px}
+.narrowCampaign .mapTime{height:calc(44px + var(--campaign-extra));padding-top:var(--campaign-extra);background:#36191df7;border-color:#805044}
+.campaignHeading{position:absolute;inset:5px 10px auto;display:flex;align-items:center;justify-content:space-between;gap:6px;line-height:20px;white-space:nowrap}
+.campaignHeading strong{font:600 16px var(--serif);color:var(--person);overflow:hidden;text-overflow:ellipsis}
+.campaignHeading span{color:#d1bfa6;font-size:12px;font-variant-numeric:tabular-nums}
+.narrowCampaign .mapTime .mapYear{flex:0 0 94px;min-width:0;font-size:13px}
+.narrowCampaign :is(.warLegend,.mapLegend){bottom:calc(68px + var(--campaign-extra))}
+.narrowCampaign .mapPicker{bottom:calc(64px + var(--campaign-extra));max-height:calc(100% - 70px - var(--campaign-extra))}
+.narrowCampaign .compareHandle{bottom:calc(60px + var(--campaign-extra))}
+.overviewArt .axis>path:first-child{stroke-width:3.5}
+@container (height < 350px){
+ .narrowCampaign .mapTime{height:calc(36px + var(--campaign-extra))}
+ .narrowCampaign :is(.warLegend,.mapLegend){bottom:calc(48px + var(--campaign-extra));max-height:max(26px,100% - 120px)}
+ .narrowCampaign .mapPicker{bottom:calc(44px + var(--campaign-extra));max-height:calc(100% - 48px - var(--campaign-extra))}
+}
+@container (width < 420px){
+ .mapViewport .campaignHeading{inset:4px 7px auto;line-height:16px}
+ .campaignHeading strong{font-size:13px}
+ .campaignHeading span{font-size:10px}
+ .narrowCampaign .mapTime{gap:4px;padding-inline:5px}
+ .narrowCampaign .mapTime .mapYear{flex-basis:73px;font-size:11px}
+}
+@container (width < 340px){
+ .narrowCampaign .campaignHeading{display:grid;gap:0;line-height:12px}
+ .narrowCampaign .mapTime{--campaign-extra:36px}
+}
+@container (height < 150px){
+ .narrowCampaign .mapPicker{inset:2px;max-height:none}
+ .narrowCampaign .warCaption{display:none}
+}

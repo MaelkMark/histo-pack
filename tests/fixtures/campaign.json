@@ -1,0 +1,792 @@
+{
+  "event": "lengyel",
+  "pockets":[{"start":4,"end":6,"force":"de","center":[19.75,52.23],"rx":46,"ry":27}],
+  "focus": [
+    20.8,
+    51.95,
+    1.32
+  ],
+  "forces": {
+    "de": [
+      "Németország",
+      "Germany",
+      "#ff8873"
+    ],
+    "pl": [
+      "Lengyelország",
+      "Poland",
+      "#80caff"
+    ],
+    "sk": [
+      "Szlovákia",
+      "Slovakia",
+      "#f5c557"
+    ],
+    "su": [
+      "Szovjetunió",
+      "Soviet Union",
+      "#d8a1ff"
+    ]
+  },
+  "stages": [
+    [
+      "1939-09-01",
+      "Határ menti harcok",
+      "Border attacks"
+    ],
+    [
+      "1939-09-04",
+      "Lengyel visszavonulás",
+      "Polish withdrawal"
+    ],
+    [
+      "1939-09-08",
+      "Varsó előtere",
+      "Approach to Warsaw"
+    ],
+    [
+      "1939-09-09",
+      "Bzurai ellentámadás",
+      "Bzura counterattack"
+    ],
+    [
+      "1939-09-17",
+      "Szovjet támadás",
+      "Soviet invasion"
+    ],
+    [
+      "1939-09-20",
+      "Grodno védelme",
+      "Defence of Grodno"
+    ],
+    [
+      "1939-09-22",
+      "A Bzura után",
+      "After the Bzura"
+    ],
+    [
+      "1939-09-28",
+      "Varsó kapitulációja",
+      "Warsaw surrenders"
+    ],
+    [
+      "1939-10-02",
+      "Hel és Kock",
+      "Hel and Kock"
+    ],
+    [
+      "1939-10-06",
+      "A hadjárat vége",
+      "Campaign ends"
+    ]
+  ],
+  "sources": {
+    "plipn": {
+      "title": "IPN · September 1939: German and Soviet aggression",
+      "url": "https://eng.ipn.gov.pl/download/2/38666/A3.pdf"
+    },
+    "plushmm": {
+      "title": "USHMM · Invasion of Poland, Fall 1939",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939"
+    },
+    "plarmy": {
+      "title": "U.S. Army · The German Campaign in Poland, Part III",
+      "url": "https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-III.html"
+    },
+    "pleast": {
+      "title": "IPN · Soviet aggression, 17 September 1939",
+      "url": "https://eng.ipn.gov.pl/en/digital-resources/articles/7262%2CAnniversary-of-the-Soviet-aggression-on-Poland-from-17-September-1939.html"
+    },
+    "plwest": {
+      "title": "MSWiA · Westerplatte",
+      "url": "https://www.gov.pl/web/mswia/81-lat-temu-rozpoczela-sie-ii-wojna-swiatowa"
+    },
+    "plml": {
+      "title": "Mława · Bitwa pod Mławą",
+      "url": "https://www.mlawa.um.gov.pl/print/pdf/node/34122"
+    },
+    "plbz": {
+      "title": "BBN · Rocznica Bitwy nad Bzurą",
+      "url": "https://www.bbn.gov.pl/pl/wydarzenia/1416%2CRocznica-Bitwy-nad-Bzura.html"
+    },
+    "plwa": {
+      "title": "Archiwum Państwowe w Warszawie · 1939",
+      "url": "https://warszawa.ap.gov.pl/wp-content/uploads/2021/07/folder-lekki.pdf"
+    },
+    "plko": {
+      "title": "iPSB · Bitwa pod Kockiem",
+      "url": "https://www.ipsb.nina.gov.pl/a/artykul/bitwa-pod-kockiem-25-pazdziernika-1939-roku"
+    },
+    "plsk": {
+      "title": "ÚPN · Proti Poľsku",
+      "url": "https://www.upn.sk/publikacie_web/proti-polsku.pdf"
+    },
+    "plfront": {
+      "title": "IPN · Front Białoruski i Front Ukraiński",
+      "url": "https://szczecin.ipn.gov.pl/download/87/326356/IPNgotowydodatek.pdf"
+    }
+  },
+  "moves": [
+    {
+      "start": 0,
+      "end": 1,
+      "force": "de",
+      "hu": "4. hadsereg",
+      "en": "4th Army",
+      "path": [
+        [
+          15.9,
+          53.79
+        ],
+        [
+          17.1,
+          53.65
+        ],
+        [
+          18.48,
+          53.44
+        ]
+      ],
+      "type": "advance"
+    },
+    {
+      "start": 0,
+      "end": 1,
+      "force": "de",
+      "hu": "3. hadsereg",
+      "en": "3rd Army",
+      "path": [
+        [
+          20.56,
+          54.1
+        ],
+        [
+          20.15,
+          53.67
+        ],
+        [
+          20.37,
+          53.15
+        ]
+      ],
+      "type": "advance"
+    },
+    {
+      "start": 0,
+      "end": 2,
+      "force": "de",
+      "hu": "8. hadsereg",
+      "en": "8th Army",
+      "path": [
+        [
+          16.77,
+          51.49
+        ],
+        [
+          17.5,
+          51.71
+        ],
+        [
+          18.82,
+          51.76
+        ]
+      ],
+      "type": "advance"
+    },
+    {
+      "start": 0,
+      "end": 1,
+      "force": "de",
+      "hu": "10. hadsereg",
+      "en": "10th Army",
+      "path": [
+        [
+          17.54,
+          50.43
+        ],
+        [
+          18.51,
+          50.47
+        ],
+        [
+          19.17,
+          50.84
+        ]
+      ],
+      "type": "advance"
+    },
+    {
+      "start": 0,
+      "end": 1,
+      "force": "de",
+      "hu": "14. hadsereg",
+      "en": "14th Army",
+      "path": [
+        [
+          18.13,
+          49.88
+        ],
+        [
+          18.78,
+          50.33
+        ],
+        [
+          19.49,
+          50.1
+        ]
+      ],
+      "type": "advance"
+    },
+    {
+      "start": 0,
+      "end": 2,
+      "force": "sk",
+      "hu": "Szlovák erők",
+      "en": "Slovak forces",
+      "path": [
+        [
+          20.45,
+          48.95
+        ],
+        [
+          20.16,
+          49.15
+        ],
+        [
+          20.05,
+          49.5
+        ]
+      ],
+      "type": "advance"
+    },
+    {
+      "start": 0,
+      "end": 1,
+      "force": "pl",
+      "overview": false,
+      "hu": "Modlin",
+      "en": "Modlin",
+      "path": [
+        [
+          20.05,
+          52.93
+        ],
+        [
+          20.37,
+          53.03
+        ],
+        [
+          20.76,
+          53.02
+        ]
+      ],
+      "type": "line"
+    },
+    {
+      "start": 1,
+      "end": 2,
+      "force": "pl",
+      "hu": "Poznań",
+      "en": "Poznań",
+      "path": [
+        [
+          16.9,
+          52.41
+        ],
+        [
+          18.14,
+          52.45
+        ],
+        [
+          19.18,
+          52.31
+        ]
+      ],
+      "type": "retreat"
+    },
+    {
+      "start": 1,
+      "end": 2,
+      "force": "pl",
+      "overview": false,
+      "hu": "Pomorze",
+      "en": "Pomorze",
+      "path": [
+        [
+          18.2,
+          53.32
+        ],
+        [
+          18.7,
+          52.99
+        ],
+        [
+          19.46,
+          52.48
+        ]
+      ],
+      "type": "retreat"
+    },
+    {
+      "start": 1,
+      "end": 3,
+      "force": "de",
+      "hu": "3. hadsereg",
+      "en": "3rd Army",
+      "path": [
+        [
+          21.44,
+          53.64
+        ],
+        [
+          21.98,
+          53.14
+        ],
+        [
+          21.63,
+          52.61
+        ]
+      ],
+      "type": "advance"
+    },
+    {
+      "start": 1,
+      "end": 3,
+      "force": "de",
+      "hu": "10. hadsereg",
+      "en": "10th Army",
+      "path": [
+        [
+          19.18,
+          50.83
+        ],
+        [
+          19.7,
+          51.38
+        ],
+        [
+          20.9,
+          52.16
+        ]
+      ],
+      "type": "advance"
+    },
+    {
+      "start": 1,
+      "end": 4,
+      "force": "de",
+      "hu": "14. hadsereg",
+      "en": "14th Army",
+      "path": [
+        [
+          19.57,
+          50.13
+        ],
+        [
+          21.15,
+          49.97
+        ],
+        [
+          22.66,
+          49.85
+        ]
+      ],
+      "type": "advance"
+    },
+    {
+      "start": 2,
+      "end": 4,
+      "force": "de",
+      "hu": "XIX. hadtest",
+      "en": "XIX Corps",
+      "path": [
+        [
+          22.45,
+          53.52
+        ],
+        [
+          23.25,
+          52.9
+        ],
+        [
+          23.69,
+          52.1
+        ]
+      ],
+      "type": "advance"
+    },
+    {
+      "start": 3,
+      "end": 4,
+      "force": "pl",
+      "hu": "Poznań",
+      "en": "Poznań",
+      "path": [
+        [
+          18.87,
+          52.48
+        ],
+        [
+          19.12,
+          52.15
+        ],
+        [
+          19.23,
+          51.96
+        ]
+      ],
+      "type": "advance"
+    },
+    {
+      "start": 3,
+      "end": 4,
+      "force": "pl",
+      "hu": "Pomorze",
+      "en": "Pomorze",
+      "path": [
+        [
+          19.57,
+          52.58
+        ],
+        [
+          19.8,
+          52.33
+        ],
+        [
+          19.97,
+          52.08
+        ]
+      ],
+      "type": "advance"
+    },
+    {
+      "start": 3,
+      "end": 5,
+      "force": "de",
+      "hu": "8. hadsereg",
+      "en": "8th Army",
+      "path": [
+        [
+          18.78,
+          51.58
+        ],
+        [
+          19.38,
+          51.78
+        ],
+        [
+          19.55,
+          52.05
+        ]
+      ],
+      "type": "advance"
+    },
+    {
+      "start": 4,
+      "end": 5,
+      "force": "pl",
+      "overview": false,
+      "hu": "Kitörés",
+      "en": "Breakout",
+      "path": [
+        [
+          19.8,
+          52.25
+        ],
+        [
+          20.2,
+          52.52
+        ],
+        [
+          20.9,
+          52.32
+        ]
+      ],
+      "type": "retreat"
+    },
+    {
+      "start": 4,
+      "end": 5,
+      "force": "su",
+      "hu": "Belorusz front",
+      "en": "Belorussian Front",
+      "path": [
+        [
+          27.87,
+          54.32
+        ],
+        [
+          26.5,
+          54.51
+        ],
+        [
+          25.28,
+          54.69
+        ]
+      ],
+      "type": "advance"
+    },
+    {
+      "start": 4,
+      "end": 6,
+      "force": "su",
+      "hu": "Ukrán front",
+      "en": "Ukrainian Front",
+      "path": [
+        [
+          26.5,
+          49.67
+        ],
+        [
+          25.58,
+          49.54
+        ],
+        [
+          24.03,
+          49.84
+        ]
+      ],
+      "type": "advance"
+    },
+    {
+      "start": 5,
+      "end": 6,
+      "force": "su",
+      "hu": "Grodno felé",
+      "en": "To Grodno",
+      "path": [
+        [
+          25.8,
+          53.53
+        ],
+        [
+          24.94,
+          53.95
+        ],
+        [
+          23.84,
+          53.68
+        ]
+      ],
+      "type": "advance"
+    },
+    {
+      "start": 6,
+      "end": 7,
+      "force": "pl",
+      "hu": "Polesie",
+      "en": "Polesie",
+      "path": [
+        [
+          24.48,
+          51.83
+        ],
+        [
+          23.64,
+          51.61
+        ],
+        [
+          22.74,
+          51.65
+        ]
+      ],
+      "type": "retreat"
+    },
+    {
+      "start": 8,
+      "end": 8,
+      "force": "pl",
+      "hu": "Polesie",
+      "en": "Polesie",
+      "path": [
+        [
+          23.22,
+          51.72
+        ],
+        [
+          22.64,
+          51.72
+        ],
+        [
+          22.22,
+          51.63
+        ]
+      ],
+      "type": "advance"
+    }
+  ],
+  "sites": [
+    {
+      "title": "Westerplatte",
+      "first": "1939-09-01",
+      "last": "1939-09-07",
+      "x": 18.67,
+      "y": 54.41,
+      "icon": "khanda",
+      "forces": [
+        "pl",
+        "de"
+      ],
+      "summary": "A lengyel helyőrség hét nap után megadta magát.",
+      "body": "A Schleswig-Holstein a lengyel katonai raktárbázist lőtte. Henryk Sucharski őrnagy helyőrsége az elszigetelt állásokat védte. A lengyel belügyminisztérium 15 elesett és mintegy 30 sebesült védőt említ. A túlélők hadifogságba kerültek.",
+      "sources": [
+        "plwest"
+      ]
+    },
+    {
+      "title": "Mława",
+      "first": "1939-09-01",
+      "last": "1939-09-04",
+      "x": 20.38,
+      "y": 53.11,
+      "icon": "shield-halved",
+      "forces": [
+        "pl",
+        "de"
+      ],
+      "summary": "A lengyel Modlin hadsereg visszavonult.",
+      "body": "A német 3. hadsereg Kelet-Poroszországból támadott. A megerősített vonal a Varsó felé vezető utat fedezte. A védelem több napra feltartóztatta a támadókat, de a bekerítés veszélye miatt a lengyelek feladták állásaikat.",
+      "sources": [
+        "plml"
+      ]
+    },
+    {
+      "title": "Wieluń",
+      "first": "1939-09-01",
+      "last": "1939-09-01",
+      "x": 18.57,
+      "y": 51.22,
+      "icon": "jet-fighter",
+      "forces": [
+        "de",
+        "pl"
+      ],
+      "summary": "Német légitámadás érte a várost.",
+      "body": "A Luftwaffe a háború első reggelén bombázta Wieluńt. Lakóépületek is elpusztultak. A jel a megtámadott települést, nem egy repülőraj pontos helyzetét mutatja.",
+      "sources": [
+        "plipn"
+      ]
+    },
+    {
+      "title": "Hel",
+      "first": "1939-09-01",
+      "last": "1939-10-02",
+      "x": 18.8,
+      "y": 54.61,
+      "icon": "anchor",
+      "forces": [
+        "pl",
+        "de"
+      ],
+      "summary": "A félsziget védői október 2-án kapituláltak.",
+      "body": "A lengyel parti ütegek a német hadihajókkal is tűzharcot vívtak. A szárazföldről és a levegőből egyaránt támadott támaszpont Varsó eleste után is kitartott.",
+      "sources": [
+        "plipn"
+      ]
+    },
+    {
+      "title": "Schleswig-Holstein",
+      "first": "1939-09-01",
+      "last": "1939-09-01",
+      "x": 18.66,
+      "y": 54.4,
+      "icon": "ship",
+      "forces": [
+        "de"
+      ],
+      "summary": "A német csatahajó Westerplattét lőtte.",
+      "body": "A hajó tüze a lengyel katonai raktárbázis ellen irányult. A jel a kikötő térségét mutatja, nem a hajó pontos horgonyzási helyét.",
+      "sources": [
+        "plwest"
+      ]
+    },
+    {
+      "title": "Varsó",
+      "first": "1939-09-08",
+      "last": "1939-09-28",
+      "x": 21.01,
+      "y": 52.23,
+      "icon": "khanda",
+      "forces": [
+        "pl",
+        "de"
+      ],
+      "summary": "A lengyel főváros szeptember 28-án kapitulált.",
+      "body": "A német szárazföldi támadás szeptember 8-án érte el a fővárost. A védők visszaverték az első rohamokat. Az ostrom alatt a tüzérségi tűz és a légitámadások a polgári lakosságot is sújtották. A kapituláció nem jelentette a hadjárat azonnali végét.",
+      "sources": [
+        "plwa",
+        "plipn"
+      ]
+    },
+    {
+      "title": "Bzura",
+      "first": "1939-09-09",
+      "last": "1939-09-22",
+      "x": 19.4,
+      "y": 52.16,
+      "icon": "khanda",
+      "forces": [
+        "pl",
+        "de"
+      ],
+      "summary": "A lengyel ellentámadást a németek bekerítéssel törték meg.",
+      "body": "Tadeusz Kutrzeba tábornok vezetésével a Poznań és a Pomorze hadsereg a német déli hadseregcsoport északi szárnyát támadta. A kezdeti siker után a lengyelek védekezésbe szorultak. Az IPN szeptember 18-án zárja le a csatát; a BBN összefoglalója szeptember 22-ig számolja a harcokat.",
+      "sources": [
+        "plipn",
+        "plbz"
+      ]
+    },
+    {
+      "title": "Vilnius",
+      "first": "1939-09-18",
+      "last": "1939-09-19",
+      "x": 25.28,
+      "y": 54.69,
+      "icon": "shield-halved",
+      "forces": [
+        "pl",
+        "su"
+      ],
+      "summary": "A szovjet csapatok elfoglalták a várost.",
+      "body": "A város akkori lengyel neve Wilno volt. A keletről érkező szovjet támadással szemben helyi ellenállás bontakozott ki. A város védelme két napig tartott.",
+      "sources": [
+        "pleast"
+      ]
+    },
+    {
+      "title": "Grodno",
+      "first": "1939-09-20",
+      "last": "1939-09-21",
+      "x": 23.83,
+      "y": 53.68,
+      "icon": "khanda",
+      "forces": [
+        "pl",
+        "su"
+      ],
+      "summary": "A szovjet erők megtörték a város védelmét.",
+      "body": "Lengyel katonák és polgári önkéntesek szálltak szembe a szovjet páncélosokkal. A rövid városi harcot megtorlások követték. A dátumok az IPN által megadott időszakot jelölik.",
+      "sources": [
+        "pleast"
+      ]
+    },
+    {
+      "title": "Kock",
+      "first": "1939-10-02",
+      "last": "1939-10-06",
+      "x": 22.45,
+      "y": 51.64,
+      "icon": "khanda",
+      "forces": [
+        "pl",
+        "de"
+      ],
+      "summary": "Az utolsó nagy lengyel kötelék letette a fegyvert.",
+      "body": "Franciszek Kleeberg tábornok Polesie hadműveleti csoportja a német motorizált erőkkel küzdött. Az október 2–5-i harcok után a lőszerhiány miatt a parancsnok a kapituláció mellett döntött. Október 6-án a szervezett hadjárat lezárult, a lengyel ellenállás nem.",
+      "sources": [
+        "plko",
+        "plushmm"
+      ]
+    }
+  ]
+}

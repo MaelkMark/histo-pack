@@ -1,0 +1,127 @@
+{
+  "table:claims": {
+    "title": "The three claims",
+    "rows": [
+      [
+        "Claimant",
+        "Basis of the claim"
+      ],
+      [
+        "Harold Godwinson",
+        "Chosen by the Witan"
+      ],
+      [
+        "William of Normandy",
+        "A promise he said Edward had made"
+      ],
+      [
+        "Harald Hardrada",
+        "An earlier agreement between two kings"
+      ]
+    ]
+  },
+  "family-tree:godwin": {
+    "title": "Harold and his brothers",
+    "rows": [
+      [
+        "Godwin, Earl of Wessex"
+      ],
+      [
+        "Harold",
+        "Tostig",
+        "Gyrth",
+        "Leofwine"
+      ]
+    ]
+  },
+  "remember:dates": {
+    "title": "Remember",
+    "text": "Fulford: 20 September. Stamford Bridge: 25 September. Hastings: 14 October 1066."
+  },
+  "battle-map:campaign": {
+    "title": "From the Channel to Hastings · schematic",
+    "event": "invasion"
+  },
+  "chart:days": {
+    "title": "Days after the Battle of Fulford",
+    "rows": [
+      [
+        "Stamford Bridge",
+        5
+      ],
+      [
+        "Norman landing",
+        8
+      ],
+      [
+        "Hastings",
+        24
+      ]
+    ]
+  },
+  "figure:tapestry": {
+    "title": "The death of Harold on the Bayeux Tapestry",
+    "image": "images/tapestry.png",
+    "alt": "Embroidered scene of soldiers and horsemen under a Latin caption",
+    "source": "tapestry"
+  },
+  "document:caption": {
+    "title": "The words above the scene",
+    "text": "HIC HAROLD REX INTERFECTUS EST (Here King Harold has been killed).",
+    "credit": "Bayeux Tapestry caption, translated"
+  },
+  "figure:domesday": {
+    "title": "A page of Domesday Book",
+    "image": "images/domesday.png",
+    "alt": "Handwritten page with columns of Latin entries for Warwickshire",
+    "source": "domesday"
+  },
+  "quiz:claim": {
+    "title": "Who was chosen by the Witan?",
+    "mode": "single",
+    "options": [
+      "William of Normandy",
+      "Harold Godwinson",
+      "Harald Hardrada"
+    ],
+    "answer": "Harold Godwinson",
+    "why": "The Witan chose Harold, who was crowned the day after Edward died."
+  },
+  "quiz:claimants": {
+    "title": "Match each man with his land.",
+    "mode": "match",
+    "options": [
+      "William",
+      "Harald Hardrada",
+      "Harold"
+    ],
+    "answer": [
+      "Normandy",
+      "Norway",
+      "Wessex"
+    ],
+    "why": "William was duke of Normandy, Harald king of Norway and Harold earl of Wessex before he became king."
+  },
+  "quiz:order": {
+    "title": "Put the events of 1066 in order.",
+    "mode": "order",
+    "options": [
+      "Edward dies",
+      "Battle of Fulford",
+      "Stamford Bridge",
+      "William is crowned"
+    ],
+    "events": [
+      "edward-dies",
+      "fulford",
+      "stamford-bridge",
+      "coronation"
+    ]
+  },
+  "quiz:where": {
+    "title": "Click the kingdom that William conquered.",
+    "mode": "map",
+    "answer": "england",
+    "why": "William became king of England in 1066."
+  }
+}
