@@ -6,6 +6,8 @@ Write map.json, e.g.
 ```
 Use west, south, east, north in degrees. Fit only the relevant era and region, including markers and campaign routes. Use signed padded years (-0044-03-15), no year zero. Run python tools/make_atlas.py TOPIC --list before translating; key countries by exact dataset name, keep IDs stable across countries.json, scenes, quizzes and tests. Supply every label in the document language, including small territories. For every language, explicitly map even unchanged names and cover every date in historical aliases. Run --list again and review every label; validation checks coverage, not translation quality. Check each date visually; never infer sovereignty or ethnicity from a fill.
 
+Do not give a country a gray `color`: gray means unclassified or unnamed land.
+
 ## Alliance coloring
 
 The map defaults to Alliances when the atlas defines more than one distinct alliance name. Repeating one name over multiple date ranges does not count as multiple alliances. Otherwise the map defaults to Countries.

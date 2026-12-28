@@ -8,6 +8,7 @@ This project follows [Semantic Versioning](https://semver.org/).
 - The scene and linking guides no longer depend on particular example topics.
 - The sample data in the map, test and format guides is in English.
 - Special map layers, such as lost territory and routes, are listed at the top of the legend.
+- Countries are no longer colored gray automatically; gray is kept for unclassified and unnamed land.
 - The lightweight package no longer contains the Central European atlas files, and neither package includes the unused `atlas_ids.py`.
 
 ## 1.1.1

@@ -2,7 +2,7 @@ function mapColor(data,state,r) {
   const style=data.style||{};
   const group=style.alliances?.find(a=>a.from<=state.day && state.day.slice(0,7)<a.untilMonth && a.members.includes(r.id));
   const focus=r.id===style.focus;
-  const individual=style.countries?.[r.id]||'#655e50';
+  const individual=style.countries?.[r.id]||'#7a6a45';
   const base=data.generic?(group?.color||'#686859'):(focus?individual:group?.color||'#69794e');
   const neutral=state.scheme==='neutral';
   return {focus:focus&&!neutral,group:group?.[uiLang], allianceLabels:group?.labels?.[r.id]||[],

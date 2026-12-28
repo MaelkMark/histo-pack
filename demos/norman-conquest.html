@@ -3504,7 +3504,7 @@ function atlasDrawing(data) {
   const {active,height}=atlasGeometry(data);
   const palette={magyarorszag:'#89692e',monarchia:'#846332',ausztria:'#6b5b72',
     csehszlovakia:'#506f84',romania:'#506f84',shs:'#506f84',jugoszlavia:'#506f84',
-    lengyelorszag:'#69794e',nemetorszag:'#5a5951',szerbia:'#665b4c',bulgaria:'#796050'};
+    lengyelorszag:'#69794e',nemetorszag:'#4f5b86',szerbia:'#665b4c',bulgaria:'#796050'};
   return (day,key,raw)=>{
     const svg=atlasSvg('svg',{viewBox:'0 0 900 '+height,role:'img',
       'aria-label':tr('Közép-Európa','Central Europe')+' · '+day});
@@ -3515,7 +3515,7 @@ function atlasDrawing(data) {
     for(const r of active(data.first)) svg.append(atlasSvg('path',{d:r.d,fill:'url(#'+key+')','fill-rule':'evenodd'}));
     const rows=active(day,raw);
     for(const r of rows) svg.append(atlasSvg('path',{d:r.d,'data-id':r.id,'fill-rule':'evenodd',
-      fill:palette[r.id]||'#555e58',stroke:'#191b1e','stroke-width':1.7,'stroke-linejoin':'round'}));
+      fill:palette[r.id]||'#5b7467',stroke:'#191b1e','stroke-width':1.7,'stroke-linejoin':'round'}));
     for(const r of rows) {
       const {x,y,score}=r.label;
       const name=r.id==='shs'?tr('SHS Királyság','Kingdom of SCS'):r[uiLang];
@@ -3969,7 +3969,7 @@ function mapColor(data,state,r) {
   const style=data.style||{};
   const group=style.alliances?.find(a=>a.from<=state.day && state.day.slice(0,7)<a.untilMonth && a.members.includes(r.id));
   const focus=r.id===style.focus;
-  const individual=style.countries?.[r.id]||'#655e50';
+  const individual=style.countries?.[r.id]||'#7a6a45';
   const base=data.generic?(group?.color||'#686859'):(focus?individual:group?.color||'#69794e');
   const neutral=state.scheme==='neutral';
   return {focus:focus&&!neutral,group:group?.[uiLang], allianceLabels:group?.labels?.[r.id]||[],
