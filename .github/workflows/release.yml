@@ -43,6 +43,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          awk -v heading="## ${GITHUB_REF_NAME#v}" '$0 == heading {found=1; next} /^## / {found=0} found' CHANGELOG.md > notes.md
+          cat .github/release-description.md > notes.md
+          awk -v heading="## ${GITHUB_REF_NAME#v}" '$0 == heading {found=1; next} /^## / {found=0} found' CHANGELOG.md >> notes.md
           mapfile -t files < <(find release-files -type f | sort)
           gh release create "$GITHUB_REF_NAME" "${files[@]}" --verify-tag --title "histo-pack ${GITHUB_REF_NAME#v}" --notes-file notes.md
