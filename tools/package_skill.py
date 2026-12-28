@@ -1,4 +1,4 @@
-"""Package the shipped viewer. Use --gemini for the example-free 500 KB ZIP."""
+"""Package the shipped viewer. Use --lightweight for the example-free 500 KB ZIP."""
 import argparse
 from io import BytesIO
 from pathlib import Path
@@ -8,7 +8,7 @@ import shutil
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-GEMINI_LIMIT = 500_000
+LIGHTWEIGHT_LIMIT = 500_000
 TOPIC_MARKER = '/*TOPIC*/{"lang":"hu","title":"Histo-pack"}'
 TOPIC_PLACEHOLDER = '__HISTORY_DOC_TOPIC_JSON__'
 
@@ -16,7 +16,7 @@ TOPIC_PLACEHOLDER = '__HISTORY_DOC_TOPIC_JSON__'
 def minify_viewer(viewer):
     npx = shutil.which('npx.cmd' if os.name == 'nt' else 'npx')
     if not npx:
-        raise ValueError('The Gemini build needs Node.js and npx to run esbuild.')
+        raise ValueError('The lightweight build needs Node.js and npx to run esbuild.')
 
     for tag, loader in (('style', 'css'), ('script', 'js')):
         opening, closing = f'<{tag}>', f'</{tag}>'
@@ -41,21 +41,21 @@ def minify_viewer(viewer):
     return viewer
 
 
-def package(*, gemini=False):
-    files = ['SKILL.md', 'dist/viewer.html', 'atlas/source.json', 'templates/schema.json']
+def package(*, lightweight=False):
+    files = ['SKILL.md', 'LICENSE', 'THIRD_PARTY_NOTICES.md', 'dist/viewer.html', 'atlas/source.json', 'templates/schema.json']
     files.extend(f'tools/{name}.py' for name in (
         'atlas_ids', 'bundle', 'campaign', 'dates', 'exam', 'fetch_images', 'make_atlas',
         'markup', 'prepare_atlas', 'scale', 'scenes', 'shot', 'validate', 'version', 'workbook'))
     patterns = ['licenses/*.txt', 'templates/*.md']
-    if gemini:
+    if lightweight:
         files.extend(('tools/atlas_corrections.py', 'tools/edition.py', 'atlas/crosswalk.json'))
         patterns.append('atlas/central*.json')
     else:
         patterns.extend(f'examples/norman-conquest/**/*.{kind}' for kind in ('md', 'json', 'jpg', 'png'))
     for pattern in patterns:
         files.extend(p.relative_to(ROOT).as_posix() for p in ROOT.glob(pattern))
-    if gemini:
-        package_gemini(files)
+    if lightweight:
+        package_lightweight(files)
         return
     archive = ROOT / 'dist/histo-pack.skill'
     with ZipFile(archive, 'w', compression=ZIP_DEFLATED) as out:
@@ -65,7 +65,7 @@ def package(*, gemini=False):
     print(f'{archive} and .zip ({len(files)} files, {archive.stat().st_size:,} bytes each)')
 
 
-def package_gemini(files):
+def package_lightweight(files):
     viewer = minify_viewer((ROOT / 'dist/viewer.html').read_text('utf-8'))
     archive = BytesIO()
     with ZipFile(archive, 'w', compression=ZIP_DEFLATED, compresslevel=9) as out:
@@ -83,17 +83,17 @@ def package_gemini(files):
                 data = data.replace(b' Exact JSON shape: [Hastings](../examples/norman-conquest/campaigns/invasion.json).', b'')
             out.writestr('histo-pack/' + name, data)
     size = archive.tell()
-    if size >= GEMINI_LIMIT:
-        raise ValueError(f'Gemini ZIP is {size:,} bytes; it must be below {GEMINI_LIMIT:,}.')
-    output = ROOT / 'dist/histo-pack-gemini.zip'
+    if size >= LIGHTWEIGHT_LIMIT:
+        raise ValueError(f'Lightweight ZIP is {size:,} bytes; it must be below {LIGHTWEIGHT_LIMIT:,}.')
+    output = ROOT / 'dist/histo-pack-lightweight.zip'
     output.write_bytes(archive.getbuffer())
     print(f'{output} ({len(files)} files, {size:,} bytes)')
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--gemini', action='store_true', help='build only the compact Gemini ZIP')
+    parser.add_argument('--lightweight', action='store_true', help='build only the compact ZIP')
     try:
-        package(gemini=parser.parse_args().gemini)
+        package(lightweight=parser.parse_args().lightweight)
     except (ValueError, subprocess.CalledProcessError) as error:
         parser.exit(1, f'{error}\n')

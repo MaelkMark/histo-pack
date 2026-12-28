@@ -25,7 +25,7 @@ The agent writes only the content (Markdown and JSON). A prebuilt viewer and Pyt
 git clone https://github.com/MaelkMark/histo-pack ~/.claude/skills/histo-pack
 ```
 
-**Other agents:** download the skill package from the Releases page and upload or unpack it where your agent reads skills. A smaller package without the example is provided for tools with a 500 KB upload limit.
+**Other agents:** download the skill package from the Releases page and upload or unpack it where your agent reads skills. For tools with a 500 KB upload limit, use `histo-pack-lightweight.zip`, which leaves out the example.
 
 **Requirements:** Python 3.12, no extra packages. Internet access while building, for research and the first download of map data. Chrome or Edge for automatic screenshots. The finished document needs only a browser.
 
