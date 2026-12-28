@@ -40,3 +40,17 @@ test('places-only scene centers and zooms on the city',()=>{
   assert.deepEqual(view.slice(0,2),[37.6,55.7]);
   assert.ok(view[2]>12 && view[2]<=64);
 });
+
+test('losses compare one country across two dates, on any atlas',()=>{
+  const borders=vm.createContext({tr:(_hu,en)=>en,uiLang:'en',atlasDate:day=>day});
+  vm.runInContext(readFileSync(new URL('../src/map-scenes.js',import.meta.url),'utf8')
+    .replace(/^import .*$/gm,''),borders);
+  const rows={'1914-01-01':[{id:'germany',d:'A',en:'Germany'},{id:'france',d:'F',en:'France'}],
+    '1920-01-10':[{id:'germany',d:'B',en:'Germany'}]};
+  const geometry={active:day=>rows[day]||[]};
+  const found=borders.lostAreas({country:'germany',since:'1914-01-01'},{regionPaths:{}},{day:'1920-01-10'},geometry);
+  assert.equal(found.before.join(),'A');
+  assert.equal(found.after.join(),'B');
+  assert.equal(found.label,'Germany · territory lost · 1914 → 1920');
+  assert.equal(borders.lostAreas(true,{regionPaths:{}},{},geometry),null);
+});

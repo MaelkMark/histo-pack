@@ -1,6 +1,7 @@
 .mapCanvas>.peerMap,.peerMap>svg{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
 .sceneArt path,.sceneArt polyline{stroke-linejoin:round;stroke-linecap:round}
 .historicLine{stroke:#f3c764;stroke-width:2.6;stroke-dasharray:6 4;fill:#c9a14a55}
+.priorLine{fill:none;stroke:#f3c764;stroke-width:2;stroke-dasharray:3 4}
 .modernLine{fill:none;stroke:#9fd3c1;stroke-width:2.3;stroke-dasharray:3 5}
 .treatyLine{fill:none;stroke:#f7d284;stroke-width:2.2;stroke-dasharray:8 4}
 .routeArrow{fill:none;stroke:#f7a58d;stroke-width:3}

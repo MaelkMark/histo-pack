@@ -1,3 +1,22 @@
+// Outlines held before and after a loss. A country ID works on any atlas;
+// true is the Trianon edition's fixed pair of county and treaty outlines.
+function lostAreas(losses,data,state,geometry){
+  if(losses===true) return data.regionPaths.hu1921 ? {
+    before:[geometry.paths('hu1910')],after:[geometry.paths('hu1921')],
+    label:tr('Elcsatolt terület · 1910 → 1921','Territory lost · 1910 → 1921')} : null;
+  if(!losses) return null;
+  const held=day=>geometry.active(day,state.raw).filter(r=>r.id===losses.country);
+  const before=held(losses.since),after=held(state.day);
+  if(!before.length) return null;
+  const year=day=>{
+    const value=Number(atlasDate(day).match(/^-?\d+/)[0]);
+    return value<0?tr('Kr. e. '+-value,-value+' BCE'):value;
+  };
+  return {before:before.map(r=>r.d),after:after.map(r=>r.d),outline:true,
+    label:(after[0]||before[0])[uiLang]+' · '+tr('elveszített terület','territory lost')+' · '+
+      year(losses.since)+' → '+year(state.day)};
+}
+
 // Scene-specific layer choices are temporary. An explicit user change wins.
 function sceneController(data,geometry,state,panels,clock,render){
   const [west,south,east,north]=data.bounds;
@@ -72,21 +91,27 @@ function sceneGraphics(panel,data,state,geometry) {
   const prewar=edited && state.day<'1918-10-28' && !!data.regionPaths.hu1910;
   const event=state.scene;
   const route=event?.arrows?.length && state.routes && event.day===state.day;
-  const losses=event?.losses && data.regionPaths.hu1921 && state.transfers && !state.compare && event.day===state.day;
+  const lost=state.transfers && !state.compare && event?.day===state.day
+    ? lostAreas(event.losses,data,state,geometry) : null;
   const region=name=>geometry.paths(name);
   if(!state.locator){
     if(prewar){
       overlay.append(atlasSvg('path',{d:region('hu1910'),class:'historicLine','vector-effect':'non-scaling-stroke'}));
       panel.extras.push(['historic',tr('Magyarország · 1910','Hungary · 1910')]);
     }
-    if(losses){
+    if(lost){
       const mask=atlasSvg('mask',{id:key+'-loss',maskUnits:'userSpaceOnUse',x:0,y:0,width:900,height:geometry.height});
-      mask.append(atlasSvg('path',{d:region('hu1910'),fill:'white'}),atlasSvg('path',{d:region('hu1921'),fill:'black'}));
+      // One path each: overlapping records in a single path would cancel out under evenodd.
+      for(const [shapes,fill] of [[lost.before,'white'],[lost.after,'black']])
+        for(const d of shapes) mask.append(atlasSvg('path',{d,fill,'fill-rule':'evenodd'}));
       const pattern=atlasSvg('pattern',{id:key+'-stripes',width:15,height:15,patternUnits:'userSpaceOnUse'});
       pattern.append(atlasSvg('path',{d:'M0 0L15 15',stroke:'#e8bd66','stroke-width':1.6}));
       overlay.append(mask,pattern,atlasSvg('rect',{width:900,height:geometry.height,fill:'url(#'+key+'-stripes)',mask:'url(#'+key+'-loss)',class:'lostArea'}));
-      overlay.append(atlasSvg('path',{d:region('hu1921'),class:'treatyLine','vector-effect':'non-scaling-stroke'}));
-      panel.extras.push(['lost',tr('Elcsatolt terület · 1910 → 1921','Territory lost · 1910 → 1921')]);
+      if(lost.outline) for(const d of lost.before)
+        overlay.append(atlasSvg('path',{d,class:'priorLine','vector-effect':'non-scaling-stroke'}));
+      for(const d of lost.after)
+        overlay.append(atlasSvg('path',{d,class:'treatyLine','vector-effect':'non-scaling-stroke'}));
+      panel.extras.push(['lost',lost.label]);
     }
     if(state.modern&&data.regionPaths.hu2019){
       overlay.append(atlasSvg('path',{d:region('hu2019'),class:'modernLine','vector-effect':'non-scaling-stroke'}));
