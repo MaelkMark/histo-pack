@@ -4527,16 +4527,17 @@ function updateMapLegend(panel,state) {
   }
   const list=panel.legendRows;
   list.replaceChildren();
+  // Special layers come first, so a long country list cannot push them out of view.
+  for(const [cls,name] of new Map([...(panel.extras||[]),...(panel.peer?.extras||[])])){
+    const row=node('div','',name);
+    row.prepend(node('i',cls));list.append(row);
+  }
   for(const [color,names] of swatches){
     const row=node('div','',[...names].join(' · '));
     const swatch=node('i');
     swatch.style.background=color;
     row.prepend(swatch);
     list.append(row);
-  }
-  for(const [cls,name] of new Map([...(panel.extras||[]),...(panel.peer?.extras||[])])){
-    const row=node('div','',name);
-    row.prepend(node('i',cls));list.append(row);
   }
   if(state.locator) list.replaceChildren();
 }
