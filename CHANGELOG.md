@@ -2,7 +2,7 @@
 
 This project follows [Semantic Versioning](https://semver.org/).
 
-## Unreleased
+## 1.2.0
 
 - The territory loss overlay works with any map: a scene names a country and an earlier date (`"losses": {"country": "germany", "since": "1914-01-01"}`). The validator now rejects `"losses": true` on maps built from `map.json`, where it had no effect.
 - The scene and linking guides no longer depend on particular example topics.
