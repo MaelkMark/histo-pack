@@ -6,6 +6,7 @@ This project follows [Semantic Versioning](https://semver.org/).
 
 - The territory loss overlay works with any map: a scene names a country and an earlier date (`"losses": {"country": "germany", "since": "1914-01-01"}`). The validator now rejects `"losses": true` on maps built from `map.json`, where it had no effect.
 - The scene and linking guides no longer depend on particular example topics.
+- The sample data in the map, test and format guides is in English.
 - The lightweight package no longer contains the Central European atlas files, and neither package includes the unused `atlas_ids.py`.
 
 ## 1.1.1

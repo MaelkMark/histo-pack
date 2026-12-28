@@ -6,7 +6,7 @@ One .md file per record in events/, people/, terms/ and sections/. Filename stem
 After metadata: blank-line-separated paragraphs. First paragraph is the lead. After the lead, events require 2/4/6 body paragraphs minimum for short/medium/long. preferences.json descriptions.length overrides length; default medium. No Markdown lists. Embeds work only in sections. Headings (##), tables and embeds do not count. Use **bold**, *italic*, and [[person:id|label]], [[country:id|label]], [[event:id|label]], [[term:id|label]], [[url:source-id|label]]. URL IDs resolve via sources.json; an absolute HTTP(S) URL also works. Use pipe tables with a header and --- divider. No raw HTML.
 Textbook embed syntax: ![[figure:id]], ![[table:id]], ![[chart:id]], ![[battle-map:id]], ![[family-tree:id]], ![[document:id]], ![[quiz:id]]. See [WORKBOOK.md](./WORKBOOK.md) for the register and Remember boxes.
 ## Timeline
-Optional topic.json timeline: {"first":1918,"last":1941,"categories":["Politika","Gazdaság"],"periods":[[1918,"Forradalmak"],[1920,"Konszolidáció"]],"focus":[1920,1921]}. Bounds and focus are inclusive years, period starts are ordered. Bounds expand to include all events. Omit configuration for automatic bounds. Use the optional event field short for a compact label. Full titles remain in articles and previews. Omit end for a point. An interval includes its final day, month or year at the stated precision.
+Optional topic.json timeline: {"first":1918,"last":1941,"categories":["Politics","Economy"],"periods":[[1918,"Revolutions"],[1920,"Consolidation"]],"focus":[1920,1921]}. Bounds and focus are inclusive years, period starts are ordered. Bounds expand to include all events. Omit configuration for automatic bounds. Use the optional event field short for a compact label. Full titles remain in articles and previews. Omit end for a point. An interval includes its final day, month or year at the stated precision.
 Optional timeline.ticks: increasing years within the bounds for initial labels. Zoomed views calculate their own labels.
 Events and people may list countries as an array of stable IDs from countries.json. Optional country color uses #RRGGBB. Multiple selected countries match any linked country. Untagged entries remain visible until a country filter is applied. Lifespans use born and died, clipped to the topic scale.
 
@@ -21,9 +21,9 @@ For every person, use their name as `title`, and supply `roles`, `groups`, `born
 
 Optional person portrait: set "portrait":"images/apponyi.jpg" and "portraitSource":"photo-apponyi". Place the local JPEG, PNG or WebP under images/ (simple ASCII filename, letters, digits, hyphens or underscores). Add a sources.json record with photographer, collection, license and source URL. Omit both fields for initials. Invalid file references fail validation; browser decode errors retain initials.
 
-Minimum event example (events/fordulat.md, schematic structure only; replace each paragraph with researched prose):
+Minimum event example (events/turning-point.md, schematic structure only; replace each paragraph with researched prose):
 ```
-{"title":"Fordulat","date":"1241","category":"Politika","sources":["unverified"]}
+{"title":"Turning point","date":"1241","category":"Politics","sources":["unverified"]}
 
 Lead.
 

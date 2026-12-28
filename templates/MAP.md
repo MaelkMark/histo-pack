@@ -2,7 +2,7 @@
 
 Write map.json, e.g.
 ```json
-{"first":"1241-01-01","last":"1242-12-31","initial":"1241-04-11","bounds":[14,44,26,52],"countries":{"Hungary":{"id":"hungary","name":"Magyar Királyság","color":"#506f84"}},"cities":{"muhi":{"name":"Muhi","lon":20.93,"lat":47.98}},"dates":{"1241-04-11":"Muhi"}}
+{"first":"1241-01-01","last":"1242-12-31","initial":"1241-04-11","bounds":[14,44,26,52],"countries":{"Hungary":{"id":"hungary","name":"Kingdom of Hungary","color":"#506f84"}},"cities":{"muhi":{"name":"Muhi","lon":20.93,"lat":47.98}},"dates":{"1241-04-11":"Muhi"}}
 ```
 Use west, south, east, north in degrees. Fit only the relevant era and region, including markers and campaign routes. Use signed padded years (-0044-03-15), no year zero. Run python tools/make_atlas.py TOPIC --list before translating; key countries by exact dataset name, keep IDs stable across countries.json, scenes, quizzes and tests. Supply every label in the document language, including small territories. For every language, explicitly map even unchanged names and cover every date in historical aliases. Run --list again and review every label; validation checks coverage, not translation quality. Check each date visually; never infer sovereignty or ethnicity from a fill.
 
@@ -17,7 +17,7 @@ The map defaults to Alliances when the atlas defines more than one distinct alli
 
 `alliances` contains entries such as:
 ```json
-{"name":"USA és partnerei","color":"#506f84","from":"1949-04-04","to":"1952-02-01","members":["usa","norway"],"labels":{"norway":["NATO-alapító"]}}
+{"name":"USA and partners","color":"#506f84","from":"1949-04-04","to":"1952-02-01","members":["usa","norway"],"labels":{"norway":["NATO founding member"]}}
 ```
 The range includes `from` and ends at the beginning of the month containing `to`. The example illustrates the format, not a complete membership list. Use documented dates and aligned month boundaries. The legend shows each active fill once, listing its distinct group names; hover labels do not enter the legend.
 
