@@ -2,6 +2,10 @@
 
 This project follows [Semantic Versioning](https://semver.org/).
 
+## 1.1.1
+
+- Timeline month and day labels use numeric English dates in the English interface.
+
 ## 1.1.0
 
 First public release, as **histo-pack** (previously `history-doc`).
