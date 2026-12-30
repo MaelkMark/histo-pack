@@ -19,15 +19,54 @@ The agent writes only the content (Markdown and JSON). A prebuilt viewer and Pyt
 
 ## Install
 
-**Claude Code**
+Download the latest release of histo-pack from the [Releases page](https://github.com/MaelkMark/histo-pack/releases/latest). Choose the appropriate file for your agent.
 
+You can use the skill with Claude for free, ChatGPT requires a paid subscription. It doesn't work with Gemini for whatever reason.
+The skill can also be used with any other agents that support skill files, by uploading or unpacking the downloaded package.
+
+### Claude
+
+1. Open Claude and navigate to Plugins
+2. Click the "Add" button and select "Upload Plugin".
+3. Choose the downloaded `histo-pack.skill` file and confirm.
+
+Claude can't fetch the map data automatically, so you need to download it manually and send it to Claude. It will tell you when it needs the map data and how you can download it.
+
+### ChatGPT (paid)
+
+1. Open ChatGPT and navigate to the Plugins section.
+2. Go to the "Skills" tab.
+3. Click the "Add" button and select "Upload from your computer".
+4. Choose the downloaded `histo-pack.skill` file and confirm.
+
+### Claude Code
+
+Install the latest release into your skills folder.
+
+Windows PowerShell:
+
+```powershell
+iwr https://github.com/MaelkMark/histo-pack/releases/latest/download/histo-pack.zip -OutFile histo-pack.zip
+Expand-Archive histo-pack.zip "$HOME\.claude\skills"
 ```
-git clone https://github.com/MaelkMark/histo-pack ~/.claude/skills/histo-pack
+
+macOS, Linux or Git Bash:
+
+```bash
+curl -LO https://github.com/MaelkMark/histo-pack/releases/latest/download/histo-pack.zip
+unzip histo-pack.zip -d ~/.claude/skills
 ```
 
-**Other agents:** download the skill package from the Releases page and upload or unpack it where your agent reads skills. For tools with a 500 KB upload limit, use `histo-pack-lightweight.zip`, which leaves out the example.
+To update, delete the `histo-pack` folder in the skills folder first, then install again.
 
-**Requirements:** Python 3.12, no extra packages. Internet access while building, for research and the first download of map data. Chrome or Edge for automatic screenshots. The finished document needs only a browser.
+
+### Other agents
+
+Download the skill package from the Releases page and upload or unpack it where your agent reads skills. For tools with a 500 KB upload limit, use `histo-pack-lightweight.zip`, which leaves out the example.
+
+## Requirements
+
+Python 3.12, no extra packages. Internet access while building, for research and the first download of map data. Chrome or Edge for automatic screenshots. The finished document needs only a browser.
 
 ## Use
 
@@ -39,7 +78,7 @@ It asks what it needs to know (or takes the defaults), writes the content, check
 
 To build the example yourself:
 
-```
+```bash
 python tools/validate.py examples/norman-conquest
 python tools/bundle.py examples/norman-conquest norman-conquest.html
 ```
