@@ -44,6 +44,8 @@ function campaignControls(panel,state,clock,render){
   const caption=node('div','warCaption');
   const range=action('',()=>{
     clock.stop();state.limited=!state.limited;
+    // Asking for the campaign range also switches a hidden battle map back on.
+    if(state.limited&&!state.military) state.remember('military',true);
     state.overview=state.limited&&state.military&&!state.compare;
     if(state.overview) state.day=campaignAt(state.day,state).stages[0][0];
     render();
