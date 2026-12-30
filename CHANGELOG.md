@@ -2,7 +2,7 @@
 
 This project follows [Semantic Versioning](https://semver.org/).
 
-## Unreleased
+## 1.3.0
 
 - The play button now tours the events: the date glides to each one and pauses on it, with its name on the map and its article open. It no longer stops at border changes or event end dates. The speed setting sets the length of the pause.
 - Space plays and pauses the map.

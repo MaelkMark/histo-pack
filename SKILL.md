@@ -2,7 +2,7 @@
 name: histo-pack
 description: Create, extend, or update the framework of a single-file offline history study document with a regional atlas, timeline, people, terms, optional textbook, battle overlays and a practice exam.
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 ## Version
