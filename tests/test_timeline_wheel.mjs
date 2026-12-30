@@ -52,12 +52,12 @@ test('timeline wheel pans without changing zoom and preserves other wheel action
     ResizeObserver:class {observe(){}},
     node:element,topic:{start:'start'},timeline:'Timeline',tr:(hu)=>hu,
     clamp:(value,min,max)=>Math.max(min,Math.min(max,value)),
-    scaleTicks:()=>[],Math,innerHeight:900,phone:{matches:false,addEventListener(){}}
+    scaleTicks:()=>[],instant:Number,Math,innerHeight:900,phone:{matches:false,addEventListener(){}}
   });
-  mount({querySelector:()=>panel},{
+  const timeline=mount({querySelector:()=>panel},{
     first:0,last:10,groups:[],bands:[],yearText:String
   },false,()=>{});
-  const chart=panel.children[0],rows=chart.children[1];
+  const chart=panel.children[0],rows=chart.children.at(-1);
   const send=options=>{
     const event={deltaX:0,deltaY:0,deltaMode:0,shiftKey:false,ctrlKey:false,metaKey:false,
       clientX:600,preventDefault(){this.defaultPrevented=true},...options};
@@ -81,4 +81,15 @@ test('timeline wheel pans without changing zoom and preserves other wheel action
   assert.equal(Number(chart.dataset.left),0);
   send({deltaX:100000});
   assert.equal(Number(chart.dataset.left),10-span);
+  // A new map date pans the view to keep its line off the edges, except at the ends.
+  const position=date=>(date-Number(chart.dataset.left))/span;
+  timeline.markDate('5');
+  assert.ok(position(5)>.17 && position(5)<.83);
+  timeline.markDate('0');
+  assert.equal(Number(chart.dataset.left),0);
+  timeline.markDate('10');
+  assert.equal(Number(chart.dataset.left),10-span);
+  send({deltaX:-100000});
+  timeline.markDate('10');
+  assert.equal(Number(chart.dataset.left),0,'the same date leaves the reader\'s pan alone');
 });

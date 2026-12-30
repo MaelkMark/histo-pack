@@ -296,6 +296,10 @@ button,.filterMenu,.filterRow,.filterRow input,.strip .ph,.bookMap .ph,summary{u
 .yearLine,.chapterRange{position:absolute;top:0;bottom:2px;border-left:1px solid var(--edge)}
 .chapterRange{border:1px dashed var(--brass);background:#c9a14a24;border-radius:8px}
 .lane{border-top:1px solid var(--edge)}
+.dateCursor{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--brass);opacity:.6;pointer-events:none}
+/* A halo in the background colour breaks the date line around any text it crosses. */
+.markText,.tick{text-shadow:0 0 2px #211b14,0 0 2px #211b14,0 0 3px #211b14}
+.timeAxis .tick{z-index:1}
 .category{display:block;line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:24px;padding-right:4px;font-weight:600}
 .mini .category{line-height:12px}
 .category::before{content:"";position:absolute;left:10px;top:50%;transform:translateY(-50%);width:8px;height:8px;border-radius:50%;background:var(--lane)}
@@ -1548,7 +1552,10 @@ function mountTimeline(view,data,compact,select) {
   const scroller=node('div','timeRows');
   const canvas=node('div','timeCanvas');
   scroller.append(canvas);
-  chart.append(axis,scroller);
+  // The map's date. Placed here so it lies over the period bands but under the event rows.
+  const cursor=node('i','dateCursor');
+  cursor.hidden=true;
+  chart.append(axis,cursor,scroller);
   panel.append(chart);
   const {first,last,groups,bands,yearText}=data;
   let focus=data.focus;
@@ -1565,6 +1572,17 @@ function mountTimeline(view,data,compact,select) {
   let visible=groups;
   let width=0;
   const project=t=>(t-left)*width/span;
+  let marked=null, follow=false;
+  // The pan that keeps the date line clear of both edges, as far as the ends of the timeline allow.
+  function followed(){
+    const edge=span*.18;
+    return clamp(clamp(left,marked+edge-span,marked-edge),first,last-span);
+  }
+  function placeCursor(){
+    const x=marked===null||width<1?-1:project(marked);
+    cursor.hidden=x<0||x>width;
+    if(!cursor.hidden) cursor.style.left=(origin+x)+'px';
+  }
     const tip=node('div','timeTip');
   tip.hidden=true;
   tip.setAttribute('role','tooltip');
@@ -1721,6 +1739,11 @@ function mountTimeline(view,data,compact,select) {
       chart.dataset.span=span;
       chart.dataset.left=left;
     }
+    if(follow){
+      follow=false;
+      left=followed();
+      chart.dataset.left=left;
+    }
     const saved=scroller.scrollTop;
     axis.replaceChildren();
     canvas.replaceChildren();
@@ -1776,6 +1799,7 @@ function mountTimeline(view,data,compact,select) {
       y+=height;
     }
     canvas.style.height=y+'px';
+    placeCursor();
     scroller.scrollTop=saved;
     panel.fitContent(y+(mini?64:40),auto,fit?.height);
   }
@@ -1791,13 +1815,26 @@ function mountTimeline(view,data,compact,select) {
     if(chart.clientWidth && chart.clientWidth!==previousWidth) {
       previousWidth=chart.clientWidth;
       resized();
-    }
+    // The date changed while this timeline was hidden.
+    } else if(chart.clientWidth && follow) draw();
   }).observe(chart);
   if(!compact) window.addEventListener('resize',()=>requestAnimationFrame(resized));
-  document.fonts.ready.then(()=>{fit=null;widths.clear();draw(true)});
+  document.fonts.ready.then(()=>{fit=null;widths.clear();follow=marked!==null;draw(true)});
   phone.addEventListener('change',()=>{fit=null;forced=true;zoomed=false;left=first;span=last-first;draw(true)});
   draw(true);
   return {
+    // Only a new date moves the view, so the reader can still pan away from the line.
+    markDate(date){
+      const next=instant(date);
+      if(next===marked) return;
+      marked=next;
+      follow=true;
+      if(chart.clientWidth && width>0){
+        if(followed()!==left) return draw();
+        follow=false;
+      }
+      placeCursor();
+    },
     // keep: mark the event without moving the reader's position or zoom.
     reveal(key,keep=false){
       if(compact){const e=topic.records[key];focus=[parseInt(e.date),parseInt(e.end||e.date)]}
@@ -3420,6 +3457,9 @@ function mountContent() {
   });
   const mini=mountTimeline(views[3],data,true,key=>openRecord(views[3],key));
   views[3].mini=mini;
+  // Each tab's map reports its date to the timeline above it.
+  views[0].timeline=full;
+  views[3].timeline=mini;
   routes.event=key=>locationAction(()=>{full.reveal(key);choose(key)});
   previews();
   if(topic.sidebar) openRecord(views[0],'person:'+topic.sidebar);
@@ -5194,6 +5234,7 @@ function mountMapGroup(data,geometry,selector,lockable,prefs){
       panel.hideTip();
       const sliderChanged=panel.timeBar.hidden===panel.visible('slider');
       panel.time();
+      if(panel.main) panel.box.closest('article').timeline?.markDate(atlasDate(state.day));
       const changed=drawCountries(panel,data,state,geometry);
       const peerChanged=panel.updateCompare?.();
       panel.locator.hidden=!state.locator;

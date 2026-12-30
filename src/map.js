@@ -67,6 +67,7 @@ function mountMapGroup(data,geometry,selector,lockable,prefs){
       panel.hideTip();
       const sliderChanged=panel.timeBar.hidden===panel.visible('slider');
       panel.time();
+      if(panel.main) panel.box.closest('article').timeline?.markDate(atlasDate(state.day));
       const changed=drawCountries(panel,data,state,geometry);
       const peerChanged=panel.updateCompare?.();
       panel.locator.hidden=!state.locator;

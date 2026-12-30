@@ -15,7 +15,10 @@ function mountTimeline(view,data,compact,select) {
   const scroller=node('div','timeRows');
   const canvas=node('div','timeCanvas');
   scroller.append(canvas);
-  chart.append(axis,scroller);
+  // The map's date. Placed here so it lies over the period bands but under the event rows.
+  const cursor=node('i','dateCursor');
+  cursor.hidden=true;
+  chart.append(axis,cursor,scroller);
   panel.append(chart);
   const {first,last,groups,bands,yearText}=data;
   let focus=data.focus;
@@ -32,6 +35,17 @@ function mountTimeline(view,data,compact,select) {
   let visible=groups;
   let width=0;
   const project=t=>(t-left)*width/span;
+  let marked=null, follow=false;
+  // The pan that keeps the date line clear of both edges, as far as the ends of the timeline allow.
+  function followed(){
+    const edge=span*.18;
+    return clamp(clamp(left,marked+edge-span,marked-edge),first,last-span);
+  }
+  function placeCursor(){
+    const x=marked===null||width<1?-1:project(marked);
+    cursor.hidden=x<0||x>width;
+    if(!cursor.hidden) cursor.style.left=(origin+x)+'px';
+  }
     const tip=node('div','timeTip');
   tip.hidden=true;
   tip.setAttribute('role','tooltip');
@@ -188,6 +202,11 @@ function mountTimeline(view,data,compact,select) {
       chart.dataset.span=span;
       chart.dataset.left=left;
     }
+    if(follow){
+      follow=false;
+      left=followed();
+      chart.dataset.left=left;
+    }
     const saved=scroller.scrollTop;
     axis.replaceChildren();
     canvas.replaceChildren();
@@ -243,6 +262,7 @@ function mountTimeline(view,data,compact,select) {
       y+=height;
     }
     canvas.style.height=y+'px';
+    placeCursor();
     scroller.scrollTop=saved;
     panel.fitContent(y+(mini?64:40),auto,fit?.height);
   }
@@ -258,13 +278,26 @@ function mountTimeline(view,data,compact,select) {
     if(chart.clientWidth && chart.clientWidth!==previousWidth) {
       previousWidth=chart.clientWidth;
       resized();
-    }
+    // The date changed while this timeline was hidden.
+    } else if(chart.clientWidth && follow) draw();
   }).observe(chart);
   if(!compact) window.addEventListener('resize',()=>requestAnimationFrame(resized));
-  document.fonts.ready.then(()=>{fit=null;widths.clear();draw(true)});
+  document.fonts.ready.then(()=>{fit=null;widths.clear();follow=marked!==null;draw(true)});
   phone.addEventListener('change',()=>{fit=null;forced=true;zoomed=false;left=first;span=last-first;draw(true)});
   draw(true);
   return {
+    // Only a new date moves the view, so the reader can still pan away from the line.
+    markDate(date){
+      const next=instant(date);
+      if(next===marked) return;
+      marked=next;
+      follow=true;
+      if(chart.clientWidth && width>0){
+        if(followed()!==left) return draw();
+        follow=false;
+      }
+      placeCursor();
+    },
     // keep: mark the event without moving the reader's position or zoom.
     reveal(key,keep=false){
       if(compact){const e=topic.records[key];focus=[parseInt(e.date),parseInt(e.end||e.date)]}

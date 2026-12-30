@@ -198,6 +198,9 @@ function mountContent() {
   });
   const mini=mountTimeline(views[3],data,true,key=>openRecord(views[3],key));
   views[3].mini=mini;
+  // Each tab's map reports its date to the timeline above it.
+  views[0].timeline=full;
+  views[3].timeline=mini;
   routes.event=key=>locationAction(()=>{full.reveal(key);choose(key)});
   previews();
   if(topic.sidebar) openRecord(views[0],'person:'+topic.sidebar);
