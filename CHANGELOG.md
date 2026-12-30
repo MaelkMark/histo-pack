@@ -2,6 +2,11 @@
 
 This project follows [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+- A battle map appears only for the event selected on the timeline; moving the date slider no longer brings one up or narrows the slider to a campaign.
+- Choosing the campaign range next to the date slider also turns a hidden battle map back on.
+
 ## 1.2.0
 
 - The territory loss overlay works with any map: a scene names a country and an earlier date (`"losses": {"country": "germany", "since": "1914-01-01"}`). The validator now rejects `"losses": true` on maps built from `map.json`, where it had no effect.
