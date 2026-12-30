@@ -6,7 +6,7 @@ This project follows [Semantic Versioning](https://semver.org/).
 
 - The play button now tours the events: the date glides to each one and pauses on it, with its name on the map and its article open. It no longer stops at border changes or event end dates. The speed setting sets the length of the pause.
 - Space plays and pauses the map.
-- A vertical line on the timeline shows the date of the map and follows the date slider. The timeline scrolls to keep the line in view.
+- A vertical line on the Timeline tab shows the date of the map and follows the date slider. The timeline scrolls to keep the line in view.
 - A battle map appears only for the event selected on the timeline; moving the date slider no longer brings one up or narrows the slider to a campaign.
 - Choosing the campaign range next to the date slider also turns a hidden battle map back on.
 

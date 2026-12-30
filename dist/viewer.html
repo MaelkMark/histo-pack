@@ -3471,9 +3471,8 @@ function mountContent() {
   });
   const mini=mountTimeline(views[3],data,true,key=>openRecord(views[3],key));
   views[3].mini=mini;
-  // Each tab's map reports its date to the timeline above it.
+  // The map reports its date to the timeline above it; the textbook's small timeline shows no date line.
   views[0].timeline=full;
-  views[3].timeline=mini;
   // Playback: the main tab follows with its article; the textbook stays on the passage being read.
   views[0].tour={events:full.events,show:key=>{
     // Replaces the history entry, so Back does not step through every event of a playback.
