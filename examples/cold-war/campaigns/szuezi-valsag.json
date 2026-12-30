@@ -1,0 +1,174 @@
+{
+ "event": "szuezi-valsag",
+ "focus": [
+  32.8,
+  29.9,
+  16
+ ],
+ "forces": {
+  "il": [
+   "Izrael",
+   "Israel",
+   "#8fb4d9"
+  ],
+  "af": [
+   "Nagy-Britannia és Franciaország",
+   "Britain and France",
+   "#c3a6e0"
+  ],
+  "eg": [
+   "Egyiptom",
+   "Egypt",
+   "#ed8a75"
+  ]
+ },
+ "stages": [
+  [
+   "1956-10-29",
+   "Izrael megtámadja a Sínait",
+   "Israel attacks Sinai"
+  ],
+  [
+   "1956-10-31",
+   "Brit–francia beavatkozás",
+   "Anglo-French intervention"
+  ],
+  [
+   "1956-11-05",
+   "Deszant Port Szaídnál, Sarm es-Sejk elesik",
+   "Landings at Port Said, Sharm falls"
+  ],
+  [
+   "1956-11-07",
+   "Tűzszünet után",
+   "After the ceasefire"
+  ]
+ ],
+ "sources": {
+  "camp-szuezi-valsag": {
+   "title": "Wikipédia · Suez Crisis",
+   "url": "https://en.wikipedia.org/wiki/Suez_Crisis"
+  }
+ },
+ "moves": [
+  {
+   "start": 0,
+   "end": 1,
+   "force": "il",
+   "hu": "Sínai előrenyomulás",
+   "en": "Sinai advance",
+   "type": "advance",
+   "path": [
+    [
+     34.6,
+     30.4
+    ],
+    [
+     33.7,
+     30.1
+    ],
+    [
+     32.9,
+     30.0
+    ]
+   ]
+  },
+  {
+   "start": 0,
+   "end": 2,
+   "force": "il",
+   "hu": "Sarm es-Sejk felé",
+   "en": "Towards Sharm el-Sheikh",
+   "type": "advance",
+   "path": [
+    [
+     34.95,
+     29.5
+    ],
+    [
+     34.8,
+     28.7
+    ],
+    [
+     34.33,
+     27.9
+    ]
+   ]
+  },
+  {
+   "start": 2,
+   "end": 2,
+   "force": "af",
+   "hu": "Partraszállás",
+   "en": "Landing",
+   "type": "advance",
+   "path": [
+    [
+     31.0,
+     33.0
+    ],
+    [
+     32.0,
+     32.2
+    ],
+    [
+     32.3,
+     31.3
+    ]
+   ]
+  }
+ ],
+ "sites": [
+  {
+   "title": "Mitla-hágó",
+   "x": 32.95,
+   "y": 30.0,
+   "first": "1956-10-29",
+   "last": "1956-10-29",
+   "forces": [
+    "il",
+    "eg"
+   ],
+   "icon": "jet-fighter",
+   "summary": "Izraeli ejtőernyősök a csatorna közelében.",
+   "body": "Ezzel kezdődött az invázió, amely ürügyet adott a brit–francia ultimátumhoz.",
+   "sources": [
+    "camp-szuezi-valsag"
+   ]
+  },
+  {
+   "title": "Sarm es-Sejk",
+   "x": 34.33,
+   "y": 27.9,
+   "first": "1956-11-05",
+   "last": "1956-11-05",
+   "forces": [
+    "il",
+    "eg"
+   ],
+   "icon": "anchor",
+   "summary": "A Tirani-szoros megnyitása.",
+   "body": "Az egyiptomi parancsnok november 5-én délelőtt megadta magát.",
+   "sources": [
+    "camp-szuezi-valsag"
+   ]
+  },
+  {
+   "title": "Port Szaíd",
+   "x": 32.3,
+   "y": 31.26,
+   "first": "1956-11-05",
+   "last": "1956-11-06",
+   "forces": [
+    "af",
+    "eg"
+   ],
+   "icon": "anchor",
+   "summary": "Brit–francia deszant a csatorna bejáratánál.",
+   "body": "Az ejtőernyősöket másnap tengeri partraszállás követte. Amerikai és szovjet nyomásra még aznap tűzszünetet hirdettek.",
+   "sources": [
+    "camp-szuezi-valsag"
+   ]
+  }
+ ]
+}

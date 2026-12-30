@@ -1,0 +1,5 @@
+{"title": "Nyikita Szergejevics Hruscsov", "roles": [{"name": "Az SZKP első titkára", "short": "SZKP-vezető", "period": "1953–1964"}], "groups": ["pártvezető", "országvezető"], "born": "1894-04-15", "died": "1971-09-11", "countries": ["szu"], "sources": ["hist-khr"], "portrait": "images/photo-hruscsov.jpg", "portraitSource": "photo-hruscsov"}
+
+Szovjet politikus, [[person:sztalin|Sztálin]] utódja. A [[term:desztalinizacio|desztalinizáció]], a [[term:bekes-egymas-mellett-eles|békés egymás mellett élés]] meghirdetése és a hidegháború legsúlyosabb válságai kötődnek hozzá.
+
+Sztálin 1953-as halála után riválisait fokozatosan félreállítva került az élre, 1958-tól miniszterelnök is volt. 1956 februárjában, a [[event:xx-partkongresszus|XX. pártkongresszus]] zárt ülésén leleplezte Sztálin bűneit. Az enyhítésnek határa volt: 1956-ban leverette a magyar forradalmat, 1961-ben pedig felépült a [[event:berlini-fal|berlini fal]]. A [[event:kubai-raketavalsag|kubai rakétaválságban]] végül a visszavonulást választotta. 1964 októberében [[event:hruscsov-bukasa|a pártvezetés lemondatta]].

@@ -1,0 +1,256 @@
+{
+ "event": "obol-haboru",
+ "focus": [
+  46.5,
+  29.8,
+  11
+ ],
+ "forces": {
+  "iq": [
+   "Irak",
+   "Iraq",
+   "#ed8a75"
+  ],
+  "co": [
+   "Amerikai vezetésű koalíció",
+   "US-led coalition",
+   "#8fb4d9"
+  ]
+ },
+ "stages": [
+  [
+   "1990-08-02",
+   "Irak lerohanja Kuvaitot",
+   "Iraq invades Kuwait"
+  ],
+  [
+   "1991-01-17",
+   "Sivatagi Vihar: légi hadjárat",
+   "Desert Storm: air campaign"
+  ],
+  [
+   "1991-02-24",
+   "Szárazföldi offenzíva",
+   "Ground offensive"
+  ],
+  [
+   "1991-02-28",
+   "Kuvait felszabadul",
+   "Kuwait liberated"
+  ]
+ ],
+ "sources": {
+  "camp-obol-haboru": {
+   "title": "Wikipédia · Gulf War",
+   "url": "https://en.wikipedia.org/wiki/Gulf_War"
+  },
+  "battle-8": {
+   "title": "Wikipédia · Battle of Khafji",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Khafji"
+  },
+  "battle-7": {
+   "title": "Wikipédia · Battle of 73 Easting",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_73_Easting"
+  }
+ },
+ "moves": [
+  {
+   "start": 0,
+   "end": 0,
+   "force": "iq",
+   "hu": "Invázió",
+   "en": "Invasion",
+   "type": "advance",
+   "path": [
+    [
+     47.6,
+     30.2
+    ],
+    [
+     47.75,
+     29.8
+    ],
+    [
+     47.98,
+     29.37
+    ]
+   ]
+  },
+  {
+   "start": 1,
+   "end": 1,
+   "force": "co",
+   "hu": "Légicsapások",
+   "en": "Air strikes",
+   "type": "advance",
+   "path": [
+    [
+     46.7,
+     24.7
+    ],
+    [
+     44.0,
+     29.0
+    ],
+    [
+     44.4,
+     33.0
+    ]
+   ]
+  },
+  {
+   "start": 2,
+   "end": 3,
+   "force": "co",
+   "hu": "Frontális támadás Kuvaitba",
+   "en": "Thrust into Kuwait",
+   "type": "advance",
+   "path": [
+    [
+     47.9,
+     28.5
+    ],
+    [
+     47.9,
+     28.9
+    ],
+    [
+     47.95,
+     29.3
+    ]
+   ]
+  },
+  {
+   "start": 2,
+   "end": 3,
+   "force": "co",
+   "hu": "Nyugati átkarolás",
+   "en": "Western flanking move",
+   "type": "advance",
+   "path": [
+    [
+     44.5,
+     29.2
+    ],
+    [
+     45.8,
+     31.0
+    ],
+    [
+     47.3,
+     30.3
+    ]
+   ]
+  },
+  {
+   "start": 3,
+   "end": 3,
+   "force": "iq",
+   "hu": "Visszavonulás",
+   "en": "Retreat",
+   "type": "retreat",
+   "path": [
+    [
+     47.8,
+     29.4
+    ],
+    [
+     47.6,
+     30.0
+    ],
+    [
+     47.7,
+     30.6
+    ]
+   ]
+  }
+ ],
+ "sites": [
+  {
+   "title": "Kuvaitváros",
+   "x": 47.98,
+   "y": 29.37,
+   "first": "1990-08-02",
+   "last": "1990-08-02",
+   "forces": [
+    "iq"
+   ],
+   "icon": "explosion",
+   "summary": "Irak elfoglalja Kuvaitot.",
+   "body": "Az ENSZ Biztonsági Tanácsa még aznap a kivonulást követelte.",
+   "sources": [
+    "camp-obol-haboru"
+   ]
+  },
+  {
+   "title": "Bagdad",
+   "x": 44.36,
+   "y": 33.31,
+   "first": "1991-01-17",
+   "last": "1991-02-23",
+   "forces": [
+    "co",
+    "iq"
+   ],
+   "icon": "jet-fighter",
+   "summary": "Ötheti légi és tengeri bombázás.",
+   "body": "Irak rakétákkal válaszolt Izrael és Szaúd-Arábia ellen.",
+   "sources": [
+    "camp-obol-haboru"
+   ]
+  },
+  {
+   "title": "Hafdzsi",
+   "x": 48.49,
+   "y": 28.44,
+   "first": "1991-01-29",
+   "last": "1991-02-01",
+   "forces": [
+    "iq",
+    "co"
+   ],
+   "icon": "khanda",
+   "summary": "Iraki betörés Szaúd-Arábiába.",
+   "body": "A gyengén védett várost elfoglalták, de a koalíció visszaverte őket.",
+   "sources": [
+    "camp-obol-haboru",
+    "battle-8"
+   ]
+  },
+  {
+   "title": "73 Easting",
+   "x": 46.5,
+   "y": 29.3,
+   "first": "1991-02-26",
+   "last": "1991-02-26",
+   "forces": [
+    "co",
+    "iq"
+   ],
+   "icon": "khanda",
+   "summary": "Nagy páncélosütközet a sivatagban.",
+   "body": "Az amerikai hadtörténet egyik legnagyobb harckocsicsatái közé tartozó összecsapások egyike.",
+   "sources": [
+    "camp-obol-haboru",
+    "battle-7"
+   ]
+  },
+  {
+   "title": "Kuvait felszabadítása",
+   "x": 47.5,
+   "y": 29.3,
+   "first": "1991-02-27",
+   "last": "1991-02-28",
+   "forces": [
+    "co",
+    "iq"
+   ],
+   "icon": "star",
+   "summary": "Száz órán belül vége a szárazföldi harcnak.",
+   "body": "A koalíció február 28-án tűzszünetet hirdetett.",
+   "sources": [
+    "camp-obol-haboru"
+   ]
+  }
+ ]
+}

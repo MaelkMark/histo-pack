@@ -1,0 +1,200 @@
+{
+ "event": "algeriai-haboru",
+ "focus": [
+  3,
+  34,
+  9
+ ],
+ "forces": {
+  "fr": [
+   "Francia hadsereg",
+   "French army",
+   "#8fb4d9"
+  ],
+  "fln": [
+   "FLN",
+   "FLN",
+   "#93c983"
+  ]
+ },
+ "stages": [
+  [
+   "1954-11-01",
+   "Az FLN felkelése",
+   "FLN uprising"
+  ],
+  [
+   "1955-08-20",
+   "A háború kiszélesedik",
+   "The war widens"
+  ],
+  [
+   "1956-09-30",
+   "Algíri csata",
+   "Battle of Algiers"
+  ],
+  [
+   "1959-01-01",
+   "A Challe-terv (1959 eleje)",
+   "The Challe Plan (early 1959)"
+  ],
+  [
+   "1961-04-22",
+   "A tábornokok puccsa",
+   "The generals’ putsch"
+  ],
+  [
+   "1962-03-19",
+   "Tűzszünet az éviani egyezmény alapján",
+   "Ceasefire under the Évian Accords"
+  ]
+ ],
+ "sources": {
+  "camp-algeriai-haboru": {
+   "title": "Wikipédia · Algerian War",
+   "url": "https://en.wikipedia.org/wiki/Algerian_War"
+  },
+  "battle-12": {
+   "title": "Wikipédia · Battle of Algiers (1956–1957)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Algiers_(1956–1957)"
+  }
+ },
+ "moves": [
+  {
+   "start": 3,
+   "end": 4,
+   "force": "fr",
+   "hu": "Challe-offenzíva nyugatról",
+   "en": "Challe offensive from the west",
+   "type": "advance",
+   "path": [
+    [
+     -0.6,
+     35.6
+    ],
+    [
+     1.5,
+     35.4
+    ],
+    [
+     3.5,
+     36.0
+    ]
+   ]
+  },
+  {
+   "start": 3,
+   "end": 4,
+   "force": "fr",
+   "hu": "Folytatás keletre",
+   "en": "Continued eastwards",
+   "type": "advance",
+   "path": [
+    [
+     3.5,
+     36.0
+    ],
+    [
+     5.0,
+     36.7
+    ],
+    [
+     6.6,
+     36.4
+    ]
+   ]
+  },
+  {
+   "start": 2,
+   "end": 5,
+   "force": "fr",
+   "hu": "Morice-vonal (vázlatos)",
+   "en": "Morice Line (schematic)",
+   "type": "line",
+   "path": [
+    [
+     7.75,
+     36.9
+    ],
+    [
+     8.1,
+     36.0
+    ],
+    [
+     8.1,
+     34.6
+    ]
+   ]
+  }
+ ],
+ "sites": [
+  {
+   "title": "Aurès-hegység",
+   "x": 6.5,
+   "y": 35.3,
+   "first": "1954-11-01",
+   "last": "1954-11-01",
+   "forces": [
+    "fln",
+    "fr"
+   ],
+   "icon": "explosion",
+   "summary": "A felkelés egyik fő gócpontja.",
+   "body": "November 1-jén, mindenszentekkor az FLN összehangolt akciókkal indította a háborút.",
+   "sources": [
+    "camp-algeriai-haboru"
+   ]
+  },
+  {
+   "title": "Philippeville",
+   "x": 6.9,
+   "y": 36.88,
+   "first": "1955-08-20",
+   "last": "1955-08-20",
+   "forces": [
+    "fln",
+    "fr"
+   ],
+   "icon": "explosion",
+   "summary": "Civilek lemészárlása és véres megtorlás.",
+   "body": "A ma Skikda nevű város környéki vérontás fordulópont volt: a háború innentől jóval kegyetlenebbé vált.",
+   "sources": [
+    "camp-algeriai-haboru"
+   ]
+  },
+  {
+   "title": "Algír",
+   "x": 3.06,
+   "y": 36.75,
+   "first": "1956-09-30",
+   "last": "1957-09-30",
+   "forces": [
+    "fln",
+    "fr"
+   ],
+   "icon": "khanda",
+   "summary": "Városi harc a fővárosban.",
+   "body": "Az FLN merényletei ellen a francia ejtőernyősök tömeges letartóztatásokat és kínzást alkalmaztak. Katonailag győztek, politikailag sokat veszítettek. A befejezés dátuma közelítő.",
+   "sources": [
+    "camp-algeriai-haboru",
+    "battle-12"
+   ]
+  },
+  {
+   "title": "Algíri puccskísérlet",
+   "x": 3.2,
+   "y": 36.6,
+   "first": "1961-04-22",
+   "last": "1961-04-26",
+   "forces": [
+    "fr"
+   ],
+   "icon": "star",
+   "summary": "Tábornokok lázadása de Gaulle ellen.",
+   "body": "A tárgyalások megakadályozására irányuló kísérlet elbukott. A befejezés dátuma közelítő.",
+   "sources": [
+    "camp-algeriai-haboru"
+   ]
+  }
+ ]
+}

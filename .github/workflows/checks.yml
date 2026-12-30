@@ -40,11 +40,12 @@ jobs:
             python tools/prepare_atlas.py --download
           fi
 
-      - name: Check that the viewer and demo are up to date
+      - name: Check that the viewer is up to date and build the demos
         run: |
           python tools/bundle.py --build examples/norman-conquest demos/norman-conquest.html
-          if ! git diff --exit-code --stat dist/viewer.html demos/norman-conquest.html; then
-            echo "::error::Run 'python tools/bundle.py --build examples/norman-conquest demos/norman-conquest.html' and commit the result."
+          python tools/bundle.py examples/cold-war demos/cold-war.html
+          if ! git diff --exit-code --stat dist/viewer.html; then
+            echo "::error::Run 'python tools/bundle.py --build examples/norman-conquest demos/norman-conquest.html' and commit dist/viewer.html."
             exit 1
           fi
 
@@ -67,4 +68,5 @@ jobs:
             dist/histo-pack.zip
             dist/histo-pack-lightweight.zip
             demos/norman-conquest.html
+            demos/cold-war.html
           if-no-files-found: error

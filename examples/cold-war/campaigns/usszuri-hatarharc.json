@@ -1,0 +1,97 @@
+{
+ "event": "usszuri-hatarharc",
+ "focus": [
+  108,
+  46,
+  3
+ ],
+ "forces": {
+  "su": [
+   "Szovjetunió",
+   "Soviet Union",
+   "#ed8a75"
+  ],
+  "cn": [
+   "Kína",
+   "China",
+   "#e0b85c"
+  ]
+ },
+ "stages": [
+  [
+   "1969-03-02",
+   "Összecsapás a Damanszkij-szigeten",
+   "Clash on Damansky Island"
+  ],
+  [
+   "1969-08-13",
+   "Harc Hszincsiangban",
+   "Fighting in Xinjiang"
+  ],
+  [
+   "1969-09-11",
+   "Koszigin és Csou En-laj találkozója",
+   "Kosygin meets Zhou Enlai"
+  ]
+ ],
+ "sources": {
+  "camp-usszuri-hatarharc": {
+   "title": "Wikipédia · Sino-Soviet border conflict",
+   "url": "https://en.wikipedia.org/wiki/Sino-Soviet_border_conflict"
+  }
+ },
+ "moves": [],
+ "sites": [
+  {
+   "title": "Damanszkij (Csenpao)",
+   "x": 133.85,
+   "y": 46.48,
+   "first": "1969-03-02",
+   "last": "1969-03-15",
+   "forces": [
+    "cn",
+    "su"
+   ],
+   "icon": "khanda",
+   "summary": "Fegyveres harc az Usszuri egyik szigetéért.",
+   "body": "Március 2-án kínai katonák rajtaütöttek a szovjet határőrökön; március 15-én újabb, nagyobb harc tört ki.",
+   "sources": [
+    "camp-usszuri-hatarharc"
+   ]
+  },
+  {
+   "title": "Tyeljekti",
+   "x": 82.8,
+   "y": 45.55,
+   "first": "1969-08-13",
+   "last": "1969-08-13",
+   "forces": [
+    "su",
+    "cn"
+   ],
+   "icon": "khanda",
+   "summary": "Szovjet támadás a nyugati határszakaszon.",
+   "body": "Mintegy 300 szovjet katona harckocsikkal és helikopterekkel győzte le a kínai egységet.",
+   "sources": [
+    "camp-usszuri-hatarharc"
+   ]
+  },
+  {
+   "title": "Peking",
+   "x": 116.4,
+   "y": 39.9,
+   "first": "1969-09-11",
+   "last": "1969-09-11",
+   "forces": [
+    "su",
+    "cn"
+   ],
+   "icon": "star",
+   "summary": "A válság enyhülése.",
+   "body": "A két kormányfő találkozója után tűzszünet lépett életbe, a korábbi állapot helyreállításával.",
+   "sources": [
+    "camp-usszuri-hatarharc"
+   ]
+  }
+ ]
+}

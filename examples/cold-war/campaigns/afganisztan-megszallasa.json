@@ -1,0 +1,233 @@
+{
+ "event": "afganisztan-megszallasa",
+ "focus": [
+  67,
+  34.2,
+  9
+ ],
+ "forces": {
+  "su": [
+   "Szovjet és afgán kormányerők",
+   "Soviet and Afghan government forces",
+   "#ed8a75"
+  ],
+  "muj": [
+   "Mudzsahedek",
+   "Mujahideen",
+   "#93c983"
+  ]
+ },
+ "stages": [
+  [
+   "1979-12-25",
+   "Szovjet bevonulás",
+   "Soviet entry"
+  ],
+  [
+   "1980-01-01",
+   "Gerillaháború vidéken",
+   "Guerrilla war in the countryside"
+  ],
+  [
+   "1985-01-01",
+   "A harcok csúcsa",
+   "Height of the fighting"
+  ],
+  [
+   "1988-05-15",
+   "Megkezdődik a kivonulás",
+   "Withdrawal begins"
+  ],
+  [
+   "1989-02-15",
+   "Az utolsó szovjet oszlop távozik",
+   "The last Soviet column leaves"
+  ]
+ ],
+ "sources": {
+  "camp-afganisztan-megszallasa": {
+   "title": "Wikipédia · Soviet–Afghan War",
+   "url": "https://en.wikipedia.org/wiki/Soviet–Afghan_War"
+  },
+  "battle-9": {
+   "title": "Wikipédia · Operation Magistral",
+   "url": "https://en.wikipedia.org/wiki/Operation_Magistral"
+  }
+ },
+ "moves": [
+  {
+   "start": 0,
+   "end": 0,
+   "force": "su",
+   "hu": "Nyugati bevonulási út",
+   "en": "Western route",
+   "type": "advance",
+   "path": [
+    [
+     62.3,
+     35.6
+    ],
+    [
+     61.9,
+     34.0
+    ],
+    [
+     64.4,
+     31.8
+    ]
+   ]
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "force": "su",
+   "hu": "Északi bevonulási út",
+   "en": "Northern route",
+   "type": "advance",
+   "path": [
+    [
+     67.5,
+     37.2
+    ],
+    [
+     68.7,
+     36.0
+    ],
+    [
+     69.15,
+     34.6
+    ]
+   ]
+  },
+  {
+   "start": 1,
+   "end": 2,
+   "force": "muj",
+   "hu": "Utánpótlás Pakisztánból",
+   "en": "Supplies from Pakistan",
+   "type": "advance",
+   "path": [
+    [
+     71.5,
+     34.0
+    ],
+    [
+     70.7,
+     34.2
+    ],
+    [
+     69.8,
+     34.5
+    ]
+   ]
+  },
+  {
+   "start": 3,
+   "end": 4,
+   "force": "su",
+   "hu": "Kivonulás",
+   "en": "Withdrawal",
+   "type": "retreat",
+   "path": [
+    [
+     69.15,
+     34.6
+    ],
+    [
+     68.6,
+     36.0
+    ],
+    [
+     67.4,
+     37.25
+    ]
+   ]
+  }
+ ],
+ "sites": [
+  {
+   "title": "Kabul",
+   "x": 69.17,
+   "y": 34.53,
+   "first": "1979-12-27",
+   "last": "1979-12-27",
+   "forces": [
+    "su"
+   ],
+   "icon": "star",
+   "summary": "Hatalomváltás szovjet fegyverekkel.",
+   "body": "Álcázott szovjet különleges egységek elfoglalták a fő kormányzati, katonai és médiaépületeket.",
+   "sources": [
+    "camp-afganisztan-megszallasa"
+   ]
+  },
+  {
+   "title": "Pandzssír-völgy",
+   "x": 69.6,
+   "y": 35.3,
+   "first": "1980-04-01",
+   "last": "1985-12-31",
+   "forces": [
+    "su",
+    "muj"
+   ],
+   "icon": "khanda",
+   "summary": "Ismétlődő nagy offenzívák.",
+   "body": "1980 és 1985 között kilenc offenzíva indult a völgy ellen, tartós kormányellenőrzés nélkül. A dátumok az időszakot jelölik.",
+   "sources": [
+    "camp-afganisztan-megszallasa"
+   ]
+  },
+  {
+   "title": "Zsavar",
+   "x": 69.9,
+   "y": 33.2,
+   "first": "1986-04-01",
+   "last": "1986-04-30",
+   "forces": [
+    "su",
+    "muj"
+   ],
+   "icon": "khanda",
+   "summary": "Ostrom a pakisztáni határnál.",
+   "body": "A mudzsahed bázis elleni hadművelet 1986 áprilisában zajlott. A jelölés a hónapot mutatja.",
+   "sources": [
+    "camp-afganisztan-megszallasa"
+   ]
+  },
+  {
+   "title": "Gardez–Hoszt út",
+   "x": 69.6,
+   "y": 33.45,
+   "first": "1987-11-19",
+   "last": "1988-01-10",
+   "forces": [
+    "su",
+    "muj"
+   ],
+   "icon": "khanda",
+   "summary": "Magisztrál hadművelet.",
+   "body": "Az utolsó nagy szovjet offenzívák egyike megnyitotta az utat Gardez és Hoszt között. A dátumok közelítők.",
+   "sources": [
+    "camp-afganisztan-megszallasa",
+    "battle-9"
+   ]
+  },
+  {
+   "title": "Termez (Barátság-híd)",
+   "x": 67.43,
+   "y": 37.22,
+   "first": "1989-02-15",
+   "last": "1989-02-15",
+   "forces": [
+    "su"
+   ],
+   "icon": "star",
+   "summary": "A kivonulás vége.",
+   "body": "Az utolsó szovjet oszlop átlépett az Üzbég SZSZK területére.",
+   "sources": [
+    "camp-afganisztan-megszallasa"
+   ]
+  }
+ ]
+}

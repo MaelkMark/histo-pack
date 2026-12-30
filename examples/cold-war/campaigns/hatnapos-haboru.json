@@ -1,0 +1,257 @@
+{
+ "event": "hatnapos-haboru",
+ "focus": [
+  34.2,
+  30.8,
+  22
+ ],
+ "forces": {
+  "il": [
+   "Izrael",
+   "Israel",
+   "#8fb4d9"
+  ],
+  "eg": [
+   "Egyiptom",
+   "Egypt",
+   "#ed8a75"
+  ],
+  "jo": [
+   "Jordánia",
+   "Jordan",
+   "#e0b85c"
+  ],
+  "sy": [
+   "Szíria",
+   "Syria",
+   "#c3a6e0"
+  ]
+ },
+ "stages": [
+  [
+   "1967-06-05",
+   "Légicsapás, támadás a Sínai-félszigeten",
+   "Air strike, attack into Sinai"
+  ],
+  [
+   "1967-06-07",
+   "Jeruzsálem óvárosa, Sarm es-Sejk",
+   "Old City of Jerusalem, Sharm el-Sheikh"
+  ],
+  [
+   "1967-06-09",
+   "Harc a Golán-fennsíkért",
+   "Fight for the Golan Heights"
+  ],
+  [
+   "1967-06-10",
+   "A harcok véget érnek",
+   "Fighting ends"
+  ]
+ ],
+ "sources": {
+  "camp-hatnapos-haboru": {
+   "title": "Wikipédia · Six-Day War",
+   "url": "https://en.wikipedia.org/wiki/Six-Day_War"
+  }
+ },
+ "moves": [
+  {
+   "start": 0,
+   "end": 1,
+   "force": "il",
+   "hu": "Északi sínai út",
+   "en": "Northern Sinai route",
+   "type": "advance",
+   "path": [
+    [
+     34.3,
+     31.3
+    ],
+    [
+     33.4,
+     31.0
+    ],
+    [
+     32.6,
+     30.7
+    ]
+   ]
+  },
+  {
+   "start": 0,
+   "end": 1,
+   "force": "il",
+   "hu": "Középső sínai út",
+   "en": "Central Sinai route",
+   "type": "advance",
+   "path": [
+    [
+     34.4,
+     30.8
+    ],
+    [
+     33.5,
+     30.3
+    ],
+    [
+     32.7,
+     30.1
+    ]
+   ]
+  },
+  {
+   "start": 1,
+   "end": 1,
+   "force": "il",
+   "hu": "Sarm es-Sejk felé",
+   "en": "Towards Sharm el-Sheikh",
+   "type": "advance",
+   "path": [
+    [
+     34.95,
+     29.5
+    ],
+    [
+     34.8,
+     28.7
+    ],
+    [
+     34.33,
+     27.9
+    ]
+   ]
+  },
+  {
+   "start": 0,
+   "end": 1,
+   "force": "il",
+   "hu": "Ciszjordánia",
+   "en": "West Bank",
+   "type": "advance",
+   "path": [
+    [
+     34.9,
+     32.0
+    ],
+    [
+     35.2,
+     32.0
+    ],
+    [
+     35.5,
+     31.85
+    ]
+   ]
+  },
+  {
+   "start": 2,
+   "end": 3,
+   "force": "il",
+   "hu": "Golán-offenzíva",
+   "en": "Golan offensive",
+   "type": "advance",
+   "path": [
+    [
+     35.55,
+     33.0
+    ],
+    [
+     35.7,
+     33.05
+    ],
+    [
+     35.85,
+     33.1
+    ]
+   ]
+  }
+ ],
+ "sites": [
+  {
+   "title": "Egyiptomi repülőterek",
+   "x": 31.2,
+   "y": 30.1,
+   "first": "1967-06-05",
+   "last": "1967-06-05",
+   "forces": [
+    "il",
+    "eg"
+   ],
+   "icon": "jet-fighter",
+   "summary": "A Focus hadművelet.",
+   "body": "Az izraeli légierő meglepetésszerű csapása szinte a teljes egyiptomi légierőt megsemmisítette.",
+   "sources": [
+    "camp-hatnapos-haboru"
+   ]
+  },
+  {
+   "title": "Abu Agejla",
+   "x": 34.0,
+   "y": 30.78,
+   "first": "1967-06-05",
+   "last": "1967-06-06",
+   "forces": [
+    "il",
+    "eg"
+   ],
+   "icon": "khanda",
+   "summary": "A sínai védelem kulcspontja elesik.",
+   "body": "Elfoglalása megnyitotta az utat a félsziget belseje felé.",
+   "sources": [
+    "camp-hatnapos-haboru"
+   ]
+  },
+  {
+   "title": "Jeruzsálem",
+   "x": 35.23,
+   "y": 31.78,
+   "first": "1967-06-07",
+   "last": "1967-06-07",
+   "forces": [
+    "il",
+    "jo"
+   ],
+   "icon": "star",
+   "summary": "Az óváros elfoglalása.",
+   "body": "Izrael estére Ciszjordánia szinte egészét ellenőrizte.",
+   "sources": [
+    "camp-hatnapos-haboru"
+   ]
+  },
+  {
+   "title": "Sarm es-Sejk",
+   "x": 34.33,
+   "y": 27.9,
+   "first": "1967-06-07",
+   "last": "1967-06-07",
+   "forces": [
+    "il",
+    "eg"
+   ],
+   "icon": "anchor",
+   "summary": "A Tirani-szoros ellenőrzése.",
+   "body": "A szoros lezárása volt a háború egyik közvetlen kiváltó oka.",
+   "sources": [
+    "camp-hatnapos-haboru"
+   ]
+  },
+  {
+   "title": "Golán-fennsík",
+   "x": 35.8,
+   "y": 33.1,
+   "first": "1967-06-09",
+   "last": "1967-06-10",
+   "forces": [
+    "il",
+    "sy"
+   ],
+   "icon": "khanda",
+   "summary": "Izrael elfoglalja a fennsíkot.",
+   "body": "A tűzszünetet a következő napon írták alá.",
+   "sources": [
+    "camp-hatnapos-haboru"
+   ]
+  }
+ ]
+}

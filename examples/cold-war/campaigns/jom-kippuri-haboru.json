@@ -1,0 +1,306 @@
+{
+ "event": "jom-kippuri-haboru",
+ "focus": [
+  34,
+  31.3,
+  20
+ ],
+ "forces": {
+  "il": [
+   "Izrael",
+   "Israel",
+   "#8fb4d9"
+  ],
+  "eg": [
+   "Egyiptom",
+   "Egypt",
+   "#ed8a75"
+  ],
+  "sy": [
+   "Szíria",
+   "Syria",
+   "#c3a6e0"
+  ]
+ },
+ "stages": [
+  [
+   "1973-10-06",
+   "Egyiptom és Szíria meglepetésszerű támadása",
+   "Surprise attack by Egypt and Syria"
+  ],
+  [
+   "1973-10-09",
+   "Izrael megállítja a támadást",
+   "Israel halts the attack"
+  ],
+  [
+   "1973-10-14",
+   "Nagy páncélosütközet a Sínain",
+   "Great tank battle in Sinai"
+  ],
+  [
+   "1973-10-15",
+   "Izraeli átkelés a Szuezi-csatornán",
+   "Israeli crossing of the Suez Canal"
+  ],
+  [
+   "1973-10-22",
+   "Első tűzszünet (összeomlik)",
+   "First ceasefire (collapses)"
+  ],
+  [
+   "1973-10-25",
+   "Második tűzszünet",
+   "Second ceasefire"
+  ]
+ ],
+ "sources": {
+  "camp-jom-kippuri-haboru": {
+   "title": "Wikipédia · Yom Kippur War",
+   "url": "https://en.wikipedia.org/wiki/Yom_Kippur_War"
+  },
+  "battle-11": {
+   "title": "Wikipédia · Battle of the Chinese Farm",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Chinese_Farm"
+  },
+  "battle-14": {
+   "title": "Wikipédia · Battle of Suez",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Suez"
+  }
+ },
+ "moves": [
+  {
+   "start": 0,
+   "end": 2,
+   "force": "eg",
+   "hu": "Átkelés a Sínaira",
+   "en": "Crossing into Sinai",
+   "type": "advance",
+   "path": [
+    [
+     32.3,
+     30.6
+    ],
+    [
+     32.5,
+     30.55
+    ],
+    [
+     32.75,
+     30.5
+    ]
+   ]
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "force": "sy",
+   "hu": "Golán-offenzíva",
+   "en": "Golan offensive",
+   "type": "advance",
+   "path": [
+    [
+     36.1,
+     33.0
+    ],
+    [
+     35.9,
+     33.0
+    ],
+    [
+     35.7,
+     32.95
+    ]
+   ]
+  },
+  {
+   "start": 1,
+   "end": 2,
+   "force": "il",
+   "hu": "Ellentámadás Damaszkusz felé",
+   "en": "Counter-attack towards Damascus",
+   "type": "advance",
+   "path": [
+    [
+     35.75,
+     33.1
+    ],
+    [
+     35.9,
+     33.25
+    ],
+    [
+     36.1,
+     33.3
+    ]
+   ]
+  },
+  {
+   "start": 3,
+   "end": 5,
+   "force": "il",
+   "hu": "Átkelés Afrikába",
+   "en": "Crossing to the west bank",
+   "type": "advance",
+   "path": [
+    [
+     32.7,
+     30.35
+    ],
+    [
+     32.35,
+     30.35
+    ],
+    [
+     32.1,
+     30.2
+    ]
+   ]
+  },
+  {
+   "start": 4,
+   "end": 5,
+   "force": "il",
+   "hu": "Bekerítés Szuez felé",
+   "en": "Encirclement towards Suez",
+   "type": "advance",
+   "path": [
+    [
+     32.1,
+     30.2
+    ],
+    [
+     32.2,
+     30.0
+    ],
+    [
+     32.5,
+     29.95
+    ]
+   ]
+  }
+ ],
+ "sites": [
+  {
+   "title": "Szuezi-csatorna (Badr)",
+   "x": 32.45,
+   "y": 30.7,
+   "first": "1973-10-06",
+   "last": "1973-10-06",
+   "forces": [
+    "eg",
+    "il"
+   ],
+   "icon": "khanda",
+   "summary": "Az egyiptomi átkelés.",
+   "body": "Jom kippur napján, ramadán idején indult a támadás; a csatorna keleti partján hídfőket létesítettek.",
+   "sources": [
+    "camp-jom-kippuri-haboru"
+   ]
+  },
+  {
+   "title": "Golán-fennsík",
+   "x": 35.8,
+   "y": 33.05,
+   "first": "1973-10-06",
+   "last": "1973-10-10",
+   "forces": [
+    "sy",
+    "il"
+   ],
+   "icon": "khanda",
+   "summary": "Szír áttörés, majd visszaverés.",
+   "body": "Három nap alatt Izrael a szírek többségét visszaszorította az 1967-es vonalra. A befejezés dátuma közelítő.",
+   "sources": [
+    "camp-jom-kippuri-haboru"
+   ]
+  },
+  {
+   "title": "Latakia",
+   "x": 35.75,
+   "y": 35.5,
+   "first": "1973-10-07",
+   "last": "1973-10-07",
+   "forces": [
+    "il",
+    "sy"
+   ],
+   "icon": "ship",
+   "summary": "Tengeri ütközet.",
+   "body": "Az izraeli haditengerészet győzelme a szír kikötő előtt.",
+   "sources": [
+    "camp-jom-kippuri-haboru"
+   ]
+  },
+  {
+   "title": "Sínai páncélosütközet",
+   "x": 32.9,
+   "y": 30.3,
+   "first": "1973-10-14",
+   "last": "1973-10-14",
+   "forces": [
+    "eg",
+    "il"
+   ],
+   "icon": "khanda",
+   "summary": "A kudarcot valló egyiptomi előretörés.",
+   "body": "Egyiptom a szír front tehermentesítésére támadott tovább; a veszteségeket Izrael ellentámadásra használta.",
+   "sources": [
+    "camp-jom-kippuri-haboru"
+   ]
+  },
+  {
+   "title": "Kínai farm",
+   "x": 32.6,
+   "y": 30.45,
+   "first": "1973-10-15",
+   "last": "1973-10-17",
+   "forces": [
+    "il",
+    "eg"
+   ],
+   "icon": "khanda",
+   "summary": "Harc az átkelőhely biztosításáért.",
+   "body": "A csatorna átkelőjéhez vezető útért vívott súlyos ütközet.",
+   "sources": [
+    "camp-jom-kippuri-haboru",
+    "battle-11"
+   ]
+  },
+  {
+   "title": "Szuez városa",
+   "x": 32.55,
+   "y": 29.97,
+   "first": "1973-10-24",
+   "last": "1973-10-25",
+   "forces": [
+    "il",
+    "eg"
+   ],
+   "icon": "shield-halved",
+   "summary": "A egyiptomi 3. hadsereg utánpótlása veszélyben.",
+   "body": "Izrael a várost nem tudta elfoglalni, de a hadsereg ellátási útját fenyegette.",
+   "sources": [
+    "camp-jom-kippuri-haboru",
+    "battle-14"
+   ]
+  },
+  {
+   "title": "Hermon-hegy",
+   "x": 35.8,
+   "y": 33.35,
+   "first": "1973-10-22",
+   "last": "1973-10-22",
+   "forces": [
+    "il",
+    "sy"
+   ],
+   "icon": "khanda",
+   "summary": "Az izraeliek visszafoglalják a megfigyelőállást.",
+   "body": "Kemény közelharcban vették vissza a háború elején elvesztett állást.",
+   "sources": [
+    "camp-jom-kippuri-haboru"
+   ]
+  }
+ ]
+}

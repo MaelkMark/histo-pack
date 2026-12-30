@@ -1,0 +1,142 @@
+{
+ "event": "kambodzsa-lerohanasa",
+ "focus": [
+  105.3,
+  12.3,
+  20
+ ],
+ "forces": {
+  "vn": [
+   "Vietnám és kambodzsai szövetségesei",
+   "Vietnam and Cambodian allies",
+   "#ed8a75"
+  ],
+  "kr": [
+   "Vörös khmerek",
+   "Khmer Rouge",
+   "#e0b85c"
+  ]
+ },
+ "stages": [
+  [
+   "1978-12-25",
+   "Teljes körű vietnami invázió",
+   "Full Vietnamese invasion"
+  ],
+  [
+   "1979-01-07",
+   "Phnom Penh elesik",
+   "Phnom Penh falls"
+  ]
+ ],
+ "sources": {
+  "camp-kambodzsa-lerohanasa": {
+   "title": "Wikipédia · Cambodian–Vietnamese War",
+   "url": "https://en.wikipedia.org/wiki/Cambodian–Vietnamese_War"
+  }
+ },
+ "moves": [
+  {
+   "start": 0,
+   "end": 1,
+   "force": "vn",
+   "hu": "Támadás északkeletről",
+   "en": "Attack from the north-east",
+   "type": "advance",
+   "path": [
+    [
+     106.9,
+     12.6
+    ],
+    [
+     106.0,
+     12.5
+    ],
+    [
+     105.0,
+     11.7
+    ]
+   ]
+  },
+  {
+   "start": 0,
+   "end": 1,
+   "force": "vn",
+   "hu": "Támadás délkeletről",
+   "en": "Attack from the south-east",
+   "type": "advance",
+   "path": [
+    [
+     106.3,
+     11.2
+    ],
+    [
+     105.6,
+     11.3
+    ],
+    [
+     105.0,
+     11.55
+    ]
+   ]
+  },
+  {
+   "start": 1,
+   "end": 1,
+   "force": "kr",
+   "hu": "Visszavonulás a thai határ felé",
+   "en": "Retreat to the Thai border",
+   "type": "retreat",
+   "path": [
+    [
+     104.85,
+     11.6
+    ],
+    [
+     103.8,
+     12.4
+    ],
+    [
+     102.8,
+     13.0
+    ]
+   ]
+  }
+ ],
+ "sites": [
+  {
+   "title": "Kratie",
+   "x": 106.02,
+   "y": 12.49,
+   "first": "1978-12-25",
+   "last": "1978-12-25",
+   "forces": [
+    "vn",
+    "kr"
+   ],
+   "icon": "khanda",
+   "summary": "Az egyik fő támadási irány.",
+   "body": "A város ellen már december 21-én korlátozott vietnami offenzíva indult.",
+   "sources": [
+    "camp-kambodzsa-lerohanasa"
+   ]
+  },
+  {
+   "title": "Phnom Penh",
+   "x": 104.92,
+   "y": 11.56,
+   "first": "1979-01-07",
+   "last": "1979-01-07",
+   "forces": [
+    "vn",
+    "kr"
+   ],
+   "icon": "star",
+   "summary": "A vörös khmer uralom megdöntése.",
+   "body": "A vietnami hadsereg bevonult a fővárosba; másnap új, Vietnám-barát állam alakult. A háború gerillaharcként 1989-ig folytatódott.",
+   "sources": [
+    "camp-kambodzsa-lerohanasa"
+   ]
+  }
+ ]
+}

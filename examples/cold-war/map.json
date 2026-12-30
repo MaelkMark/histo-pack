@@ -1,0 +1,1529 @@
+{
+ "first": "1943-01-01",
+ "last": "1991-12-31",
+ "initial": "1962-10-01",
+ "bounds": [
+  -180,
+  -56,
+  180,
+  78
+ ],
+ "countries": {
+  "Aden": {
+   "id": "aden",
+   "name": "Áden"
+  },
+  "Afghanistan": {
+   "id": "afghanistan",
+   "name": "Afganisztán"
+  },
+  "Alaska": {
+   "id": "alaska",
+   "name": "Alaszka"
+  },
+  "Albania": {
+   "id": "albania",
+   "name": "Albánia"
+  },
+  "Algeria": {
+   "id": "algeria",
+   "name": "Algéria"
+  },
+  "Angola": {
+   "id": "angola",
+   "name": "Angola"
+  },
+  "Argentina": {
+   "id": "argentina",
+   "name": "Argentína"
+  },
+  "Armenia": {
+   "id": "armenia",
+   "name": "Örményország"
+  },
+  "Australia": {
+   "id": "australia",
+   "name": "Ausztrália"
+  },
+  "Austria": {
+   "id": "austria",
+   "name": "Ausztria"
+  },
+  "Azerbaijan": {
+   "id": "azerbaijan",
+   "name": "Azerbajdzsán"
+  },
+  "Bahamas": {
+   "id": "bahamas",
+   "name": "Bahama-szigetek"
+  },
+  "Bahrain": {
+   "id": "bahrain",
+   "name": "Bahrein"
+  },
+  "Bangladesh": {
+   "id": "bangladesh",
+   "name": "Banglades"
+  },
+  "Barbados": {
+   "id": "barbados",
+   "name": "Barbados"
+  },
+  "Belarus (Byelorussia)": {
+   "id": "belarus-byelorussia",
+   "name": "Belorusszia"
+  },
+  "Belgium": {
+   "id": "belgium",
+   "name": "Belgium"
+  },
+  "Belize": {
+   "id": "belize",
+   "name": "Belize"
+  },
+  "Benin": {
+   "id": "benin",
+   "name": "Benin"
+  },
+  "Bhutan": {
+   "id": "bhutan",
+   "name": "Bhután"
+  },
+  "Bolivia": {
+   "id": "bolivia",
+   "name": "Bolívia"
+  },
+  "Botswana": {
+   "id": "botswana",
+   "name": "Botswana"
+  },
+  "Brazil": {
+   "id": "brazil",
+   "name": "Brazília"
+  },
+  "British Cameroons": {
+   "id": "british-cameroons",
+   "name": "Brit Kamerun"
+  },
+  "British Somaliland (Somaliland Republic)": {
+   "id": "british-somaliland-somaliland-republic",
+   "name": "Brit Szomáliföld"
+  },
+  "British Togoland": {
+   "id": "british-togoland",
+   "name": "Brit Togo"
+  },
+  "Brunei": {
+   "id": "brunei",
+   "name": "Brunei"
+  },
+  "Bulgaria": {
+   "id": "bulgaria",
+   "name": "Bulgária"
+  },
+  "Burkina Faso (Upper Volta)": {
+   "id": "burkina-faso-upper-volta",
+   "name": "Felső-Volta"
+  },
+  "Burundi": {
+   "id": "burundi",
+   "name": "Burundi"
+  },
+  "Cambodia (Kampuchea)": {
+   "id": "cambodia-kampuchea",
+   "name": "Kambodzsa"
+  },
+  "Cameroon": {
+   "id": "cameroon",
+   "name": "Kamerun"
+  },
+  "Canada": {
+   "id": "canada",
+   "name": "Kanada"
+  },
+  "Cape Verde": {
+   "id": "cape-verde",
+   "name": "Zöld-foki-szigetek"
+  },
+  "Central African Republic": {
+   "id": "central-african-republic",
+   "name": "Közép-afrikai Köztársaság"
+  },
+  "Chad": {
+   "id": "chad",
+   "name": "Csád"
+  },
+  "Chile": {
+   "id": "chile",
+   "name": "Chile"
+  },
+  "China": {
+   "id": "china",
+   "name": "Kína"
+  },
+  "Colombia": {
+   "id": "colombia",
+   "name": "Kolumbia"
+  },
+  "Comoros": {
+   "id": "comoros",
+   "name": "Comore-szigetek"
+  },
+  "Congo": {
+   "id": "congo",
+   "name": "Kongói Köztársaság"
+  },
+  "Congo, Democratic Republic of (Zaire)": {
+   "id": "congo-democratic-republic-of-zaire",
+   "name": "Kongó (Zaire)"
+  },
+  "Costa Rica": {
+   "id": "costa-rica",
+   "name": "Costa Rica"
+  },
+  "Cote D'Ivoire": {
+   "id": "cote-d-ivoire",
+   "name": "Elefántcsontpart"
+  },
+  "Cuba": {
+   "id": "kuba",
+   "name": "Kuba"
+  },
+  "Cyprus": {
+   "id": "cyprus",
+   "name": "Ciprus"
+  },
+  "Czechoslovakia": {
+   "id": "czechoslovakia",
+   "name": "Csehszlovákia"
+  },
+  "Denmark": {
+   "id": "denmark",
+   "name": "Dánia"
+  },
+  "Djibouti": {
+   "id": "djibouti",
+   "name": "Dzsibuti"
+  },
+  "Dominican Republic": {
+   "id": "dominican-republic",
+   "name": "Dominikai Köztársaság"
+  },
+  "East Aden Protectorate": {
+   "id": "east-aden-protectorate",
+   "name": "Keleti Ádeni Protektorátus"
+  },
+  "East Timor": {
+   "id": "east-timor",
+   "name": "Kelet-Timor"
+  },
+  "Ecuador": {
+   "id": "ecuador",
+   "name": "Ecuador"
+  },
+  "Egypt": {
+   "id": "egypt",
+   "name": "Egyiptom"
+  },
+  "El Salvador": {
+   "id": "el-salvador",
+   "name": "Salvador"
+  },
+  "Equatorial Guinea": {
+   "id": "equatorial-guinea",
+   "name": "Egyenlítői-Guinea"
+  },
+  "Eritrea": {
+   "id": "eritrea",
+   "name": "Eritrea"
+  },
+  "Estonia": {
+   "id": "estonia",
+   "name": "Észtország"
+  },
+  "Ethiopia": {
+   "id": "ethiopia",
+   "name": "Etiópia"
+  },
+  "Federated Malay States": {
+   "id": "federated-malay-states",
+   "name": "Maláj Szövetség"
+  },
+  "Federation of Rhodesia and Nyasaland": {
+   "id": "federation-of-rhodesia-and-nyasaland",
+   "name": "Rhodesia és Nyaszaföld"
+  },
+  "Federation of South Arabia": {
+   "id": "federation-of-south-arabia",
+   "name": "Dél-arábiai Föderáció"
+  },
+  "Fiji": {
+   "id": "fiji",
+   "name": "Fidzsi"
+  },
+  "Finland": {
+   "id": "finland",
+   "name": "Finnország"
+  },
+  "France": {
+   "id": "fro",
+   "name": "Franciaország"
+  },
+  "French Guyana": {
+   "id": "french-guyana",
+   "name": "Francia Guyana"
+  },
+  "French Polynesia": {
+   "id": "french-polynesia",
+   "name": "Francia Polinézia"
+  },
+  "Gabon": {
+   "id": "gabon",
+   "name": "Gabon"
+  },
+  "Gambia": {
+   "id": "gambia",
+   "name": "Gambia"
+  },
+  "Gaza": {
+   "id": "gaza",
+   "name": "Gáza"
+  },
+  "Georgia": {
+   "id": "georgia",
+   "name": "Grúzia"
+  },
+  "German Democratic Republic": {
+   "id": "ndk",
+   "name": "Kelet-Németország"
+  },
+  "German Federal Republic": [
+   {
+    "id": "nszk",
+    "name": "Nyugat-Németország",
+    "to": "1990-10-02"
+   },
+   {
+    "id": "nszk",
+    "name": "Németország",
+    "from": "1990-10-03"
+   }
+  ],
+  "Germany (Prussia)": {
+   "id": "germany-prussia",
+   "name": "Németország"
+  },
+  "Ghana": {
+   "id": "ghana",
+   "name": "Ghána"
+  },
+  "Greece": {
+   "id": "gorogorszag",
+   "name": "Görögország"
+  },
+  "Guadeloupe": {
+   "id": "guadeloupe",
+   "name": "Guadeloupe"
+  },
+  "Guatemala": {
+   "id": "guatemala",
+   "name": "Guatemala"
+  },
+  "Guinea": {
+   "id": "guinea",
+   "name": "Guinea"
+  },
+  "Guinea-Bissau": {
+   "id": "guinea-bissau",
+   "name": "Bissau-Guinea"
+  },
+  "Guyana": {
+   "id": "guyana",
+   "name": "Guyana"
+  },
+  "Haiti": {
+   "id": "haiti",
+   "name": "Haiti"
+  },
+  "Hawaii": {
+   "id": "hawaii",
+   "name": "Hawaii"
+  },
+  "Honduras": {
+   "id": "honduras",
+   "name": "Honduras"
+  },
+  "Hungary": {
+   "id": "hungary",
+   "name": "Magyarország"
+  },
+  "Iceland": {
+   "id": "iceland",
+   "name": "Izland"
+  },
+  "India": {
+   "id": "india",
+   "name": "India"
+  },
+  "Indonesia": {
+   "id": "indonesia",
+   "name": "Indonézia"
+  },
+  "Inini": {
+   "id": "inini",
+   "name": "Inini"
+  },
+  "Iran (Persia)": {
+   "id": "iran-persia",
+   "name": "Irán"
+  },
+  "Iraq": {
+   "id": "iraq",
+   "name": "Irak"
+  },
+  "Ireland": {
+   "id": "ireland",
+   "name": "Írország"
+  },
+  "Israel": {
+   "id": "israel",
+   "name": "Izrael"
+  },
+  "Italian Somaliland": {
+   "id": "italian-somaliland",
+   "name": "Olasz Szomáliföld"
+  },
+  "Italy/Sardinia": {
+   "id": "italy-sardinia",
+   "name": "Olaszország"
+  },
+  "Jamaica": {
+   "id": "jamaica",
+   "name": "Jamaica"
+  },
+  "Jammu and Kashmir": {
+   "id": "jammu-and-kashmir",
+   "name": "Dzsammu és Kasmír"
+  },
+  "Japan": {
+   "id": "japan",
+   "name": "Japán"
+  },
+  "Jordan": {
+   "id": "jordan",
+   "name": "Jordánia"
+  },
+  "Kashmir (North, Azad)": {
+   "id": "kashmir-north-azad",
+   "name": "Észak-Kasmír"
+  },
+  "Kazakhstan": {
+   "id": "kazakhstan",
+   "name": "Kazahsztán"
+  },
+  "Kenya": {
+   "id": "kenya",
+   "name": "Kenya"
+  },
+  "Korea": {
+   "id": "korea",
+   "name": "Korea"
+  },
+  "Korea, People's Republic of": {
+   "id": "korea-people-s-republic-of",
+   "name": "Észak-Korea"
+  },
+  "Korea, Republic of": {
+   "id": "korea-republic-of",
+   "name": "Dél-Korea"
+  },
+  "Kuwait": {
+   "id": "kuwait",
+   "name": "Kuvait"
+  },
+  "Kyrgyz Republic": {
+   "id": "kyrgyz-republic",
+   "name": "Kirgizisztán"
+  },
+  "Laos": {
+   "id": "laos",
+   "name": "Laosz"
+  },
+  "Latvia": {
+   "id": "latvia",
+   "name": "Lettország"
+  },
+  "Lebanon": {
+   "id": "lebanon",
+   "name": "Libanon"
+  },
+  "Lesotho": {
+   "id": "lesotho",
+   "name": "Lesotho"
+  },
+  "Liberia": {
+   "id": "liberia",
+   "name": "Libéria"
+  },
+  "Libya": {
+   "id": "libya",
+   "name": "Líbia"
+  },
+  "Lithuania": {
+   "id": "lithuania",
+   "name": "Litvánia"
+  },
+  "Luxembourg": {
+   "id": "luxembourg",
+   "name": "Luxemburg"
+  },
+  "Macedonia (FYROM/North Macedonia)": {
+   "id": "macedonia-fyrom-north-macedonia",
+   "name": "Macedónia"
+  },
+  "Madagascar (Malagasy)": {
+   "id": "madagascar-malagasy",
+   "name": "Madagaszkár"
+  },
+  "Malawi": {
+   "id": "malawi",
+   "name": "Malawi"
+  },
+  "Malaysia": {
+   "id": "malaysia",
+   "name": "Malajzia"
+  },
+  "Maldives": {
+   "id": "maldives",
+   "name": "Maldív-szigetek"
+  },
+  "Mali": {
+   "id": "mali",
+   "name": "Mali"
+  },
+  "Malta": {
+   "id": "malta",
+   "name": "Málta"
+  },
+  "Martinique": {
+   "id": "martinique",
+   "name": "Martinique"
+  },
+  "Mauritania": {
+   "id": "mauritania",
+   "name": "Mauritánia"
+  },
+  "Mauritius": {
+   "id": "mauritius",
+   "name": "Mauritius"
+  },
+  "Mexico": {
+   "id": "mexico",
+   "name": "Mexikó"
+  },
+  "Moldova": {
+   "id": "moldova",
+   "name": "Moldova"
+  },
+  "Mongolia": {
+   "id": "mongolia",
+   "name": "Mongólia"
+  },
+  "Morocco": {
+   "id": "morocco",
+   "name": "Marokkó"
+  },
+  "Mozambique": {
+   "id": "mozambique",
+   "name": "Mozambik"
+  },
+  "Myanmar (Burma)": {
+   "id": "myanmar-burma",
+   "name": "Burma"
+  },
+  "Namibia": {
+   "id": "namibia",
+   "name": "Namíbia"
+  },
+  "Nepal": {
+   "id": "nepal",
+   "name": "Nepál"
+  },
+  "Netherlands": {
+   "id": "netherlands",
+   "name": "Hollandia"
+  },
+  "New Caledonia and Dependencies": {
+   "id": "new-caledonia-and-dependencies",
+   "name": "Új-Kaledónia"
+  },
+  "New Guinea (German New Guinea) (Kaiser Wilhelmsland)": {
+   "id": "new-guinea-german-new-guinea-kaiser-wilhelmsland",
+   "name": "Új-Guinea"
+  },
+  "New Zealand": {
+   "id": "new-zealand",
+   "name": "Új-Zéland"
+  },
+  "Newfoundland": {
+   "id": "newfoundland",
+   "name": "Új-Fundland"
+  },
+  "Nicaragua": {
+   "id": "nicaragua",
+   "name": "Nicaragua"
+  },
+  "Niger": {
+   "id": "niger",
+   "name": "Niger"
+  },
+  "Nigeria": {
+   "id": "nigeria",
+   "name": "Nigéria"
+  },
+  "Norway": {
+   "id": "norway",
+   "name": "Norvégia"
+  },
+  "Oman": {
+   "id": "oman",
+   "name": "Omán"
+  },
+  "Pakistan": {
+   "id": "pakistan",
+   "name": "Pakisztán"
+  },
+  "Palestine": {
+   "id": "palestine",
+   "name": "Palesztina"
+  },
+  "Panama": {
+   "id": "panama",
+   "name": "Panama"
+  },
+  "Papua": {
+   "id": "papua",
+   "name": "Pápua"
+  },
+  "Papua New Guinea": {
+   "id": "papua-new-guinea",
+   "name": "Pápua Új-Guinea"
+  },
+  "Paraguay": {
+   "id": "paraguay",
+   "name": "Paraguay"
+  },
+  "Peru": {
+   "id": "peru",
+   "name": "Peru"
+  },
+  "Philippines": {
+   "id": "philippines",
+   "name": "Fülöp-szigetek"
+  },
+  "Poland": {
+   "id": "poland",
+   "name": "Lengyelország"
+  },
+  "Portugal": {
+   "id": "portugal",
+   "name": "Portugália"
+  },
+  "Puerto Rico": {
+   "id": "puerto-rico",
+   "name": "Puerto Rico"
+  },
+  "Qatar": {
+   "id": "qatar",
+   "name": "Katar"
+  },
+  "Reunion": {
+   "id": "reunion",
+   "name": "Réunion"
+  },
+  "Rumania": {
+   "id": "rumania",
+   "name": "Románia"
+  },
+  "Russia (Soviet Union)": {
+   "id": "szu",
+   "name": "Szovjetunió"
+  },
+  "Rwanda": {
+   "id": "rwanda",
+   "name": "Ruanda"
+  },
+  "Rwanda-Urundi": {
+   "id": "rwanda-urundi",
+   "name": "Ruanda-Urundi"
+  },
+  "Sabah (North Borneo)": {
+   "id": "sabah-north-borneo",
+   "name": "Észak-Borneó"
+  },
+  "Sarawak": {
+   "id": "sarawak",
+   "name": "Sarawak"
+  },
+  "Saudi Arabia": {
+   "id": "saudi-arabia",
+   "name": "Szaúd-Arábia"
+  },
+  "Senegal": {
+   "id": "senegal",
+   "name": "Szenegál"
+  },
+  "Sierra Leone": {
+   "id": "sierra-leone",
+   "name": "Sierra Leone"
+  },
+  "Singapore": {
+   "id": "singapore",
+   "name": "Szingapúr"
+  },
+  "Solomon Islands": {
+   "id": "solomon-islands",
+   "name": "Salamon-szigetek"
+  },
+  "Somalia": {
+   "id": "somalia",
+   "name": "Szomália"
+  },
+  "South Africa": {
+   "id": "south-africa",
+   "name": "Dél-afrikai Köztársaság"
+  },
+  "Southern Sakhalin Island": {
+   "id": "southern-sakhalin-island",
+   "name": "Dél-Szahalin"
+  },
+  "Southern zone of Spanish Morocco": {
+   "id": "southern-zone-of-spanish-morocco",
+   "name": "Spanyol Marokkó déli övezete"
+  },
+  "Spain": {
+   "id": "spain",
+   "name": "Spanyolország"
+  },
+  "Spanish Morocco": {
+   "id": "spanish-morocco",
+   "name": "Spanyol Marokkó"
+  },
+  "Spanish Sahara": {
+   "id": "spanish-sahara",
+   "name": "Spanyol Szahara"
+  },
+  "Spanish West Africa": {
+   "id": "spanish-west-africa",
+   "name": "Spanyol Nyugat-Afrika"
+  },
+  "Sri Lanka (Ceylon)": {
+   "id": "sri-lanka-ceylon",
+   "name": "Ceylon"
+  },
+  "Straits Settlements": {
+   "id": "straits-settlements",
+   "name": "Szoros menti települések"
+  },
+  "Sudan": {
+   "id": "sudan",
+   "name": "Szudán"
+  },
+  "Surinam": {
+   "id": "surinam",
+   "name": "Suriname"
+  },
+  "Swaziland (Eswatini)": {
+   "id": "swaziland-eswatini",
+   "name": "Szváziföld"
+  },
+  "Sweden": {
+   "id": "sweden",
+   "name": "Svédország"
+  },
+  "Switzerland": {
+   "id": "switzerland",
+   "name": "Svájc"
+  },
+  "Syria": {
+   "id": "syria",
+   "name": "Szíria"
+  },
+  "Taiwan": {
+   "id": "taiwan",
+   "name": "Tajvan"
+  },
+  "Tajikistan": {
+   "id": "tajikistan",
+   "name": "Tádzsikisztán"
+  },
+  "Tanzania (Tanganyika)": {
+   "id": "tanzania-tanganyika",
+   "name": "Tanzánia"
+  },
+  "Thailand": {
+   "id": "thailand",
+   "name": "Thaiföld"
+  },
+  "Tibet": {
+   "id": "tibet",
+   "name": "Tibet"
+  },
+  "Togo": {
+   "id": "togo",
+   "name": "Togo"
+  },
+  "Trinidad and Tobago": {
+   "id": "trinidad-and-tobago",
+   "name": "Trinidad és Tobago"
+  },
+  "Tunisia": {
+   "id": "tunisia",
+   "name": "Tunézia"
+  },
+  "Turkey (Ottoman Empire)": {
+   "id": "torokorszag",
+   "name": "Törökország"
+  },
+  "Turkmenistan": {
+   "id": "turkmenistan",
+   "name": "Türkmenisztán"
+  },
+  "Uganda": {
+   "id": "uganda",
+   "name": "Uganda"
+  },
+  "Ukraine": {
+   "id": "ukraine",
+   "name": "Ukrajna"
+  },
+  "Unfederated Malay States": {
+   "id": "unfederated-malay-states",
+   "name": "Nem szövetséges maláj államok"
+  },
+  "United Arab Emirates": {
+   "id": "united-arab-emirates",
+   "name": "Egyesült Arab Emírségek"
+  },
+  "United Kingdom": {
+   "id": "nbr",
+   "name": "Nagy-Britannia"
+  },
+  "United States of America": {
+   "id": "usa",
+   "name": "USA"
+  },
+  "Uruguay": {
+   "id": "uruguay",
+   "name": "Uruguay"
+  },
+  "Uzbekistan": {
+   "id": "uzbekistan",
+   "name": "Üzbegisztán"
+  },
+  "Venezuela": {
+   "id": "venezuela",
+   "name": "Venezuela"
+  },
+  "Vietnam (Annam/Cochin China/Tonkin)": {
+   "id": "vietnam-annam-cochin-china-tonkin",
+   "name": "Vietnám"
+  },
+  "Vietnam, Democratic Republic of": {
+   "id": "vietnam-democratic-republic-of",
+   "name": "Észak-Vietnám"
+  },
+  "Vietnam, Republic of": {
+   "id": "vietnam-republic-of",
+   "name": "Dél-Vietnám"
+  },
+  "West Bank": {
+   "id": "west-bank",
+   "name": "Ciszjordánia"
+  },
+  "West Irian (Dutch New Guinea)": {
+   "id": "west-irian-dutch-new-guinea",
+   "name": "Holland Új-Guinea"
+  },
+  "Yemen (Arab Republic of Yemen)": {
+   "id": "yemen-arab-republic-of-yemen",
+   "name": "Jemen"
+  },
+  "Yemen, People's Republic of": {
+   "id": "yemen-people-s-republic-of",
+   "name": "Dél-Jemen"
+  },
+  "Yugoslavia": {
+   "id": "yugoslavia",
+   "name": "Jugoszlávia"
+  },
+  "Zambia": {
+   "id": "zambia",
+   "name": "Zambia"
+  },
+  "Zanzibar": {
+   "id": "zanzibar",
+   "name": "Zanzibár"
+  },
+  "Zimbabwe (Rhodesia)": {
+   "id": "zimbabwe-rhodesia",
+   "name": "Rhodesia"
+  }
+ },
+ "alliances": [
+  {
+   "name": "NATO",
+   "color": "#1f4e8c",
+   "from": "1949-04-01",
+   "to": "1991-12-31",
+   "members": [
+    "usa",
+    "canada",
+    "nbr",
+    "fro",
+    "belgium",
+    "netherlands",
+    "luxembourg",
+    "norway",
+    "denmark",
+    "iceland",
+    "portugal",
+    "italy-sardinia"
+   ]
+  },
+  {
+   "name": "NATO",
+   "color": "#1f4e8c",
+   "from": "1952-02-01",
+   "to": "1991-12-31",
+   "members": [
+    "gorogorszag",
+    "torokorszag"
+   ]
+  },
+  {
+   "name": "NATO",
+   "color": "#1f4e8c",
+   "from": "1955-05-01",
+   "to": "1991-12-31",
+   "members": [
+    "nszk"
+   ]
+  },
+  {
+   "name": "NATO",
+   "color": "#1f4e8c",
+   "from": "1982-05-01",
+   "to": "1991-12-31",
+   "members": [
+    "spain"
+   ]
+  },
+  {
+   "name": "Az USA más szövetségesei",
+   "color": "#8db4e2",
+   "from": "1949-05-01",
+   "to": "1955-05-01",
+   "members": [
+    "nszk"
+   ]
+  },
+  {
+   "name": "Az USA más szövetségesei",
+   "color": "#8db4e2",
+   "from": "1953-09-01",
+   "to": "1982-05-01",
+   "members": [
+    "spain"
+   ]
+  },
+  {
+   "name": "Az USA más szövetségesei",
+   "color": "#8db4e2",
+   "from": "1951-09-01",
+   "to": "1991-12-31",
+   "members": [
+    "japan",
+    "australia",
+    "new-zealand",
+    "philippines"
+   ]
+  },
+  {
+   "name": "Az USA más szövetségesei",
+   "color": "#8db4e2",
+   "from": "1953-10-01",
+   "to": "1991-12-31",
+   "members": [
+    "korea-republic-of"
+   ]
+  },
+  {
+   "name": "Az USA más szövetségesei",
+   "color": "#8db4e2",
+   "from": "1954-12-01",
+   "to": "1991-12-31",
+   "members": [
+    "taiwan"
+   ]
+  },
+  {
+   "name": "Az USA más szövetségesei",
+   "color": "#8db4e2",
+   "from": "1955-10-01",
+   "to": "1975-04-01",
+   "members": [
+    "vietnam-republic-of"
+   ]
+  },
+  {
+   "name": "Varsói Szerződés",
+   "color": "#9e1b1b",
+   "from": "1955-05-01",
+   "to": "1991-07-01",
+   "members": [
+    "szu",
+    "poland",
+    "czechoslovakia",
+    "hungary",
+    "rumania",
+    "bulgaria"
+   ]
+  },
+  {
+   "name": "Varsói Szerződés",
+   "color": "#9e1b1b",
+   "from": "1955-05-01",
+   "to": "1990-10-01",
+   "members": [
+    "ndk"
+   ]
+  },
+  {
+   "name": "Varsói Szerződés",
+   "color": "#9e1b1b",
+   "from": "1955-05-01",
+   "to": "1961-12-01",
+   "members": [
+    "albania"
+   ]
+  },
+  {
+   "name": "Más szovjet partnerek",
+   "color": "#e48a8a",
+   "from": "1947-03-01",
+   "to": "1955-05-01",
+   "members": [
+    "poland",
+    "czechoslovakia",
+    "hungary",
+    "rumania",
+    "bulgaria"
+   ]
+  },
+  {
+   "name": "Más szovjet partnerek",
+   "color": "#e48a8a",
+   "from": "1949-10-01",
+   "to": "1955-05-01",
+   "members": [
+    "ndk"
+   ]
+  },
+  {
+   "name": "Más szovjet partnerek",
+   "color": "#e48a8a",
+   "from": "1945-12-01",
+   "to": "1955-05-01",
+   "members": [
+    "albania"
+   ]
+  },
+  {
+   "name": "Más szovjet partnerek",
+   "color": "#e48a8a",
+   "from": "1943-01-01",
+   "to": "1955-05-01",
+   "members": [
+    "szu"
+   ]
+  },
+  {
+   "name": "Más szovjet partnerek",
+   "color": "#e48a8a",
+   "from": "1945-12-01",
+   "to": "1948-06-01",
+   "members": [
+    "yugoslavia"
+   ]
+  },
+  {
+   "name": "Más szovjet partnerek",
+   "color": "#e48a8a",
+   "from": "1949-10-01",
+   "to": "1960-07-01",
+   "members": [
+    "china"
+   ]
+  },
+  {
+   "name": "Más szovjet partnerek",
+   "color": "#e48a8a",
+   "from": "1948-09-01",
+   "to": "1991-12-31",
+   "members": [
+    "korea-people-s-republic-of"
+   ]
+  },
+  {
+   "name": "Más szovjet partnerek",
+   "color": "#e48a8a",
+   "from": "1954-07-01",
+   "to": "1991-12-31",
+   "members": [
+    "vietnam-democratic-republic-of"
+   ]
+  },
+  {
+   "name": "Más szovjet partnerek",
+   "color": "#e48a8a",
+   "from": "1961-04-01",
+   "to": "1991-12-31",
+   "members": [
+    "kuba"
+   ]
+  },
+  {
+   "name": "Más szovjet partnerek",
+   "color": "#e48a8a",
+   "from": "1945-12-01",
+   "to": "1991-12-31",
+   "members": [
+    "mongolia"
+   ]
+  },
+  {
+   "name": "Más szovjet partnerek",
+   "color": "#e48a8a",
+   "from": "1975-11-01",
+   "to": "1991-12-31",
+   "members": [
+    "angola"
+   ]
+  },
+  {
+   "name": "Más szovjet partnerek",
+   "color": "#e48a8a",
+   "from": "1978-04-01",
+   "to": "1991-12-31",
+   "members": [
+    "afghanistan"
+   ]
+  },
+  {
+   "name": "A Szovjetuniótól elszakadt kommunisták",
+   "color": "#e8892b",
+   "from": "1948-06-01",
+   "to": "1991-12-31",
+   "members": [
+    "yugoslavia"
+   ]
+  },
+  {
+   "name": "A Szovjetuniótól elszakadt kommunisták",
+   "color": "#e8892b",
+   "from": "1960-07-01",
+   "to": "1991-12-31",
+   "members": [
+    "china"
+   ]
+  },
+  {
+   "name": "A Szovjetuniótól elszakadt kommunisták",
+   "color": "#e8892b",
+   "from": "1961-12-01",
+   "to": "1991-12-31",
+   "members": [
+    "albania"
+   ]
+  },
+  {
+   "name": "Semleges és el nem kötelezett",
+   "color": "#a9b7a6",
+   "from": "1955-04-01",
+   "to": "1991-12-31",
+   "members": [
+    "india",
+    "indonesia",
+    "egypt"
+   ]
+  },
+  {
+   "name": "Semleges és el nem kötelezett",
+   "color": "#a9b7a6",
+   "from": "1955-05-01",
+   "to": "1991-12-31",
+   "members": [
+    "austria"
+   ]
+  },
+  {
+   "name": "Semleges és el nem kötelezett",
+   "color": "#a9b7a6",
+   "from": "1945-01-01",
+   "to": "1991-12-31",
+   "members": [
+    "sweden",
+    "switzerland",
+    "ireland",
+    "finland"
+   ]
+  }
+ ],
+ "cities": {
+  "berlin": {
+   "name": "Berlin",
+   "lon": 13.4,
+   "lat": 52.52
+  },
+  "fulton": {
+   "name": "Fulton",
+   "lon": -91.95,
+   "lat": 38.85
+  },
+  "washington": {
+   "name": "Washington",
+   "lon": -77.04,
+   "lat": 38.9
+  },
+  "moszkva": {
+   "name": "Moszkva",
+   "lon": 37.62,
+   "lat": 55.75
+  },
+  "havanna": {
+   "name": "Havanna",
+   "lon": -82.37,
+   "lat": 23.11
+  },
+  "athen": {
+   "name": "Athén",
+   "lon": 23.73,
+   "lat": 37.98
+  },
+  "teheran": {
+   "name": "Teherán",
+   "lon": 51.39,
+   "lat": 35.69
+  },
+  "jalta": {
+   "name": "Jalta",
+   "lon": 34.17,
+   "lat": 44.5
+  },
+  "potsdam": {
+   "name": "Potsdam",
+   "lon": 13.06,
+   "lat": 52.4
+  },
+  "sf": {
+   "name": "San Francisco",
+   "lon": -122.42,
+   "lat": 37.77
+  },
+  "harvard": {
+   "name": "Harvard (Cambridge)",
+   "lon": -71.12,
+   "lat": 42.37
+  },
+  "nurnberg": {
+   "name": "Nürnberg",
+   "lon": 11.08,
+   "lat": 49.45
+  },
+  "tabriz": {
+   "name": "Tebriz",
+   "lon": 46.29,
+   "lat": 38.08
+  },
+  "parizs": {
+   "name": "Párizs",
+   "lon": 2.35,
+   "lat": 48.86
+  },
+  "szklarska": {
+   "name": "Szklarska Poręba",
+   "lon": 15.52,
+   "lat": 50.83
+  },
+  "budapest": {
+   "name": "Budapest",
+   "lon": 19.04,
+   "lat": 47.5
+  },
+  "praga": {
+   "name": "Prága",
+   "lon": 14.42,
+   "lat": 50.08
+  },
+  "belgrad": {
+   "name": "Belgrád",
+   "lon": 20.46,
+   "lat": 44.82
+  },
+  "bonn": {
+   "name": "Bonn",
+   "lon": 7.1,
+   "lat": 50.73
+  },
+  "szemi": {
+   "name": "Szemipalatyinszk",
+   "lon": 80.23,
+   "lat": 50.41
+  },
+  "delhi": {
+   "name": "Újdelhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  "telaviv": {
+   "name": "Tel-Aviv",
+   "lon": 34.78,
+   "lat": 32.08
+  },
+  "peking": {
+   "name": "Peking",
+   "lon": 116.4,
+   "lat": 39.9
+  },
+  "panmindzson": {
+   "name": "Panmindzson",
+   "lon": 126.68,
+   "lat": 37.96
+  },
+  "enewetak": {
+   "name": "Enewetak-atoll",
+   "lon": 162.2,
+   "lat": 11.5
+  },
+  "dienbienphu": {
+   "name": "Dien Bien Phu",
+   "lon": 103.02,
+   "lat": 21.39
+  },
+  "becs": {
+   "name": "Bécs",
+   "lon": 16.37,
+   "lat": 48.21
+  },
+  "varso": {
+   "name": "Varsó",
+   "lon": 21.01,
+   "lat": 52.23
+  },
+  "bandung": {
+   "name": "Bandung",
+   "lon": 107.61,
+   "lat": -6.92
+  },
+  "genf": {
+   "name": "Genf",
+   "lon": 6.14,
+   "lat": 46.2
+  },
+  "poznan": {
+   "name": "Poznań",
+   "lon": 16.93,
+   "lat": 52.41
+  },
+  "szuez": {
+   "name": "Port Said",
+   "lon": 32.3,
+   "lat": 31.26
+  },
+  "roma": {
+   "name": "Róma",
+   "lon": 12.5,
+   "lat": 41.9
+  },
+  "bajkonur": {
+   "name": "Bajkonur",
+   "lon": 63.31,
+   "lat": 45.96
+  },
+  "algir": {
+   "name": "Algír",
+   "lon": 3.06,
+   "lat": 36.75
+  },
+  "szverdlovszk": {
+   "name": "Szverdlovszk",
+   "lon": 60.61,
+   "lat": 56.84
+  },
+  "giron": {
+   "name": "Playa Girón",
+   "lon": -81.03,
+   "lat": 22.07
+  },
+  "leopoldville": {
+   "name": "Léopoldville",
+   "lon": 15.31,
+   "lat": -4.32
+  },
+  "dallas": {
+   "name": "Dallas",
+   "lon": -96.8,
+   "lat": 32.78
+  },
+  "lopnor": {
+   "name": "Lop Nor",
+   "lon": 89.5,
+   "lat": 41.5
+  },
+  "tonkin": {
+   "name": "Tonkini-öböl",
+   "lon": 107.5,
+   "lat": 19.8
+  },
+  "sinai": {
+   "name": "Sínai-félsziget",
+   "lon": 33.8,
+   "lat": 29.5
+  },
+  "zhenbao": {
+   "name": "Csenpao-sziget",
+   "lon": 133.85,
+   "lat": 46.48
+  },
+  "kennedyfok": {
+   "name": "Kennedy-fok",
+   "lon": -80.6,
+   "lat": 28.5
+  },
+  "newyork": {
+   "name": "New York",
+   "lon": -74.0,
+   "lat": 40.71
+  },
+  "santiago": {
+   "name": "Santiago",
+   "lon": -70.67,
+   "lat": -33.45
+  },
+  "luanda": {
+   "name": "Luanda",
+   "lon": 13.23,
+   "lat": -8.84
+  },
+  "helsinki": {
+   "name": "Helsinki",
+   "lon": 24.94,
+   "lat": 60.17
+  },
+  "saigon": {
+   "name": "Saigon",
+   "lon": 106.7,
+   "lat": 10.78
+  },
+  "kabul": {
+   "name": "Kabul",
+   "lon": 69.17,
+   "lat": 34.53
+  },
+  "brusszel": {
+   "name": "Brüsszel",
+   "lon": 4.35,
+   "lat": 50.85
+  },
+  "phnompen": {
+   "name": "Phnompen",
+   "lon": 104.92,
+   "lat": 11.56
+  },
+  "managua": {
+   "name": "Managua",
+   "lon": -86.25,
+   "lat": 12.11
+  },
+  "gdansk": {
+   "name": "Gdańsk",
+   "lon": 18.65,
+   "lat": 54.35
+  },
+  "bukarest": {
+   "name": "Bukarest",
+   "lon": 26.1,
+   "lat": 44.43
+  },
+  "almaata": {
+   "name": "Alma-Ata",
+   "lon": 76.89,
+   "lat": 43.24
+  },
+  "campdavid": {
+   "name": "Camp David",
+   "lon": -77.47,
+   "lat": 39.65
+  },
+  "bagdad": {
+   "name": "Bagdad",
+   "lon": 44.37,
+   "lat": 33.31
+  },
+  "losangeles": {
+   "name": "Los Angeles",
+   "lon": -118.24,
+   "lat": 34.05
+  },
+  "szahalin": {
+   "name": "Szahalin",
+   "lon": 141.9,
+   "lat": 46.7
+  },
+  "stgeorges": {
+   "name": "St. George’s",
+   "lon": -61.75,
+   "lat": 12.05
+  },
+  "rambouillet": {
+   "name": "Rambouillet",
+   "lon": 1.83,
+   "lat": 48.64
+  },
+  "csernobil": {
+   "name": "Csernobil",
+   "lon": 30.1,
+   "lat": 51.39
+  },
+  "reykjavik": {
+   "name": "Reykjavík",
+   "lon": -21.94,
+   "lat": 64.15
+  },
+  "sopron": {
+   "name": "Sopron",
+   "lon": 16.59,
+   "lat": 47.68
+  },
+  "valletta": {
+   "name": "Valletta",
+   "lon": 14.51,
+   "lat": 35.9
+  },
+  "kuvait": {
+   "name": "Kuvaitváros",
+   "lon": 47.98,
+   "lat": 29.37
+  },
+  "zahony": {
+   "name": "Záhony",
+   "lon": 22.18,
+   "lat": 48.41
+  }
+ },
+ "dates": {
+  "1949-05-01": "A blokád vége",
+  "1962-10-01": "Kubai rakétaválság"
+ }
+}

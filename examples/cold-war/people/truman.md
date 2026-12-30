@@ -1,0 +1,5 @@
+{"title": "Harry S. Truman", "roles": [{"name": "Az USA 33. elnöke", "short": "USA-elnök", "period": "1945–1953"}], "groups": ["elnök"], "born": "1884-05-08", "died": "1972-12-26", "countries": ["usa"], "sources": ["tl-cold", "wh-truman"], "portrait": "images/photo-truman.jpg", "portraitSource": "photo-truman"}
+
+Amerikai demokrata politikus, az USA 33. elnöke, a hidegháború első éveiben vezette országát. Nevéhez fűződik a [[event:truman-doktrina|Truman-doktrína]], a [[event:marshall-terv|Marshall-terv]] támogatása és a [[event:nato|NATO]] létrehozása.
+
+Roosevelt 1945 áprilisi halála után alelnökből lett elnök, kevés külpolitikai tapasztalattal. Még ebben az évben ő döntött az atombomba bevetéséről Japán ellen. 1947. március 12-én Görögország és Törökország megsegítését kérte a kongresszustól, és meghirdette a [[term:feltartoztatas|feltartóztatás]] politikáját. A [[event:berlini-blokad|berlini blokád]] idején a légihidat választotta, 1950-ben pedig beavatkozott a [[event:koreai-haboru|koreai háborúba]]. Döntéseivel az [[country:usa|Egyesült Államok]] békeidőben is tartós európai szerepet vállalt.

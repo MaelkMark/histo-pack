@@ -1,0 +1,359 @@
+{
+ "event": "vietnami-haboru",
+ "focus": [
+  106.5,
+  15.5,
+  10
+ ],
+ "forces": {
+  "north": [
+   "Észak-Vietnám és Viet Cong",
+   "North Vietnam and Viet Cong",
+   "#ed8a75"
+  ],
+  "us": [
+   "USA és Dél-Vietnám",
+   "USA and South Vietnam",
+   "#8fb4d9"
+  ]
+ },
+ "stages": [
+  [
+   "1964-08-02",
+   "Tonkini incidens",
+   "Gulf of Tonkin incident"
+  ],
+  [
+   "1965-03-08",
+   "Amerikai csapatok partra szállnak",
+   "US troops land"
+  ],
+  [
+   "1968-01-30",
+   "Tet-offenzíva",
+   "Tet Offensive"
+  ],
+  [
+   "1970-04-01",
+   "A harc átterjed Kambodzsára (1970 tavasz)",
+   "War spills into Cambodia (spring 1970)"
+  ],
+  [
+   "1972-03-30",
+   "Húsvéti offenzíva",
+   "Easter Offensive"
+  ],
+  [
+   "1973-03-29",
+   "Az amerikai csapatok távoznak",
+   "US troops leave"
+  ],
+  [
+   "1975-03-10",
+   "Végső északi offenzíva",
+   "Final northern offensive"
+  ],
+  [
+   "1975-04-30",
+   "Saigon eleste",
+   "Fall of Saigon"
+  ]
+ ],
+ "sources": {
+  "camp-vietnami-haboru": {
+   "title": "Wikipédia · Vietnam War",
+   "url": "https://en.wikipedia.org/wiki/Vietnam_War"
+  },
+  "battle-4": {
+   "title": "Wikipédia · Battle of Ia Drang",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Ia_Drang"
+  },
+  "battle-2": {
+   "title": "Wikipédia · Battle of Khe Sanh",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Khe_Sanh"
+  },
+  "battle-3": {
+   "title": "Wikipédia · Battle of Huế",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Huế"
+  }
+ },
+ "moves": [
+  {
+   "start": 1,
+   "end": 5,
+   "force": "north",
+   "hu": "Ho Si Minh-ösvény (vázlatos)",
+   "en": "Ho Chi Minh Trail (schematic)",
+   "type": "advance",
+   "path": [
+    [
+     105.8,
+     18.6
+    ],
+    [
+     105.4,
+     15.0
+    ],
+    [
+     106.7,
+     11.8
+    ]
+   ]
+  },
+  {
+   "start": 3,
+   "end": 3,
+   "force": "us",
+   "hu": "Betörés Kambodzsába",
+   "en": "Incursion into Cambodia",
+   "type": "advance",
+   "path": [
+    [
+     106.6,
+     11.0
+    ],
+    [
+     106.0,
+     11.5
+    ],
+    [
+     105.4,
+     11.8
+    ]
+   ]
+  },
+  {
+   "start": 4,
+   "end": 4,
+   "force": "north",
+   "hu": "Támadás északról",
+   "en": "Attack from the north",
+   "type": "advance",
+   "path": [
+    [
+     106.8,
+     17.3
+    ],
+    [
+     107.1,
+     16.9
+    ],
+    [
+     107.4,
+     16.5
+    ]
+   ]
+  },
+  {
+   "start": 4,
+   "end": 4,
+   "force": "north",
+   "hu": "Támadás nyugatról",
+   "en": "Attack from the west",
+   "type": "advance",
+   "path": [
+    [
+     106.2,
+     12.0
+    ],
+    [
+     106.4,
+     11.8
+    ],
+    [
+     106.6,
+     11.65
+    ]
+   ]
+  },
+  {
+   "start": 6,
+   "end": 7,
+   "force": "north",
+   "hu": "Közép-felföldi áttörés",
+   "en": "Central Highlands breakthrough",
+   "type": "advance",
+   "path": [
+    [
+     107.4,
+     13.2
+    ],
+    [
+     108.0,
+     12.7
+    ],
+    [
+     108.9,
+     12.3
+    ]
+   ]
+  },
+  {
+   "start": 6,
+   "end": 7,
+   "force": "north",
+   "hu": "Előrenyomulás Saigonba",
+   "en": "Advance on Saigon",
+   "type": "advance",
+   "path": [
+    [
+     108.2,
+     15.8
+    ],
+    [
+     108.9,
+     12.0
+    ],
+    [
+     106.7,
+     10.8
+    ]
+   ]
+  },
+  {
+   "start": 7,
+   "end": 7,
+   "force": "us",
+   "hu": "Amerikai evakuáció",
+   "en": "US evacuation",
+   "type": "retreat",
+   "path": [
+    [
+     106.7,
+     10.75
+    ],
+    [
+     107.6,
+     10.2
+    ],
+    [
+     108.6,
+     9.6
+    ]
+   ]
+  }
+ ],
+ "sites": [
+  {
+   "title": "Tonkini-öböl",
+   "x": 107.0,
+   "y": 19.5,
+   "first": "1964-08-02",
+   "last": "1964-08-02",
+   "forces": [
+    "north",
+    "us"
+   ],
+   "icon": "ship",
+   "summary": "Összecsapás a tengeren.",
+   "body": "Az amerikai Maddox romboló és észak-vietnami torpedónaszádok incidense után a kongresszus szabad kezet adott Johnson elnöknek.",
+   "sources": [
+    "camp-vietnami-haboru"
+   ]
+  },
+  {
+   "title": "Da Nang",
+   "x": 108.2,
+   "y": 16.05,
+   "first": "1965-03-08",
+   "last": "1965-03-08",
+   "forces": [
+    "us"
+   ],
+   "icon": "anchor",
+   "summary": "Az első harcoló amerikai egységek.",
+   "body": "3500 tengerészgyalogos szállt partra; ezzel kezdődött a nyílt szárazföldi beavatkozás.",
+   "sources": [
+    "camp-vietnami-haboru"
+   ]
+  },
+  {
+   "title": "Ia Drang",
+   "x": 107.7,
+   "y": 13.6,
+   "first": "1965-11-14",
+   "last": "1965-11-17",
+   "forces": [
+    "us",
+    "north"
+   ],
+   "icon": "khanda",
+   "summary": "Az első nagy ütközet a reguláris északi hadsereggel.",
+   "body": "Az amerikai légimozgékony egységek két leszállóhelynél vívtak súlyos harcot.",
+   "sources": [
+    "camp-vietnami-haboru",
+    "battle-4"
+   ]
+  },
+  {
+   "title": "Khe Sanh",
+   "x": 106.73,
+   "y": 16.65,
+   "first": "1968-01-21",
+   "last": "1968-07-09",
+   "forces": [
+    "north",
+    "us"
+   ],
+   "icon": "shield-halved",
+   "summary": "Hosszú ostrom a demilitarizált övezet közelében.",
+   "body": "A tengerészgyalogos-támaszpont ostroma elvonta a figyelmet a Tet-offenzíva előtt.",
+   "sources": [
+    "camp-vietnami-haboru",
+    "battle-2"
+   ]
+  },
+  {
+   "title": "Hué",
+   "x": 107.58,
+   "y": 16.47,
+   "first": "1968-01-31",
+   "last": "1968-03-02",
+   "forces": [
+    "north",
+    "us"
+   ],
+   "icon": "khanda",
+   "summary": "A Tet-offenzíva leghosszabb városi harca.",
+   "body": "A Tet-offenzíva katonailag kudarc volt a kommunistáknak, de megrendítette az amerikai közvéleményt.",
+   "sources": [
+    "camp-vietnami-haboru",
+    "battle-3"
+   ]
+  },
+  {
+   "title": "Hanoi bombázása",
+   "x": 105.85,
+   "y": 21.03,
+   "first": "1972-12-18",
+   "last": "1972-12-29",
+   "forces": [
+    "us",
+    "north"
+   ],
+   "icon": "jet-fighter",
+   "summary": "Linebacker II: nagyszabású légitámadás.",
+   "body": "Nixon Hanoi és Haiphong bombázásával akarta visszakényszeríteni Észak-Vietnámot a tárgyalóasztalhoz.",
+   "sources": [
+    "camp-vietnami-haboru"
+   ]
+  },
+  {
+   "title": "Saigon",
+   "x": 106.7,
+   "y": 10.78,
+   "first": "1975-04-30",
+   "last": "1975-04-30",
+   "forces": [
+    "north",
+    "us"
+   ],
+   "icon": "star",
+   "summary": "A déli főváros elfoglalása.",
+   "body": "Az utolsó amerikaiakat helikopterrel menekítették ki. A háború Észak győzelmével ért véget.",
+   "sources": [
+    "camp-vietnami-haboru"
+   ]
+  }
+ ]
+}

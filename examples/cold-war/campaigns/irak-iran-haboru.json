@@ -1,0 +1,272 @@
+{
+ "event": "irak-iran-haboru",
+ "focus": [
+  47.8,
+  31,
+  17
+ ],
+ "forces": {
+  "iq": [
+   "Irak",
+   "Iraq",
+   "#ed8a75"
+  ],
+  "ir": [
+   "Irán",
+   "Iran",
+   "#93c983"
+  ]
+ },
+ "stages": [
+  [
+   "1980-09-22",
+   "Irak megtámadja Iránt",
+   "Iraq invades Iran"
+  ],
+  [
+   "1981-09-01",
+   "Iráni ellenoffenzíva (1981 ősz)",
+   "Iranian counter-offensive (autumn 1981)"
+  ],
+  [
+   "1982-05-23",
+   "Horramsahr visszafoglalása",
+   "Recapture of Khorramshahr"
+  ],
+  [
+   "1982-07-01",
+   "Irán Irak területén támad",
+   "Iran carries the war into Iraq"
+  ],
+  [
+   "1986-02-10",
+   "Fao-félsziget elfoglalása",
+   "Capture of the al-Faw peninsula"
+  ],
+  [
+   "1988-04-17",
+   "Iraki ellentámadások",
+   "Iraqi counter-offensives"
+  ],
+  [
+   "1988-08-20",
+   "Tűzszünet",
+   "Ceasefire"
+  ]
+ ],
+ "sources": {
+  "camp-irak-iran-haboru": {
+   "title": "Wikipédia · Iran–Iraq War",
+   "url": "https://en.wikipedia.org/wiki/Iran–Iraq_War"
+  },
+  "battle-10": {
+   "title": "Wikipédia · Siege of Abadan",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Abadan"
+  },
+  "battle-13": {
+   "title": "Wikipédia · Operation Dawn 8",
+   "url": "https://en.wikipedia.org/wiki/Operation_Dawn_8"
+  }
+ },
+ "moves": [
+  {
+   "start": 0,
+   "end": 0,
+   "force": "iq",
+   "hu": "Iraki invázió délen",
+   "en": "Southern invasion",
+   "type": "advance",
+   "path": [
+    [
+     47.8,
+     30.6
+    ],
+    [
+     48.2,
+     30.7
+    ],
+    [
+     48.6,
+     31.2
+    ]
+   ]
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "force": "iq",
+   "hu": "Iraki invázió középen",
+   "en": "Central invasion",
+   "type": "advance",
+   "path": [
+    [
+     45.6,
+     34.0
+    ],
+    [
+     46.0,
+     34.1
+    ],
+    [
+     46.5,
+     34.2
+    ]
+   ]
+  },
+  {
+   "start": 1,
+   "end": 2,
+   "force": "ir",
+   "hu": "Iráni ellentámadás",
+   "en": "Iranian counter-attack",
+   "type": "advance",
+   "path": [
+    [
+     49.2,
+     31.2
+    ],
+    [
+     48.8,
+     30.7
+    ],
+    [
+     48.2,
+     30.45
+    ]
+   ]
+  },
+  {
+   "start": 3,
+   "end": 4,
+   "force": "ir",
+   "hu": "Offenzívák Bászra felé",
+   "en": "Offensives towards Basra",
+   "type": "advance",
+   "path": [
+    [
+     48.4,
+     30.9
+    ],
+    [
+     48.1,
+     30.8
+    ],
+    [
+     47.85,
+     30.55
+    ]
+   ]
+  },
+  {
+   "start": 5,
+   "end": 6,
+   "force": "iq",
+   "hu": "Iraki visszacsapás",
+   "en": "Iraqi counter-blow",
+   "type": "advance",
+   "path": [
+    [
+     47.7,
+     30.4
+    ],
+    [
+     48.0,
+     30.2
+    ],
+    [
+     48.45,
+     29.95
+    ]
+   ]
+  }
+ ],
+ "sites": [
+  {
+   "title": "Horramsahr",
+   "x": 48.17,
+   "y": 30.44,
+   "first": "1980-09-22",
+   "last": "1980-11-10",
+   "forces": [
+    "iq",
+    "ir"
+   ],
+   "icon": "khanda",
+   "summary": "Elhúzódó városi harc.",
+   "body": "Mindkét fél súlyos veszteségeket szenvedett; a várost végül az irakiak vették be. A befejezés dátuma közelítő.",
+   "sources": [
+    "camp-irak-iran-haboru"
+   ]
+  },
+  {
+   "title": "Abadan",
+   "x": 48.3,
+   "y": 30.34,
+   "first": "1981-09-27",
+   "last": "1981-09-27",
+   "forces": [
+    "ir",
+    "iq"
+   ],
+   "icon": "shield-halved",
+   "summary": "Az ostrom feltörése.",
+   "body": "Irán 1981 szeptemberében vetett véget a város iraki ostromának. A nap közelítő.",
+   "sources": [
+    "camp-irak-iran-haboru",
+    "battle-10"
+   ]
+  },
+  {
+   "title": "Horramsahr visszavétele",
+   "x": 48.0,
+   "y": 30.6,
+   "first": "1982-05-23",
+   "last": "1982-05-24",
+   "forces": [
+    "ir",
+    "iq"
+   ],
+   "icon": "star",
+   "summary": "Irán visszaszerzi a várost.",
+   "body": "1982 júniusára Irán gyakorlatilag minden elvesztett területét visszafoglalta.",
+   "sources": [
+    "camp-irak-iran-haboru"
+   ]
+  },
+  {
+   "title": "Majnoon-szigetek",
+   "x": 47.6,
+   "y": 31.0,
+   "first": "1984-02-24",
+   "last": "1984-03-19",
+   "forces": [
+    "ir",
+    "iq"
+   ],
+   "icon": "khanda",
+   "summary": "Hajbar hadművelet a mocsárvidéken.",
+   "body": "Az iráni gyalogság motorcsónakokkal és helikopterekkel kelt át a Hawizeh-mocsarakon.",
+   "sources": [
+    "camp-irak-iran-haboru"
+   ]
+  },
+  {
+   "title": "Fao-félsziget",
+   "x": 48.47,
+   "y": 29.97,
+   "first": "1986-02-10",
+   "last": "1986-03-10",
+   "forces": [
+    "ir",
+    "iq"
+   ],
+   "icon": "khanda",
+   "summary": "Irán elfoglalja a félszigetet.",
+   "body": "Az iraki ellentámadás egy hétig tartott és kudarcot vallott. 1988. április 17-én Irak végül visszaszerezte.",
+   "sources": [
+    "camp-irak-iran-haboru",
+    "battle-13"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "event": "indokina",
+ "focus": [
+  105,
+  21.3,
+  24
+ ],
+ "forces": {
+  "fr": [
+   "Francia Unió",
+   "French Union",
+   "#8fb4d9"
+  ],
+  "vm": [
+   "Viet Minh",
+   "Viet Minh",
+   "#ed8a75"
+  ]
+ },
+ "stages": [
+  [
+   "1946-12-19",
+   "Kitör a nyílt háború",
+   "Open war breaks out"
+  ],
+  [
+   "1947-10-01",
+   "Francia hadművelet Viet Bacban",
+   "French operation in the Viet Bac"
+  ],
+  [
+   "1950-10-01",
+   "Viet Minh siker a kínai határon (ősz)",
+   "Viet Minh gains on the Chinese border (autumn)"
+  ],
+  [
+   "1951-01-13",
+   "Támadás a Vörös-folyó deltája ellen",
+   "Attack on the Red River Delta"
+  ],
+  [
+   "1953-11-20",
+   "Franciák Dien Bien Phuban",
+   "French land at Dien Bien Phu"
+  ],
+  [
+   "1954-05-07",
+   "Dien Bien Phu elesik",
+   "Dien Bien Phu falls"
+  ],
+  [
+   "1954-07-21",
+   "Genfi egyezmény",
+   "Geneva Accords"
+  ]
+ ],
+ "sources": {
+  "camp-indokina": {
+   "title": "Wikipédia · First Indochina War",
+   "url": "https://en.wikipedia.org/wiki/First_Indochina_War"
+  },
+  "battle-6": {
+   "title": "Wikipédia · Battle of Vĩnh Yên",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Vĩnh_Yên"
+  },
+  "battle-5": {
+   "title": "Wikipédia · Battle of Dien Bien Phu",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Dien_Bien_Phu"
+  }
+ },
+ "moves": [
+  {
+   "start": 1,
+   "end": 1,
+   "force": "fr",
+   "hu": "Léa hadművelet",
+   "en": "Operation Léa",
+   "type": "advance",
+   "path": [
+    [
+     105.9,
+     21.0
+    ],
+    [
+     105.3,
+     22.0
+    ],
+    [
+     105.8,
+     22.15
+    ]
+   ]
+  },
+  {
+   "start": 2,
+   "end": 2,
+   "force": "vm",
+   "hu": "Határvidéki offenzíva",
+   "en": "Border offensive",
+   "type": "advance",
+   "path": [
+    [
+     105.6,
+     22.2
+    ],
+    [
+     106.2,
+     22.7
+    ],
+    [
+     106.7,
+     22.0
+    ]
+   ]
+  },
+  {
+   "start": 3,
+   "end": 3,
+   "force": "vm",
+   "hu": "Támadás Hanoi felé",
+   "en": "Drive towards Hanoi",
+   "type": "advance",
+   "path": [
+    [
+     105.0,
+     21.8
+    ],
+    [
+     105.3,
+     21.5
+    ],
+    [
+     105.6,
+     21.3
+    ]
+   ]
+  },
+  {
+   "start": 4,
+   "end": 5,
+   "force": "fr",
+   "hu": "Légideszant",
+   "en": "Airborne landing",
+   "type": "advance",
+   "path": [
+    [
+     105.8,
+     21.05
+    ],
+    [
+     104.4,
+     22.0
+    ],
+    [
+     103.05,
+     21.4
+    ]
+   ]
+  },
+  {
+   "start": 4,
+   "end": 5,
+   "force": "vm",
+   "hu": "Ostromgyűrű",
+   "en": "Siege forces",
+   "type": "advance",
+   "path": [
+    [
+     105.3,
+     21.9
+    ],
+    [
+     104.2,
+     21.9
+    ],
+    [
+     103.15,
+     21.45
+    ]
+   ]
+  }
+ ],
+ "sites": [
+  {
+   "title": "Hanoi",
+   "x": 105.85,
+   "y": 21.03,
+   "first": "1946-12-19",
+   "last": "1946-12-19",
+   "forces": [
+    "vm",
+    "fr"
+   ],
+   "icon": "khanda",
+   "summary": "A nyílt háború kezdete.",
+   "body": "Egyéves alacsony intenzitású harcok és sikertelen tárgyalások után 1946 decemberében tört ki a teljes háború.",
+   "sources": [
+    "camp-indokina"
+   ]
+  },
+  {
+   "title": "Bac Kan",
+   "x": 105.83,
+   "y": 22.15,
+   "first": "1947-10-01",
+   "last": "1947-10-31",
+   "forces": [
+    "fr",
+    "vm"
+   ],
+   "icon": "khanda",
+   "summary": "A Léa hadművelet célpontja.",
+   "body": "A franciák a Viet Minh vezetését és fő erőit akarták felszámolni. A jelölés a hónapot mutatja, nem pontos napokat.",
+   "sources": [
+    "camp-indokina"
+   ]
+  },
+  {
+   "title": "Vinh Yen",
+   "x": 105.6,
+   "y": 21.31,
+   "first": "1951-01-13",
+   "last": "1951-01-17",
+   "forces": [
+    "vm",
+    "fr"
+   ],
+   "icon": "shield-halved",
+   "summary": "Francia védelmi siker.",
+   "body": "Giap több mint 20 000 embert vetett be a város ellen, de a támadás kudarcot vallott.",
+   "sources": [
+    "camp-indokina",
+    "battle-6"
+   ]
+  },
+  {
+   "title": "Na San",
+   "x": 104.03,
+   "y": 21.2,
+   "first": "1952-10-02",
+   "last": "1952-10-02",
+   "forces": [
+    "vm",
+    "fr"
+   ],
+   "icon": "shield-halved",
+   "summary": "Megerősített francia támaszpont.",
+   "body": "A „sündisznó” védelem itt bevált; a franciák ezt akarták megismételni Dien Bien Phunál. A jel a csata kezdőnapja.",
+   "sources": [
+    "camp-indokina"
+   ]
+  },
+  {
+   "title": "Dien Bien Phu",
+   "x": 103.02,
+   "y": 21.39,
+   "first": "1954-03-13",
+   "last": "1954-05-07",
+   "forces": [
+    "vm",
+    "fr"
+   ],
+   "icon": "khanda",
+   "summary": "A háború döntő csatája.",
+   "body": "A Viet Minh bekerítette a völgyben állomásozó francia erőket. A vereség után Franciaország Genfben kivonulásról egyezett meg.",
+   "sources": [
+    "camp-indokina",
+    "battle-5"
+   ]
+  }
+ ]
+}

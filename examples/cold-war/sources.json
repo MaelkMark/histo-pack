@@ -1,0 +1,830 @@
+{
+ "hs-berlin": {
+  "title": "US Office of the Historian: The Berlin Airlift",
+  "url": "https://history.state.gov/milestones/1945-1952/berlin-airlift"
+ },
+ "tl-airlift": {
+  "title": "Truman Library: The Berlin Airlift",
+  "url": "https://trumanlibrary.org/whistlestop/berlin_a/page_11.htm"
+ },
+ "tl-cold": {
+  "title": "Truman Library: Ideological Foundations of the Cold War",
+  "url": "https://www.trumanlibrary.org/whistlestop/study_collections/coldwar/"
+ },
+ "wh-truman": {
+  "title": "World History Encyclopedia: Truman Doctrine",
+  "url": "https://www.worldhistory.org/Truman_Doctrine/"
+ },
+ "hs-cuba": {
+  "title": "US Office of the Historian: The Cuban Missile Crisis",
+  "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+ },
+ "cfr-cuba": {
+  "title": "CFR: Secret Soviet Tactical Nuclear Weapons in Cuba",
+  "url": "https://www.cfr.org/blog/twe-remembers-secret-soviet-tactical-nuclear-weapons-cuba-cuban-missile-crisis-coda"
+ },
+ "hist-khr": {
+  "title": "HISTORY: Nikita Khrushchev",
+  "url": "https://www.history.com/topics/cold-war/nikita-sergeyevich-khrushchev"
+ },
+ "cfr-nato": {
+  "title": "CFR: Creation of NATO",
+  "url": "https://www.cfr.org/ten-best-ten-worst-us-foreign-policy-decisions/creation-of-nato"
+ },
+ "hs-teheran": {
+  "title": "US Office of the Historian: Tehran Conference",
+  "url": "https://history.state.gov/milestones/1937-1945/tehran-conf"
+ },
+ "hs-jalta": {
+  "title": "US Office of the Historian: Yalta Conference",
+  "url": "https://history.state.gov/milestones/1937-1945/yalta-conf"
+ },
+ "hs-potsdam": {
+  "title": "US Office of the Historian: Potsdam Conference",
+  "url": "https://history.state.gov/milestones/1937-1945/potsdam-conf"
+ },
+ "hs-marshall": {
+  "title": "US Office of the Historian: Marshall Plan",
+  "url": "https://history.state.gov/milestones/1945-1952/marshall-plan"
+ },
+ "na-marshall": {
+  "title": "US National Archives: Marshall Plan",
+  "url": "https://www.archives.gov/milestone-documents/marshall-plan"
+ },
+ "un-hist": {
+  "title": "US Office of the Historian: Milestones, all",
+  "url": "https://history.state.gov/milestones/all"
+ },
+ "wp-percent": {
+  "title": "Wikipedia: Percentages agreement",
+  "url": "https://www.wikipedia.com/wiki/Tolstoy_Conference"
+ },
+ "hs-index": {
+  "title": "US Office of the Historian: Milestones 1945–1952",
+  "url": "https://history.state.gov/milestones/1945-1952"
+ },
+ "hs-kennan": {
+  "title": "US Office of the Historian: George Kennan and Containment",
+  "url": "https://history.state.gov/departmenthistory/short-history/kennan"
+ },
+ "frus-paris": {
+  "title": "FRUS 1946, vol. II: Introduction",
+  "url": "https://history.state.gov/historicaldocuments/frus1946v02/introduction"
+ },
+ "wp-cominform": {
+  "title": "Wikipedia: Cominform",
+  "url": "https://www.wikipedia.org/wiki/Cominform"
+ },
+ "bland": {
+  "title": "W. B. Bland: The Cominform",
+  "url": "https://www.marxists.org/history/erol/uk.postww2/bland-cominform.pdf"
+ },
+ "wp-bloc": {
+  "title": "Wikipedia: Formation of the Eastern Bloc",
+  "url": "https://en.wikipedia.com/wiki/Formation_of_the_Eastern_Bloc"
+ },
+ "wp-prague": {
+  "title": "Wikipedia: 1948 Czechoslovak coup",
+  "url": "https://en.wikipedia.com/wiki/Czech_coup"
+ },
+ "wp-split": {
+  "title": "Wikipedia: Cold War (1948–1953)",
+  "url": "https://wikipedia.com/wiki/Cold_War_(1948%E2%80%931953)"
+ },
+ "wp-blocwar": {
+  "title": "Wikipedia: Cold War (1948–1953)",
+  "url": "https://wikipedia.com/wiki/Cold_War_(1948%E2%80%931953)"
+ },
+ "cvce-atom": {
+  "title": "CVCE: The creation of the Soviet buffer zone",
+  "url": "https://www.cvce.eu/education/unit-content/-/unit/en/55c09dcc-a9f2-45e9-b240-eaef64452cae/a813e2e2-d50d-4f1f-a31b-0ffe5f2c169b/Resources"
+ },
+ "hs-korea": {
+  "title": "US Office of the Historian: NSC-68 and the Korean War",
+  "url": "https://history.state.gov/departmenthistory/short-history/koreanwar"
+ },
+ "ah-1950s": {
+  "title": "Alpha History: Cold War timeline 1950 to 1959",
+  "url": "https://alphahistory.com/coldwar/cold-war-timeline-1950-59/"
+ },
+ "sd-timeline": {
+  "title": "US Department of State: United States Relations with Russia – The Cold War",
+  "url": "https://2001-2009.state.gov/r/pa/ho/pubs/fs/85893.htm"
+ },
+ "wp-uprising53": {
+  "title": "Wikipedia: East German uprising of 1953",
+  "url": "https://en.wikipedia.org/wiki/East_German_uprising_of_1953"
+ },
+ "ebsco-hbomb": {
+  "title": "EBSCO Research Starters: Hydrogen bomb",
+  "url": "https://www.ebsco.com/research-starters/history/hydrogen-bomb/"
+ },
+ "wp-rds37": {
+  "title": "Wikipedia: RDS-37",
+  "url": "https://en.wikipedia.org/wiki/RDS-37"
+ },
+ "hs-dbp": {
+  "title": "US Office of the Historian: Dien Bien Phu",
+  "url": "https://history.state.gov/milestones/1953-1960/dien-bien-phu"
+ },
+ "wp-nvietnam": {
+  "title": "Wikipedia: North Vietnam",
+  "url": "https://en.wikipedia.org/wiki/North_Vietnam"
+ },
+ "icrc-cold": {
+  "title": "ICRC: From Budapest to Saigon",
+  "url": "https://library.icrc.org/library/docs/DOC/icrc-4011-002.pdf"
+ },
+ "hs-5360": {
+  "title": "US Office of the Historian: Milestones 1953–1960",
+  "url": "https://history.state.gov/milestones/1953-1960"
+ },
+ "msu-speech": {
+  "title": "17 Moments in Soviet History: Khrushchev’s Secret Speech",
+  "url": "https://soviethistory.msu.edu/1956/khrushchevs-secret-speech/"
+ },
+ "nato-1956": {
+  "title": "NATO: Chronology 1956",
+  "url": "https://www.nato.int/docu/update/50-59/1956e.htm"
+ },
+ "wc-1956": {
+  "title": "Wilson Center: Looking Back at the Cold War: 1956",
+  "url": "https://wilsoncenter.org/article/looking-back-the-cold-war-1956"
+ },
+ "rug-1956": {
+  "title": "Crises over Hungary and Suez",
+  "url": "https://www.let.rug.nl/~usa/outlines/history-1963/america-in-the-modern-world/crises-over-hungary-and-suez.php"
+ },
+ "dod-1956": {
+  "title": "US DoD: The 1956 Hungarian Revolution",
+  "url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/MDR_Releases/FY12/12-M-1691.pdf"
+ },
+ "umd-1956": {
+  "title": "Digital Archive: 1956 uprisings",
+  "url": "https://digitalarchive.umd.edu/node/86408"
+ },
+ "trumancia": {
+  "title": "Truman Library: CIA Timeline",
+  "url": "https://www.trumanlibrary.gov/public/TrumanCIA_Timeline.pdf"
+ },
+ "hs-berlin58": {
+  "title": "US Office of the Historian: The Berlin Crisis, 1958–1961",
+  "url": "https://history.state.gov/milestones/1953-1960/berlin-crises"
+ },
+ "frus-cuba": {
+  "title": "FRUS 1958–1960, Volume VI: Cuba",
+  "url": "https://history.state.gov/historicaldocuments/frus1958-60v06/pg_914"
+ },
+ "apjjf-sf": {
+  "title": "APJJF: The San Francisco System",
+  "url": "https://apjjf.org/?p=14464"
+ },
+ "hnn-sf": {
+  "title": "History News Network: The San Francisco Treaty",
+  "url": "https://www.historynewsnetwork.org/article/154832"
+ },
+ "wilson-sino": {
+  "title": "Wilson Center: The Sino-Soviet Alliance, 70 Years Later",
+  "url": "https://wilsoncenter.org/blog-post/sino-soviet-alliance-70-years-later"
+ },
+ "lumen-split": {
+  "title": "Lumen: The Sino-Soviet Split",
+  "url": "https://courses.lumenlearning.com/suny-worldhistory/?p=4429"
+ },
+ "columbia-prc": {
+  "title": "Columbia University: PRC chronology",
+  "url": "https://afe.easia.columbia.edu/special/china_1950_prc_timeline.htm"
+ },
+ "alpha-china": {
+  "title": "Alpha History: Chinese Revolution timeline",
+  "url": "https://alphahistory.com/chineserevolution/chinese-revolution-timeline-1949-1961/"
+ },
+ "ah-1960s": {
+  "title": "Alpha History: Cold War timeline, 1960–1969",
+  "url": "https://alphahistory.com/coldwar/cold-war-timeline-1960-69/"
+ },
+ "hs-congo": {
+  "title": "US Office of the Historian: The Congo, Decolonization, and the Cold War, 1960–1965",
+  "url": "https://history.state.gov/milestones/1961-1968/congo-decolonization"
+ },
+ "hist-ltbt": {
+  "title": "HISTORY: Nuclear Test Ban Treaty",
+  "url": "https://www.history.com/articles/nuclear-test-ban-treaty"
+ },
+ "jfk-ltbt": {
+  "title": "JFK Library: Nuclear Test Ban Treaty",
+  "url": "https://jfklibrary.org/JFK/JFK-in-History/Nuclear-Test-Ban-Treaty.aspx"
+ },
+ "nato-1964": {
+  "title": "NATO: 1964 chronology",
+  "url": "https://www.nato.int/docu/update/60-69/1964e.htm"
+ },
+ "ni-1964": {
+  "title": "National Interest: Russia and China nuclear break-up",
+  "url": "https://nationalinterest.org/node/194656"
+ },
+ "osu-china": {
+  "title": "Origins (OSU): China to North Korea",
+  "url": "https://origins.osu.edu/article/learning-love-nuclear-pariah-china-north-korea"
+ },
+ "ebsco-vietnam": {
+  "title": "EBSCO: Vietnam War in the 1960s",
+  "url": "https://www.ebsco.com/research-starters/military-history-and-science/vietnam-war-1960s"
+ },
+ "wp-vietnam": {
+  "title": "Wikipedia: Vietnam War",
+  "url": "https://en.wikipedia.org/wiki/Vietnam_War"
+ },
+ "hs-prague68": {
+  "title": "US Office of the Historian: Soviet Invasion of Czechoslovakia",
+  "url": "https://history.state.gov/milestones/1961-1968/soviet-invasion-czechoslavkia"
+ },
+ "wp-danube": {
+  "title": "Wikipedia: Warsaw Pact invasion of Czechoslovakia",
+  "url": "https://en.wikipedia.org/wiki/Warsaw_Pact_invasion_of_Czechoslovakia"
+ },
+ "nato-1968": {
+  "title": "NATO: 1968 chronology",
+  "url": "https://www.nato.int/docu/update/60-69/1968e.htm"
+ },
+ "ah-1970s": {
+  "title": "Alpha History: Cold War timeline, 1970–1979",
+  "url": "https://alphahistory.com/coldwar/cold-war-timeline-1970-79/"
+ },
+ "omni-1972": {
+  "title": "Omniatlas: Europe 1972",
+  "url": "https://omniatlas.com/maps/europe/19730127"
+ },
+ "omni-1969": {
+  "title": "Omniatlas: Sino-Soviet Border Conflict",
+  "url": "https://test.omniatlas.com/maps/northern-eurasia/19691117/"
+ },
+ "hoover-1969": {
+  "title": "Hoover: 1969 Sino-Soviet border conflicts",
+  "url": "https://www.hoover.org/research/1969-sino-soviet-border-conflicts-key-turning-point-cold-war"
+ },
+ "pt-apollo": {
+  "title": "Physics Today: space exploration in Cold War diplomacy",
+  "url": "https://physicstoday.aip.org/news/the-role-of-space-exploration-in-cold-war-diplomacy"
+ },
+ "bpb-ost": {
+  "title": "bpb: Entspannung und Neue Ostpolitik",
+  "url": "https://www.bpb.de/izpb/10344/entspannung-und-neue-ostpolitik-1969-1975"
+ },
+ "hsk-detente": {
+  "title": "HistorySkills: Détente in the Cold War",
+  "url": "https://www.historyskills.com/classroom/modern-history/detente/"
+ },
+ "hs-7276": {
+  "title": "US Office of the Historian: Foreword, Nixon–Ford foreign policy",
+  "url": "https://history.state.gov/milestones/1969-1976/foreword"
+ },
+ "hs-salt": {
+  "title": "US Office of the Historian: SALT I and II",
+  "url": "https://history.state.gov/milestones/1969-1976/salt"
+ },
+ "hs-detente": {
+  "title": "US Office of the Historian: Détente and Arms Control",
+  "url": "https://history.state.gov/milestones/1969-1976/detente"
+ },
+ "collector-detente": {
+  "title": "TheCollector: Events that characterized détente",
+  "url": "https://www.thecollector.com/events-characterized-cold-war-detente/"
+ },
+ "ap-1979": {
+  "title": "Daily Herald / AP: 1979",
+  "url": "https://www.dailyherald.com/?p=629085"
+ },
+ "hs-carterfw": {
+  "title": "US Office of the Historian: Carter foreign policy",
+  "url": "https://history.state.gov/milestones/1977-1980/foreword"
+ },
+ "hs-afg": {
+  "title": "US Office of the Historian: Soviet Invasion of Afghanistan",
+  "url": "https://history.state.gov/milestones/1977-1980/soviet-invasion-afghanistan"
+ },
+ "frus-d45": {
+  "title": "FRUS 1977–1980, vol. XVIII, Editorial Note 45",
+  "url": "https://history.state.gov/historicaldocuments/frus1977-80v18/d45"
+ },
+ "nato-1979": {
+  "title": "NATO: 1979",
+  "url": "https://www.nato.int/docu/update/70-79/1979e.htm"
+ },
+ "asf-euro": {
+  "title": "Air & Space Forces Magazine: The Euromissile Showdown",
+  "url": "https://www.airandspaceforces.com/article/the-euromissile-showdown/"
+ },
+ "nsa-dual": {
+  "title": "National Security Archive: NATO's Dual-Track Decision",
+  "url": "https://nsarchive2.gwu.edu/nukevault/ebb301/"
+ },
+ "nato-ss20": {
+  "title": "NATO: 1979, SS-20 and response",
+  "url": "https://www.nato.int/cps/en/natohq/opinions_139274.htm"
+ },
+ "hs-centram": {
+  "title": "US Office of the Historian: Central America under Carter",
+  "url": "https://history.state.gov/milestones/1977-1980/central-america-carter"
+ },
+ "nato-1980": {
+  "title": "NATO: 1980",
+  "url": "https://www.nato.int/docu/update/80-89/1980e.htm"
+ },
+ "nato-1983": {
+  "title": "NATO: 1983",
+  "url": "https://www.nato.int/docu/update/80-89/1983e.htm"
+ },
+ "hs-ussr80": {
+  "title": "US Office of the Historian: U.S.–Soviet Relations, 1981–1991",
+  "url": "https://history.state.gov/milestones/1981-1988/u.s.-soviet-relations"
+ },
+ "hs-rr": {
+  "title": "US Office of the Historian: The Presidency of Ronald W. Reagan",
+  "url": "https://history.state.gov/milestones/1981-1988/foreword"
+ },
+ "hs-inf": {
+  "title": "US Office of the Historian (archived): INF Treaty, 1987",
+  "url": "https://webarchive.library.unt.edu/web/20120927222155/http://history.state.gov/milestones/1981-1989/INF"
+ },
+ "hs-gorb": {
+  "title": "US Department of State: Gorbachev",
+  "url": "https://history.state.gov/departmenthistory/short-history/gorbachev"
+ },
+ "hs-tam": {
+  "title": "US Department of State: Global problems (Tiananmen)",
+  "url": "https://history.state.gov/departmenthistory/short-history/globaleproblems"
+ },
+ "hs-fall89": {
+  "title": "US Office of the Historian: Fall of Communism in Eastern Europe, 1989",
+  "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism"
+ },
+ "hs-bwall": {
+  "title": "US Department of State: The Berlin Wall",
+  "url": "https://history.state.gov/departmenthistory/short-history/berlinwall"
+ },
+ "ford-1991": {
+  "title": "Ford Library Museum: Cold War timeline, 1990s",
+  "url": "https://www.fordlibrarymuseum.gov/museum/exhibits/ColdWar/timeline1990.html"
+ },
+ "degruyter-chron": {
+  "title": "De Gruyter Brill: Chronology of the end of the Cold War",
+  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9789633863459-003/pdf"
+ },
+ "mc-carter": {
+  "title": "Miller Center: Jimmy Carter, Key Events",
+  "url": "https://millercenter.org/president/carter/key-events"
+ },
+ "hs-carter": {
+  "title": "US Department of State: The Carter administration",
+  "url": "https://history.state.gov/departmenthistory/short-history/carter"
+ },
+ "wp-7985": {
+  "title": "Wikipedia: Cold War (1979–1985)",
+  "url": "https://www.wikipedia.org/wiki/Cold_War_(1979-1985)"
+ },
+ "frus-kal": {
+  "title": "FRUS 1981–1988, Vol. IV: Shootdown of KAL 007",
+  "url": "https://history.state.gov/historicaldocuments/frus1981-88v04/ch3"
+ },
+ "wp-kal": {
+  "title": "Wikipedia: Korean Air Lines Flight 007",
+  "url": "https://wikipedia.com/wiki/KAL-007"
+ },
+ "ceup-chron": {
+  "title": "CEU Press (OpenEdition): Chronology of Events",
+  "url": "https://books.openedition.org/ceup/2758"
+ },
+ "wp-end": {
+  "title": "Wikipedia: Cold War (1985–1991)",
+  "url": "https://www.wikipedia.org/wiki/End_of_the_Cold_War"
+ },
+ "breg-open": {
+  "title": "Bundesregierung: Ungarn öffnet seine Grenze",
+  "url": "https://www.bundesregierung.de/breg-de/themen/deutsche-einheit/ungarn-oeffnet-seine-grenze-337804"
+ },
+ "breg-sopron": {
+  "title": "Bundesregierung: Ungarn unterstreicht seine Haltung",
+  "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/ungarn-unterstreicht-seine-haltung-337766"
+ },
+ "wp-picnic": {
+  "title": "Wikipedia: Pan-European Picnic",
+  "url": "https://en.wikipedia.com/wiki/Paneuropa-Picknick"
+ },
+ "nsa-1991": {
+  "title": "National Security Archive: The End of the Soviet Union 1991",
+  "url": "https://nsarchive.gwu.edu/briefing-book/russia-programs/2016-12-25/end-soviet-union-1991"
+ },
+ "army-korea": {
+  "title": "U.S. Army Center of Military History: The Korean War",
+  "url": "https://www.army.mil/cmh-pg/reference/Korea/kw-narr.htm"
+ },
+ "navy-korea": {
+  "title": "Naval History and Heritage Command: Remembering the Forgotten War",
+  "url": "https://history.navy.mil/our-collections/art/travelling-exhibits/remembering-the-forgotten-war-korea-1950-1953.html"
+ },
+ "col-1956": {
+  "title": "TheCollector: The 12 Days of the 1956 Hungarian Revolution",
+  "url": "https://www.thecollector.com/12-days-1956-hungarian-revolution-timeline/"
+ },
+ "nsa-cuba": {
+  "title": "National Security Archive: The Cuban Missile Crisis Cover-Up",
+  "url": "https://nsarchive.gwu.edu/media/cuban-missile-crisis-cover"
+ },
+ "hc-cultrev": {
+  "title": "HISTORY: Cultural Revolution",
+  "url": "https://www.history.com/topics/asian-history/cultural-revolution"
+ },
+ "spice-cultrev": {
+  "title": "Stanford SPICE: Introduction to the Cultural Revolution",
+  "url": "https://spice.fsi.stanford.edu/docs/introduction_to_the_cultural_revolution"
+ },
+ "hs-war73": {
+  "title": "U.S. Department of State, Office of the Historian: The 1973 Arab-Israeli War",
+  "url": "https://history.state.gov/milestones/1969-1976/arab-israeli-war-1973"
+ },
+ "hs-embargo": {
+  "title": "U.S. Department of State, Office of the Historian: Oil Embargo, 1973–1974",
+  "url": "https://history.state.gov/milestones/1969-1976/oil-embargo"
+ },
+ "adst-oil": {
+  "title": "ADST: Pain at the Pumps – The 1973 Oil Embargo",
+  "url": "https://adst.org/2016/01/pain-at-the-pumps-the-1973-oil-embargo-and-its-effect-on-u-s-foreign-policy/"
+ },
+ "hc-iraniraq": {
+  "title": "HISTORY: Iran-Iraq War",
+  "url": "https://www.history.com/articles/iran-iraq-war"
+ },
+ "iranica-war": {
+  "title": "Encyclopaedia Iranica: Iran-Iraq War",
+  "url": "https://www.iranicaonline.org/?p=3893"
+ },
+ "cd-reform": {
+  "title": "China Daily: This Day, That Year – Dec 18",
+  "url": "https://www.chinadaily.com.cn/a/201912/18/WS5df98502a310cf3e3557ee09.html"
+ },
+ "anu-reform": {
+  "title": "ANU Press: China's economic reform (chapter 3)",
+  "url": "https://press-files.anu.edu.au/downloads/press/n4267/html/ch03.xhtml"
+ },
+ "njt-1990": {
+  "title": "Nemzeti Jogszabálytár: az 1990. március 10-i csapatkivonási egyezmény kihirdetése",
+  "url": "https://njt.jog.gov.hu/jogszabaly/1990-97-20-65"
+ },
+ "telex-silov": {
+  "title": "Telex: Meghalt a Magyarországról utolsóként távozó szovjet katona",
+  "url": "https://telex.hu/kulfold/2023/04/13/meghalt-viktor-silov-az-utolso-magyarorszagi-megszallo-szovjet"
+ },
+ "nti-start": {
+  "title": "Nuclear Threat Initiative: START I",
+  "url": "https://www.nti.org/analysis/articles/start-i-russian-treaty/"
+ },
+ "aca-start": {
+  "title": "Arms Control Association: START I at a Glance",
+  "url": "https://www.armscontrol.org/factsheets/start1"
+ },
+ "idoszak-gandhi": {
+  "title": "Wikipedia: Mahatma Gandhi",
+  "url": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+  "locator": "A szerep időszaka"
+ },
+ "idoszak-havel": {
+  "title": "Wikipedia: Václav Havel",
+  "url": "https://en.wikipedia.org/wiki/V%C3%A1clav_Havel",
+  "locator": "A szerep időszaka"
+ },
+ "idoszak-ho-si-minh": {
+  "title": "Wikipedia: Ho Chi Minh",
+  "url": "https://en.wikipedia.org/wiki/Ho_Chi_Minh",
+  "locator": "A szerep időszaka"
+ },
+ "idoszak-horn": {
+  "title": "Wikipedia: Gyula Horn",
+  "url": "https://en.wikipedia.org/wiki/Gyula_Horn",
+  "locator": "A szerep időszaka"
+ },
+ "idoszak-kennan": {
+  "title": "Wikipedia: George F. Kennan",
+  "url": "https://en.wikipedia.org/wiki/George_F._Kennan",
+  "locator": "A szerep időszaka"
+ },
+ "idoszak-lumumba": {
+  "title": "Wikipedia: Patrice Lumumba",
+  "url": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+  "locator": "A szerep időszaka"
+ },
+ "idoszak-mao": {
+  "title": "Wikipedia: Mao Zedong",
+  "url": "https://en.wikipedia.org/wiki/Mao_Zedong",
+  "locator": "A szerep időszaka"
+ },
+ "idoszak-nasszer": {
+  "title": "Wikipedia: Gamal Abdel Nasser",
+  "url": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser",
+  "locator": "A szerep időszaka"
+ },
+ "idoszak-pol-pot": {
+  "title": "Wikipedia: Pol Pot",
+  "url": "https://en.wikipedia.org/wiki/Pol_Pot",
+  "locator": "A szerep időszaka"
+ },
+ "idoszak-tito": {
+  "title": "Wikipedia: Josip Broz Tito",
+  "url": "https://en.wikipedia.org/wiki/Josip_Broz_Tito",
+  "locator": "A szerep időszaka"
+ },
+ "idoszak-walesa": {
+  "title": "Wikipedia: Lech Wałęsa",
+  "url": "https://en.wikipedia.org/wiki/Lech_Wa%C5%82%C4%99sa",
+  "locator": "A szerep időszaka"
+ },
+ "idoszak-zsdanov": {
+  "title": "Wikipedia: Andrei Zhdanov",
+  "url": "https://en.wikipedia.org/wiki/Andrei_Zhdanov",
+  "locator": "A szerep időszaka"
+ },
+ "photo-allende": {
+  "title": "Salvador Allende Gossens-.jpg · Biblioteca del Congreso Nacional de Chile · CC BY 3.0 cl · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Salvador_Allende_Gossens-.jpg"
+ },
+ "photo-begin": {
+  "title": "Menachem Begin and Cyrus R. Vance (cropped) (2).JPEG · MSGT DENHAM · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Menachem_Begin_and_Cyrus_R._Vance_(cropped)_(2).JPEG"
+ },
+ "photo-brandt": {
+  "title": "Bundesarchiv B 145 Bild-F057884-0009, Willy Brandt.jpg · Engelbert Reineke · CC BY-SA 3.0 de · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F057884-0009,_Willy_Brandt.jpg"
+ },
+ "photo-brezsnyev": {
+  "title": "Leonid Brezhnev, Staatshoofden, portretten, Bestanddeelnr 925-6564 (cropped)(2).jpg · Vladimir Musaelyan · CC0 · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Leonid_Brezhnev,_Staatshoofden,_portretten,_Bestanddeelnr_925-6564_(cropped)(2).jpg"
+ },
+ "photo-bush": {
+  "title": "George H. W. Bush presidential portrait (cropped 5).jpg · David Valdez · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:George_H._W._Bush_presidential_portrait_(cropped_5).jpg"
+ },
+ "photo-carter": {
+  "title": "Jimmy Carter (cropped).jpg · White House · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Jimmy_Carter_(cropped).jpg"
+ },
+ "photo-castro": {
+  "title": "Fidel Castro Montreal 1959 1.jpg · Photographie prise pour le journal La Presse par le photographe René Bénard (1925-2003). See also this discussion about  · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Fidel_Castro_Montreal_1959_1.jpg"
+ },
+ "photo-churchill": {
+  "title": "Sir Winston Churchill - 19086236948 (restored).jpg · unknown author · Public domain · Wikimedia Commons (kivágás)",
+  "url": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg"
+ },
+ "photo-de-gaulle": {
+  "title": "De Gaulle-OWI (cropped) (c)(2).jpg · Office of War Information, Overseas Picture Division. [1] The image prefix (LC-USW3) at the Library of Congress image pa · Public domain · Wikimedia Commons (kivágás)",
+  "url": "https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI_(cropped)_(c)(2).jpg"
+ },
+ "photo-dubcek": {
+  "title": "Portrait of Alexander Dubcek in August 23rd, 1968 (cropped).jpg · CTK · CC0 · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Alexander_Dubcek_in_August_23rd,_1968_(cropped).jpg"
+ },
+ "photo-eisenhower": {
+  "title": "Dwight D. Eisenhower, official photo portrait, May 29, 1959.jpg · White House · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959.jpg"
+ },
+ "photo-gagarin": {
+  "title": "Yuri Gagarin with awards (cropped) 2.jpg · Александр Моклецов / СовИнформБюро · CC BY 4.0 · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_with_awards_(cropped)_2.jpg"
+ },
+ "photo-gandhi": {
+  "title": "Mahatma-Gandhi, studio, 1931.jpg · Elliott & Fry · Public domain · Wikimedia Commons (kivágás)",
+  "url": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
+ },
+ "photo-gomulka": {
+  "title": "Władysław Gomułka 1960.jpg · unknown-anonymous · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:W%C5%82adys%C5%82aw_Gomu%C5%82ka_1960.jpg"
+ },
+ "photo-gorbacsov": {
+  "title": "RIAN archive 850809 General Secretary of the CPSU CC M. Gorbachev (crop).jpg · RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev.jpg : Vladimir Vyatkin / Владимир Вяткин derivative wo · CC BY-SA 3.0 · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_(crop).jpg"
+ },
+ "photo-havel": {
+  "title": "Vaclav Havel.jpg · Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA · CC BY-SA 2.0 · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Vaclav_Havel.jpg"
+ },
+ "photo-ho-si-minh": {
+  "title": "Ho Chi Minh - 1946 Portrait (cropped).jpg · Unknown author Unknown author · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_-_1946_Portrait_(cropped).jpg"
+ },
+ "photo-horn": {
+  "title": "Gyula Horn (2007).jpg · א (Aleph) · CC BY-SA 2.5 · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Gyula_Horn_(2007).jpg"
+ },
+ "photo-hruscsov": {
+  "title": "1956 Press Photo Communist Party Secretary Nikita S. Khrushchev in Moscow (cropped).jpg · TASS · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:1956_Press_Photo_Communist_Party_Secretary_Nikita_S._Khrushchev_in_Moscow_(cropped).jpg"
+ },
+ "photo-husszein": {
+  "title": "Saddam Hussein 1979.jpg · INA (Iraqi News Agency) · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Saddam_Hussein_1979.jpg"
+ },
+ "photo-jelcin": {
+  "title": "Борис Николаевич Ельцин-1 (cropped).jpg · Presidential Press and Information Office · CC BY 4.0 · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%80%D0%B8%D1%81_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87_%D0%95%D0%BB%D1%8C%D1%86%D0%B8%D0%BD-1_(cropped).jpg"
+ },
+ "photo-johnson": {
+  "title": "Lyndon B. Johnson, photo portrait, color (3x4 cropped)(2).jpg · Arnold Newman · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson,_photo_portrait,_color_(3x4_cropped)(2).jpg"
+ },
+ "photo-kennan": {
+  "title": "George F. Kennan 1947 (cropped).jpg · Harris & Ewing · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:George_F._Kennan_1947_(cropped).jpg"
+ },
+ "photo-kennedy": {
+  "title": "John F. Kennedy, White House color photo portrait.jpg · Cecil W. Stoughton · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg"
+ },
+ "photo-khomeini": {
+  "title": "Ruhollah Khomeini by Jamaran 1.jpg · Different · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Ruhollah_Khomeini_by_Jamaran_1.jpg"
+ },
+ "photo-kohl": {
+  "title": "Helmut Kohl (1996) cropped (2).jpg · Christian Lambiotte · CC BY 4.0 · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Helmut_Kohl_(1996)_cropped_(2).jpg"
+ },
+ "photo-lumumba": {
+  "title": "PatriceLumumba1960.jpg · Harry Pot for Anefo ) · CC BY 4.0 · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:PatriceLumumba1960.jpg"
+ },
+ "photo-mao": {
+  "title": "Mao Zedong 1950 Portrait (3x4 cropped)(2).jpg · Chen Zhengqing (1917–1966) · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_1950_Portrait_(3x4_cropped)(2).jpg"
+ },
+ "photo-nagy-imre": {
+  "title": "Imre Nagy portrait.jpg · ismeretlen szerző (Nagy Imre Emlékház tulajdona) · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Imre_Nagy_portrait.jpg"
+ },
+ "photo-nasszer": {
+  "title": "Stevan Kragujevic, Gamal Abdel Naser u Beogradu, 1962 (cropped).jpg · Stevan Kragujević · CC BY-SA 3.0 · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Stevan_Kragujevic,_Gamal_Abdel_Naser_u_Beogradu,_1962_(cropped).jpg"
+ },
+ "photo-nehru": {
+  "title": "Nehru in the Netherlands, 1957.jpg · Harry Pot · CC0 · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Nehru_in_the_Netherlands,_1957.jpg"
+ },
+ "photo-nixon": {
+  "title": "Richard Nixon presidential portrait (2).jpg · Department of Defense. Department of the Army. Office of the Deputy Chief of Staff for Operations. U.S. Army Audiovisual · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Richard_Nixon_presidential_portrait_(2).jpg"
+ },
+ "photo-pinochet": {
+  "title": "Augusto Pinochet foto oficial(b).jpg · Ministerio de Relaciones Exteriores de Chile · CC BY 2.0 cl · Wikimedia Commons (kivágás)",
+  "url": "https://commons.wikimedia.org/wiki/File:Augusto_Pinochet_foto_oficial(b).jpg"
+ },
+ "photo-pol-pot": {
+  "title": "Pol Pot in 1978.png · Editura Politică · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Pol_Pot_in_1978.png"
+ },
+ "photo-reagan": {
+  "title": "Official Portrait of President Reagan 1981.jpg · Michael Evans · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg"
+ },
+ "photo-szadat": {
+  "title": "Anwar Sadat cropped (cropped)(2).jpg · Unknown author Unknown author · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Anwar_Sadat_cropped_(cropped)(2).jpg"
+ },
+ "photo-sztalin": {
+  "title": "StalinCropped1943.jpg · Franklin D. Roosevelt Library Public Domain Photographs · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg"
+ },
+ "photo-teng": {
+  "title": "Deng Xiaoping at the arrival ceremony for the Vice Premier of China (cropped).jpg · Unknown author Unknown author · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Deng_Xiaoping_at_the_arrival_ceremony_for_the_Vice_Premier_of_China_(cropped).jpg"
+ },
+ "photo-tito": {
+  "title": "Josip Broz Tito uniform portrait.jpg · Unknown author Unknown author · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Josip_Broz_Tito_uniform_portrait.jpg"
+ },
+ "photo-truman": {
+  "title": "TRUMAN 58-766-06 (cropped).jpg · National Archives and Records Administration. Office of Presidential Libraries. Harry S. Truman Library. · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg"
+ },
+ "photo-walesa": {
+  "title": "03.17 總統接見「波蘭前總統華勒沙乙行」 - 55151702432 (cropped).jpg · Taiwan Presidential Office · CC BY 4.0 · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:03.17_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C%E6%B3%A2%E8%98%AD%E5%89%8D%E7%B8%BD%E7%B5%B1%E8%8F%AF%E5%8B%92%E6%B2%99%E4%B9%99%E8%A1%8C%E3%80%8D_-_55151702432_(cropped).jpg"
+ },
+ "photo-zsdanov": {
+  "title": "Andrei Aleksandrovich Zhdanov TASS Portrait.jpg · TASS · Public domain · Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Andrei_Aleksandrovich_Zhdanov_TASS_Portrait.jpg"
+ },
+ "camp-koreai-haboru": {
+  "title": "Wikipédia · Korean War",
+  "url": "https://en.wikipedia.org/wiki/Korean_War"
+ },
+ "camp-indokina": {
+  "title": "Wikipédia · First Indochina War",
+  "url": "https://en.wikipedia.org/wiki/First_Indochina_War"
+ },
+ "camp-algeriai-haboru": {
+  "title": "Wikipédia · Algerian War",
+  "url": "https://en.wikipedia.org/wiki/Algerian_War"
+ },
+ "camp-vietnami-haboru": {
+  "title": "Wikipédia · Vietnam War",
+  "url": "https://en.wikipedia.org/wiki/Vietnam_War"
+ },
+ "camp-hatnapos-haboru": {
+  "title": "Wikipédia · Six-Day War",
+  "url": "https://en.wikipedia.org/wiki/Six-Day_War"
+ },
+ "camp-jom-kippuri-haboru": {
+  "title": "Wikipédia · Yom Kippur War",
+  "url": "https://en.wikipedia.org/wiki/Yom_Kippur_War"
+ },
+ "camp-irak-iran-haboru": {
+  "title": "Wikipédia · Iran–Iraq War",
+  "url": "https://en.wikipedia.org/wiki/Iran–Iraq_War"
+ },
+ "camp-afganisztan-megszallasa": {
+  "title": "Wikipédia · Soviet–Afghan War",
+  "url": "https://en.wikipedia.org/wiki/Soviet–Afghan_War"
+ },
+ "camp-obol-haboru": {
+  "title": "Wikipédia · Gulf War",
+  "url": "https://en.wikipedia.org/wiki/Gulf_War"
+ },
+ "camp-grenada": {
+  "title": "Wikipédia · United States invasion of Grenada",
+  "url": "https://en.wikipedia.org/wiki/United_States_invasion_of_Grenada"
+ },
+ "camp-kambodzsa-lerohanasa": {
+  "title": "Wikipédia · Cambodian–Vietnamese War",
+  "url": "https://en.wikipedia.org/wiki/Cambodian–Vietnamese_War"
+ },
+ "camp-usszuri-hatarharc": {
+  "title": "Wikipédia · Sino-Soviet border conflict",
+  "url": "https://en.wikipedia.org/wiki/Sino-Soviet_border_conflict"
+ },
+ "camp-szuezi-valsag": {
+  "title": "Wikipédia · Suez Crisis",
+  "url": "https://en.wikipedia.org/wiki/Suez_Crisis"
+ },
+ "camp-magyar-forradalom": {
+  "title": "Wikipédia · Hungarian Revolution of 1956",
+  "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1956"
+ },
+ "camp-diszno-obol": {
+  "title": "Wikipédia · Bay of Pigs Invasion",
+  "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion"
+ },
+ "battle-1": {
+  "title": "Wikipédia · Battle of Chosin Reservoir",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Chosin_Reservoir"
+ },
+ "battle-6": {
+  "title": "Wikipédia · Battle of Vĩnh Yên",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Vĩnh_Yên"
+ },
+ "battle-5": {
+  "title": "Wikipédia · Battle of Dien Bien Phu",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Dien_Bien_Phu"
+ },
+ "battle-12": {
+  "title": "Wikipédia · Battle of Algiers (1956–1957)",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Algiers_(1956–1957)"
+ },
+ "battle-4": {
+  "title": "Wikipédia · Battle of Ia Drang",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Ia_Drang"
+ },
+ "battle-2": {
+  "title": "Wikipédia · Battle of Khe Sanh",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Khe_Sanh"
+ },
+ "battle-3": {
+  "title": "Wikipédia · Battle of Huế",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Huế"
+ },
+ "battle-11": {
+  "title": "Wikipédia · Battle of the Chinese Farm",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_the_Chinese_Farm"
+ },
+ "battle-14": {
+  "title": "Wikipédia · Battle of Suez",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Suez"
+ },
+ "battle-10": {
+  "title": "Wikipédia · Siege of Abadan",
+  "url": "https://en.wikipedia.org/wiki/Siege_of_Abadan"
+ },
+ "battle-13": {
+  "title": "Wikipédia · Operation Dawn 8",
+  "url": "https://en.wikipedia.org/wiki/Operation_Dawn_8"
+ },
+ "battle-9": {
+  "title": "Wikipédia · Operation Magistral",
+  "url": "https://en.wikipedia.org/wiki/Operation_Magistral"
+ },
+ "battle-8": {
+  "title": "Wikipédia · Battle of Khafji",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Khafji"
+ },
+ "battle-7": {
+  "title": "Wikipédia · Battle of 73 Easting",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_73_Easting"
+ }
+}

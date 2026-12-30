@@ -4,6 +4,7 @@ __pycache__/
 topics/
 dist/*.zip
 dist/*.skill
+demos/
 
 # Temporary files
 scratch/

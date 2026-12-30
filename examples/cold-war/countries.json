@@ -1,0 +1,472 @@
+{
+ "usa": {
+  "title": "Egyesült Államok",
+  "summary": "A nyugati tömb vezető hatalma.",
+  "sources": [
+   "tl-cold"
+  ]
+ },
+ "szu": {
+  "title": "Szovjetunió",
+  "summary": "1922–1991 között fennállt szövetségi állam, a keleti tömb vezetője.",
+  "sources": [
+   "tl-cold"
+  ]
+ },
+ "nbr": {
+  "title": "Nagy-Britannia",
+  "summary": "Győztes nagyhatalom, a NATO alapítója.",
+  "sources": [
+   "tl-cold"
+  ]
+ },
+ "fro": {
+  "title": "Franciaország",
+  "summary": "Megszálló hatalom Németországban, a NATO alapítója.",
+  "sources": [
+   "tl-cold"
+  ]
+ },
+ "nszk": {
+  "title": "NSZK",
+  "summary": "Német Szövetségi Köztársaság, 1949-ben jött létre a nyugati zónákból. 1990. október 3-án az NDK csatlakozásával az egységes Németország lett.",
+  "sources": [
+   "tl-cold",
+   "hs-bwall"
+  ]
+ },
+ "ndk": {
+  "title": "NDK",
+  "summary": "Német Demokratikus Köztársaság, 1949-ben jött létre a szovjet zónából.",
+  "sources": [
+   "tl-cold"
+  ]
+ },
+ "kuba": {
+  "title": "Kuba",
+  "summary": "Az 1959-es forradalom után szovjet szövetséges lett.",
+  "sources": [
+   "tl-cold"
+  ]
+ },
+ "torokorszag": {
+  "title": "Törökország",
+  "summary": "NATO-tag, itt állomásoztak amerikai Jupiter rakéták.",
+  "sources": [
+   "tl-cold"
+  ]
+ },
+ "gorogorszag": {
+  "title": "Görögország",
+  "summary": "1946–1949 között polgárháború dúlt a királypárti kormány és a kommunista vezetésű felkelők között.",
+  "sources": [
+   "tl-cold"
+  ]
+ },
+ "iran": {
+  "title": "Irán",
+  "summary": "Közel-keleti királyság, 1979-től iszlám köztársaság.",
+  "sources": [
+   "hs-index"
+  ]
+ },
+ "hungary": {
+  "title": "Magyarország",
+  "summary": "A második világháború után szovjet befolyás alá került.",
+  "sources": [
+   "hs-index"
+  ]
+ },
+ "rumania": {
+  "title": "Románia",
+  "summary": "A keleti tömb tagállama.",
+  "sources": [
+   "hs-index"
+  ]
+ },
+ "bulgaria": {
+  "title": "Bulgária",
+  "summary": "A keleti tömb tagállama.",
+  "sources": [
+   "hs-index"
+  ]
+ },
+ "finland": {
+  "title": "Finnország",
+  "summary": "Megőrizte demokratikus rendszerét, semleges politikát folytatott.",
+  "sources": [
+   "hs-index"
+  ]
+ },
+ "italy-sardinia": {
+  "title": "Olaszország",
+  "summary": "A nyugati tömbhöz tartozó NATO-alapító.",
+  "sources": [
+   "hs-index"
+  ]
+ },
+ "iran-persia": {
+  "title": "Irán",
+  "summary": "Közel-keleti királyság, 1979-től iszlám köztársaság.",
+  "sources": [
+   "hs-index"
+  ]
+ },
+ "poland": {
+  "title": "Lengyelország",
+  "summary": "A keleti tömb tagállama.",
+  "sources": [
+   "wp-bloc"
+  ]
+ },
+ "czechoslovakia": {
+  "title": "Csehszlovákia",
+  "summary": "1948-tól kommunista állam, a keleti tömb tagja.",
+  "sources": [
+   "wp-bloc"
+  ]
+ },
+ "yugoslavia": {
+  "title": "Jugoszlávia",
+  "summary": "Kommunista állam, amely 1948-ban szakított a Szovjetunióval.",
+  "sources": [
+   "wp-bloc"
+  ]
+ },
+ "india": {
+  "title": "India",
+  "summary": "India a hidegháború egyik ázsiai, illetve közel-keleti szereplője.",
+  "sources": [
+   "hs-index"
+  ]
+ },
+ "pakistan": {
+  "title": "Pakisztán",
+  "summary": "Pakisztán a hidegháború egyik ázsiai, illetve közel-keleti szereplője.",
+  "sources": [
+   "hs-index"
+  ]
+ },
+ "israel": {
+  "title": "Izrael",
+  "summary": "Izrael a hidegháború egyik ázsiai, illetve közel-keleti szereplője.",
+  "sources": [
+   "hs-index"
+  ]
+ },
+ "china": {
+  "title": "Kína",
+  "summary": "Kína a hidegháború egyik ázsiai, illetve közel-keleti szereplője.",
+  "sources": [
+   "hs-index"
+  ]
+ },
+ "taiwan": {
+  "title": "Tajvan",
+  "summary": "Tajvan a hidegháború egyik ázsiai, illetve közel-keleti szereplője.",
+  "sources": [
+   "hs-index"
+  ]
+ },
+ "korea-people-s-republic-of": {
+  "title": "Észak-Korea",
+  "summary": "Észak-Korea a hidegháború egyik ázsiai, illetve közel-keleti szereplője.",
+  "sources": [
+   "hs-index"
+  ]
+ },
+ "korea-republic-of": {
+  "title": "Dél-Korea",
+  "summary": "Dél-Korea a hidegháború egyik ázsiai, illetve közel-keleti szereplője.",
+  "sources": [
+   "hs-index"
+  ]
+ },
+ "austria": {
+  "title": "Ausztria",
+  "summary": "1945–1955 között négy hatalom szállta meg; az 1955-ös államszerződéssel független és semleges lett.",
+  "sources": [
+   "icrc-cold"
+  ]
+ },
+ "vietnam-democratic-republic-of": {
+  "title": "Észak-Vietnam",
+  "summary": "A Vietnami Demokratikus Köztársaságot 1945-ben kiáltották ki; 1954-től a 17. szélességi foktól északra kommunista állam.",
+  "sources": [
+   "wp-nvietnam"
+  ]
+ },
+ "vietnam-republic-of": {
+  "title": "Dél-Vietnam",
+  "summary": "Az 1954-es kettéosztás után a déli, nyugatbarát állam.",
+  "sources": [
+   "wp-nvietnam"
+  ]
+ },
+ "laos": {
+  "title": "Laosz",
+  "summary": "Francia Indokína része volt, az 1954-es genfi rendezés megerősítette függetlenségét.",
+  "sources": [
+   "hs-dbp"
+  ]
+ },
+ "cambodia-kampuchea": {
+  "title": "Kambodzsa",
+  "summary": "Francia Indokína része volt, az 1954-es genfi rendezés megerősítette függetlenségét.",
+  "sources": [
+   "hs-dbp"
+  ]
+ },
+ "indonesia": {
+  "title": "Indonézia",
+  "summary": "Holland gyarmatból lett független állam; 1955-ben itt rendezték a bandungi konferenciát.",
+  "sources": [
+   "icrc-cold"
+  ]
+ },
+ "albania": {
+  "title": "Albánia",
+  "summary": "Kommunista balkáni állam, a Varsói Szerződés alapítója; később szembefordult Moszkvával.",
+  "sources": [
+   "sd-timeline"
+  ]
+ },
+ "egypt": {
+  "title": "Egyiptom",
+  "summary": "Nasszer vezetésével az el nem kötelezettek egyik meghatározó állama.",
+  "sources": [
+   "icrc-cold"
+  ]
+ },
+ "belgium": {
+  "title": "Belgium",
+  "summary": "NATO-alapító, az EGK egyik alapító tagja.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "netherlands": {
+  "title": "Hollandia",
+  "summary": "NATO-alapító, az EGK egyik alapító tagja.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "luxembourg": {
+  "title": "Luxemburg",
+  "summary": "NATO-alapító, az EGK egyik alapító tagja.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "japan": {
+  "title": "Japán",
+  "summary": "1945 után amerikai megszállás alatt állt, majd az USA ázsiai szövetségese lett.",
+  "sources": [
+   "apjjf-sf"
+  ]
+ },
+ "algeria": {
+  "title": "Algéria",
+  "summary": "1962-ben vált függetlenné Franciaországtól.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "congo-democratic-republic-of-zaire": {
+  "title": "Kongó (Zaire)",
+  "summary": "Belgium gyarmata volt, 1960-ban lett független. 1971-től Zaire néven szerepelt.",
+  "sources": [
+   "hs-congo"
+  ]
+ },
+ "nigeria": {
+  "title": "Nigéria",
+  "summary": "1960-ban függetlenné vált nyugat-afrikai ország, korábban brit gyarmat.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "senegal": {
+  "title": "Szenegál",
+  "summary": "1960-ban függetlenné vált volt francia gyarmat.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "mali": {
+  "title": "Mali",
+  "summary": "1960-ban függetlenné vált volt francia gyarmat.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "somalia": {
+  "title": "Szomália",
+  "summary": "1960-ban a volt brit és olasz igazgatású területek egyesülésével jött létre.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "syria": {
+  "title": "Szíria",
+  "summary": "Arab állam, a Szovjetunió közel-keleti partnere.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "jordan": {
+  "title": "Jordánia",
+  "summary": "Arab királyság Izrael keleti szomszédságában.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "chile": {
+  "title": "Chile",
+  "summary": "Dél-amerikai állam, 1973–1990 között katonai diktatúra.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "angola": {
+  "title": "Angola",
+  "summary": "Volt portugál gyarmat, 1975-ben lett független.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "mozambique": {
+  "title": "Mozambik",
+  "summary": "Volt portugál gyarmat Délkelet-Afrikában.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "guinea-bissau": {
+  "title": "Bissau-Guinea",
+  "summary": "Volt portugál gyarmat Nyugat-Afrikában.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "portugal": {
+  "title": "Portugália",
+  "summary": "NATO-alapító, 1974-ig diktatúra.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "south-africa": {
+  "title": "Dél-afrikai Köztársaság",
+  "summary": "Az apartheid idején kommunistaellenes hatalom.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "afghanistan": {
+  "title": "Afganisztán",
+  "summary": "Közép-ázsiai állam, 1979–1989 között szovjet háború színtere.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "nicaragua": {
+  "title": "Nicaragua",
+  "summary": "Közép-amerikai állam, 1979-től sandinista kormányzással.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "iraq": {
+  "title": "Irak",
+  "summary": "Közel-keleti állam, 1980-ban megtámadta Iránt.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "russia": {
+  "title": "Oroszország",
+  "summary": "A Szovjetunió legnagyobb tagköztársasága, 1991 végétől független állam és a Szovjetunió nemzetközi jogutódja.",
+  "sources": [
+   "degruyter-chron"
+  ]
+ },
+ "ukraine": {
+  "title": "Ukrajna",
+  "summary": "Szovjet tagköztársaság, 1991-ben független állam lett.",
+  "sources": [
+   "degruyter-chron"
+  ]
+ },
+ "belarus-byelorussia": {
+  "title": "Belorusszia",
+  "summary": "Szovjet tagköztársaság, 1991-ben független állam lett.",
+  "sources": [
+   "degruyter-chron"
+  ]
+ },
+ "lithuania": {
+  "title": "Litvánia",
+  "summary": "Balti állam, 1940-ben a Szovjetunióhoz csatolták; 1990-ben kinyilvánította függetlenségét.",
+  "sources": [
+   "hs-bwall"
+  ]
+ },
+ "latvia": {
+  "title": "Lettország",
+  "summary": "Balti állam, 1940-ben a Szovjetunióhoz csatolták; 1991-ben visszanyerte függetlenségét.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "estonia": {
+  "title": "Észtország",
+  "summary": "Balti állam, 1940-ben a Szovjetunióhoz csatolták; 1991-ben visszanyerte függetlenségét.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "kazakhstan": {
+  "title": "Kazahsztán",
+  "summary": "Közép-ázsiai szovjet tagköztársaság, 1991-ben független állam lett.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "grenada": {
+  "title": "Grenada",
+  "summary": "Kis karibi szigetállam, a Brit Nemzetközösség tagja, 1974-ben lett független.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "canada": {
+  "title": "Kanada",
+  "summary": "Észak-amerikai NATO-alapító állam.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "kuwait": {
+  "title": "Kuvait",
+  "summary": "Olajban gazdag kis emírség a Perzsa-öböl partján, 1961-től független.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "malta": {
+  "title": "Málta",
+  "summary": "Földközi-tengeri szigetállam, 1964-től független, semleges.",
+  "sources": [
+   "unverified"
+  ]
+ },
+ "iceland": {
+  "title": "Izland",
+  "summary": "Észak-atlanti szigetállam, a NATO alapító tagja.",
+  "sources": [
+   "unverified"
+  ]
+ }
+}

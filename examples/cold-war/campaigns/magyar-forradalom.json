@@ -1,0 +1,185 @@
+{
+ "event": "magyar-forradalom",
+ "focus": [
+  19.3,
+  47.1,
+  22
+ ],
+ "forces": {
+  "hu": [
+   "Magyar felkelők és honvédek",
+   "Hungarian insurgents",
+   "#93c983"
+  ],
+  "su": [
+   "Szovjet hadsereg",
+   "Soviet army",
+   "#ed8a75"
+  ]
+ },
+ "stages": [
+  [
+   "1956-10-23",
+   "Kitör a forradalom",
+   "The revolution breaks out"
+  ],
+  [
+   "1956-10-24",
+   "Szovjet tankok Budapesten",
+   "Soviet tanks in Budapest"
+  ],
+  [
+   "1956-10-28",
+   "Tűzszünet",
+   "Ceasefire"
+  ],
+  [
+   "1956-11-04",
+   "A második szovjet támadás",
+   "The second Soviet attack"
+  ]
+ ],
+ "sources": {
+  "camp-magyar-forradalom": {
+   "title": "Wikipédia · Hungarian Revolution of 1956",
+   "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1956"
+  }
+ },
+ "moves": [
+  {
+   "start": 1,
+   "end": 1,
+   "force": "su",
+   "hu": "Első bevonulás",
+   "en": "First entry",
+   "type": "advance",
+   "path": [
+    [
+     18.4,
+     47.2
+    ],
+    [
+     18.7,
+     47.45
+    ],
+    [
+     19.0,
+     47.5
+    ]
+   ]
+  },
+  {
+   "start": 3,
+   "end": 3,
+   "force": "su",
+   "hu": "Támadás keletről",
+   "en": "Attack from the east",
+   "type": "advance",
+   "path": [
+    [
+     22.0,
+     48.0
+    ],
+    [
+     20.8,
+     47.6
+    ],
+    [
+     19.15,
+     47.5
+    ]
+   ]
+  },
+  {
+   "start": 3,
+   "end": 3,
+   "force": "su",
+   "hu": "Támadás délkeletről",
+   "en": "Attack from the south-east",
+   "type": "advance",
+   "path": [
+    [
+     21.1,
+     46.3
+    ],
+    [
+     20.0,
+     46.9
+    ],
+    [
+     19.1,
+     47.45
+    ]
+   ]
+  }
+ ],
+ "sites": [
+  {
+   "title": "Magyar Rádió",
+   "x": 19.07,
+   "y": 47.49,
+   "first": "1956-10-23",
+   "last": "1956-10-24",
+   "forces": [
+    "hu"
+   ],
+   "icon": "explosion",
+   "summary": "A fegyveres harc első helyszíne.",
+   "body": "Az ÁVH a tüntetőkre lőtt; az épületet reggelre a felkelők foglalták el.",
+   "sources": [
+    "camp-magyar-forradalom"
+   ]
+  },
+  {
+   "title": "Corvin köz",
+   "x": 19.3,
+   "y": 47.35,
+   "first": "1956-10-24",
+   "last": "1956-11-04",
+   "forces": [
+    "hu",
+    "su"
+   ],
+   "icon": "shield-halved",
+   "summary": "A legismertebb ellenállási gócpont.",
+   "body": "A jel a jobb olvashatóság miatt kissé délre került a Rádiótól. A harc november 4. után még napokig folytatódott.",
+   "sources": [
+    "camp-magyar-forradalom"
+   ]
+  },
+  {
+   "title": "Pécs és a Mecsek",
+   "x": 18.23,
+   "y": 46.07,
+   "first": "1956-11-04",
+   "last": "1956-11-04",
+   "forces": [
+    "hu",
+    "su"
+   ],
+   "icon": "khanda",
+   "summary": "Fegyveres ellenállás a hegyekben.",
+   "body": "A második szovjet támadás után vidéken még napokig folytak harcok.",
+   "sources": [
+    "camp-magyar-forradalom"
+   ]
+  },
+  {
+   "title": "Dunaújváros (Sztálinváros)",
+   "x": 18.93,
+   "y": 46.96,
+   "first": "1956-11-04",
+   "last": "1956-11-04",
+   "forces": [
+    "hu",
+    "su"
+   ],
+   "icon": "khanda",
+   "summary": "Az utolsó ellenállók egyike.",
+   "body": "Csepelen és itt november 11-ig tartottak a harcok.",
+   "sources": [
+    "camp-magyar-forradalom"
+   ]
+  }
+ ]
+}

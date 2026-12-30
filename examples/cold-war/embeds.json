@@ -1,0 +1,2229 @@
+{
+ "table:merleg": {
+  "title": "Mit akartak, mit értek el?",
+  "rows": [
+   [
+    "Fél",
+    "Cél",
+    "Eredmény"
+   ],
+   [
+    "Szovjetunió",
+    "A nyugati államalapítás megakadályozása",
+    "Felgyorsult az NSZK és a NATO létrejötte"
+   ],
+   [
+    "Nyugati hatalmak",
+    "Berlin megtartása háború nélkül",
+    "Sikeres légihíd, nagyobb német bizalom"
+   ]
+  ]
+ },
+ "quiz:ok": {
+  "title": "Mi volt a blokád közvetlen kiváltó oka?",
+  "mode": "single",
+  "options": [
+   "A NATO megalakulása",
+   "A nyugati valutareform",
+   "A berlini fal felépítése",
+   "Az NDK kikiáltása"
+  ],
+  "answer": "A nyugati valutareform",
+  "why": "A NATO és az NDK a blokád alatt, illetve után jött létre, a fal 1961-ben épült."
+ },
+ "quiz:par": {
+  "title": "Párosítsd a fogalmakat a jelentésükkel!",
+  "mode": "match",
+  "options": [
+   "Bizónia",
+   "Trizónia",
+   "Légihíd"
+  ],
+  "answer": [
+   "Az amerikai és a brit zóna egyesítése",
+   "A három nyugati zóna egyesítése",
+   "Nyugat-Berlin ellátása repülőgépekkel"
+  ],
+  "why": "Az övezetek egyesítése két lépésben történt."
+ },
+ "quiz:igaz": {
+  "title": "Igaz vagy hamis: a légihíd a blokád feloldásának napján leállt.",
+  "mode": "boolean",
+  "answer": false,
+  "why": "1949. szeptember 30-ig működött, hogy tartalék gyűljön."
+ },
+ "remember:felelos": {
+  "title": "Ki kezdte?",
+  "text": "A történészek vitatják: a hagyományos nézet a szovjet terjeszkedést, a revizionista az amerikai gazdasági és hatalmi törekvéseket, a posztrevizionista a kölcsönös bizalmatlanságot hangsúlyozza."
+ },
+ "quiz:sorrend": {
+  "title": "Tedd időrendbe a konferenciákat!",
+  "mode": "order",
+  "options": [
+   "Teherán",
+   "Jalta",
+   "Potsdam"
+  ],
+  "events": [
+   "teherani-konferencia",
+   "jaltai-konferencia",
+   "potsdami-konferencia"
+  ]
+ },
+ "quiz:jalta": {
+  "title": "Mit NEM tartalmazott a jaltai megállapodás?",
+  "mode": "single",
+  "options": [
+   "Németország megszállási övezetekre osztását",
+   "Szabad választások ígéretét",
+   "Európa írásbeli felosztását érdekszférákra",
+   "Szovjet belépést a Japán elleni háborúba"
+  ],
+  "answer": "Európa írásbeli felosztását érdekszférákra",
+  "why": "Ilyen okmány Jaltában nem született."
+ },
+ "quiz:potsdam": {
+  "title": "Kik tárgyaltak Potsdamban a három nagyhatalom részéről? Több válasz is jó.",
+  "mode": "multiple",
+  "options": [
+   "Truman",
+   "Roosevelt",
+   "Sztálin",
+   "Attlee",
+   "de Gaulle"
+  ],
+  "answer": [
+   "Truman",
+   "Sztálin",
+   "Attlee"
+  ],
+  "why": "Roosevelt ekkor már nem élt, de Gaulle nem kapott meghívást."
+ },
+ "quiz:sorrend2": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Százalékegyezmény",
+   "Iráni válság",
+   "Párizsi békeszerződések",
+   "Kominform"
+  ],
+  "events": [
+   "szazalekegyezmeny",
+   "irani-valsag",
+   "parizsi-bekek",
+   "kominform"
+  ]
+ },
+ "quiz:beke": {
+  "title": "Mennyi jóvátételt írtak elő Magyarországnak a párizsi békében?",
+  "mode": "single",
+  "options": [
+   "100 millió dollárt",
+   "200 millió dollárt",
+   "300 millió dollárt",
+   "500 millió dollárt"
+  ],
+  "answer": "300 millió dollárt",
+  "why": "Ebből 200 millió a Szovjetuniót illette."
+ },
+ "quiz:paros2": {
+  "title": "Kihez mi kötődik?",
+  "mode": "match",
+  "options": [
+   "Churchill",
+   "Kennan",
+   "Zsdanov"
+  ],
+  "answer": [
+   "Százalékok egy papírlapon",
+   "Hosszú távirat",
+   "Két tábor elmélete"
+  ],
+  "why": "Mindhárom a szembenállás kialakulásának egy-egy állomása."
+ },
+ "quiz:sorrend3": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Prágai puccs",
+   "Szovjet–jugoszláv szakítás",
+   "Szovjet atombomba",
+   "Az NDK megalakulása"
+  ],
+  "events": [
+   "pragai-puccs",
+   "jugoszlav-szakitas",
+   "szovjet-atombomba",
+   "ndk-megalakulasa"
+  ]
+ },
+ "quiz:tito": {
+  "title": "Miért tudott Tito szembeszállni Sztálinnal?",
+  "mode": "single",
+  "options": [
+   "Jugoszlávia a NATO alapítója volt",
+   "Partizánjai nagyrészt saját erőből győztek",
+   "Atomfegyverrel rendelkezett",
+   "A szovjet hadsereg támogatta"
+  ],
+  "answer": "Partizánjai nagyrészt saját erőből győztek",
+  "why": "Hatalma nem a szovjet hadseregen nyugodott."
+ },
+ "quiz:kek": {
+  "title": "Igaz vagy hamis: a kékcédulás választáson a kommunisták megszerezték a szavazatok többségét.",
+  "mode": "boolean",
+  "answer": false,
+  "why": "Mintegy 22%-ot kaptak, bár a legerősebb párt lettek."
+ },
+ "table:korea": {
+  "title": "A koreai háború négy szakasza",
+  "rows": [
+   [
+    "Időszak",
+    "Mi történt?",
+    "Ki van előnyben?"
+   ],
+   [
+    "1950 nyara",
+    "Északi támadás",
+    "Észak"
+   ],
+   [
+    "1950 ősze",
+    "Incshoni partraszállás, előrenyomulás északra",
+    "ENSZ-erők"
+   ],
+   [
+    "1950 vége – 1951 eleje",
+    "Kínai beavatkozás, Szöul újra elesik",
+    "Kína és Észak"
+   ],
+   [
+    "1951–1953",
+    "Állóháború és fegyverszüneti tárgyalások",
+    "Egyik sem"
+   ]
+  ]
+ },
+ "quiz:kor-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Kína kommunista győzelme",
+   "Szovjet–kínai szerződés",
+   "Koreai háború kitörése",
+   "San Franciscó-i béke"
+  ],
+  "events": [
+   "kina-kommunista-gyozelme",
+   "szovjet-kinai-szerzodes",
+   "koreai-haboru",
+   "san-franciscoi-beke"
+  ]
+ },
+ "quiz:kor-bt": {
+  "title": "Miért nem vétózta meg a Szovjetunió a Biztonsági Tanács döntését 1950-ben?",
+  "mode": "single",
+  "options": [
+   "Nem volt vétójoga",
+   "Bojkottálta az üléseket",
+   "Titokban Dél-Koreát támogatta",
+   "Még nem volt az ENSZ tagja"
+  ],
+  "answer": "Bojkottálta az üléseket",
+  "why": "Moszkva éppen távol maradt az ülésekről Kína képviselete miatt."
+ },
+ "quiz:kor-par": {
+  "title": "Párosítsd!",
+  "mode": "match",
+  "options": [
+   "Incshon",
+   "Panmindzson",
+   "38. szélességi fok",
+   "Tajvan"
+  ],
+  "answer": [
+   "Az ENSZ-erők partraszállása",
+   "A fegyverszünet aláírása",
+   "Korea kettéosztásának vonala",
+   "A kínai nacionalisták menedéke"
+  ],
+  "why": "A két helynév és a két határ a háború fordulópontjait jelöli."
+ },
+ "table:olvadas": {
+  "title": "Mi változott 1953 után, és mi nem?",
+  "rows": [
+   [
+    "Terület",
+    "Változott",
+    "Nem változott"
+   ],
+   [
+    "Belpolitika",
+    "Amnesztia, kevesebb terror",
+    "Egypártrendszer"
+   ],
+   [
+    "Gazdaság",
+    "Több ígéret a fogyasztásra",
+    "Tervgazdaság"
+   ],
+   [
+    "Szövetségesek",
+    "Mérsékeltebb irányvonal",
+    "Szovjet katonai ellenőrzés"
+   ]
+  ]
+ },
+ "quiz:szt-utod": {
+  "title": "Ki került ki végül győztesen a Sztálin utáni hatalmi harcból?",
+  "mode": "single",
+  "options": [
+   "Malenkov",
+   "Berija",
+   "Hruscsov",
+   "Molotov"
+  ],
+  "answer": "Hruscsov",
+  "why": "A pártapparátust irányító Hruscsov kerekedett felül."
+ },
+ "quiz:szt-berlin": {
+  "title": "Igaz vagy hamis: a nyugati hatalmak fegyverrel támogatták az 1953-as berlini felkelést.",
+  "mode": "boolean",
+  "answer": false,
+  "why": "Elítélték az erőszakot, de a háború kockázata miatt nem avatkoztak be."
+ },
+ "quiz:szt-elr": {
+  "title": "Írd be: mi a neve annak, amikor a háborút a viszontcsapás lehetősége tartja vissza?",
+  "mode": "fill",
+  "answer": [
+   "elrettentés",
+   "kölcsönös elrettentés"
+  ],
+  "why": "A kölcsönös elrettentés minden válságot veszélyesebbé is tett."
+ },
+ "table:vonalak": {
+  "title": "Két kettéosztott ázsiai ország",
+  "rows": [
+   [
+    "Ország",
+    "Választóvonal",
+    "Hogyan ért véget a harc?"
+   ],
+   [
+    "Korea",
+    "38. szélességi fok",
+    "1953-as fegyverszünet, békeszerződés nélkül"
+   ],
+   [
+    "Vietnam",
+    "17. szélességi fok",
+    "1954-es genfi egyezmény, elmaradt választásokkal"
+   ]
+  ]
+ },
+ "quiz:ind-eredm": {
+  "title": "Mit írt elő az 1954-es genfi egyezmény Vietnamról? Több válasz is jó.",
+  "mode": "multiple",
+  "options": [
+   "Ideiglenes kettéosztás",
+   "Választások 1956-ra",
+   "Azonnali egyesítés",
+   "Vietnam belépése a NATO-ba"
+  ],
+  "answer": [
+   "Ideiglenes kettéosztás",
+   "Választások 1956-ra"
+  ],
+  "why": "Az ország egyesítését választásokra bízták, a határt ideiglenesnek szánták."
+ },
+ "quiz:ind-domino": {
+  "title": "Írd be: melyik „elv” szerint követi a szomszéd az elsőként kommunistává lett országot? (egy szó)",
+  "mode": "fill",
+  "answer": [
+   "dominóelv",
+   "dominó",
+   "dominó-elv"
+  ],
+  "why": "A dominóelv később az amerikai vietnami beavatkozást is indokolta."
+ },
+ "quiz:ind-band": {
+  "title": "Melyik állítás igaz Bandungra?",
+  "mode": "single",
+  "options": [
+   "Csak semleges országok vettek részt",
+   "A Varsói Szerződést készítette elő",
+   "Tíz alapelvet fogadtak el",
+   "Európai hatalmak hívták össze"
+  ],
+  "answer": "Tíz alapelvet fogadtak el",
+  "why": "A résztvevők politikailag megosztottak voltak, de a gyarmati uralmat elítélték."
+ },
+ "table:ket-orszag": {
+  "title": "Miért lett más Ausztria és Németország sorsa?",
+  "rows": [
+   [
+    "Szempont",
+    "Ausztria",
+    "Németország"
+   ],
+   [
+    "Kormány 1945 után",
+    "Egységes osztrák kormány",
+    "1949-től két állam"
+   ],
+   [
+    "Katonai helyzet",
+    "Semleges",
+    "NSZK a NATO-ban, NDK a Varsói Szerződésben"
+   ],
+   [
+    "Megszálló csapatok",
+    "1955-ben kivonultak",
+    "Maradtak"
+   ]
+  ]
+ },
+ "quiz:aus-ok": {
+  "title": "Mi volt a Varsói Szerződés közvetlen kiváltó oka?",
+  "mode": "single",
+  "options": [
+   "A berlini fal",
+   "Az NSZK felvétele a NATO-ba",
+   "A magyar forradalom",
+   "A kubai forradalom"
+  ],
+  "answer": "Az NSZK felvétele a NATO-ba",
+  "why": "A nyugatnémet újrafegyverzést Moszkva fenyegetésnek tekintette."
+ },
+ "quiz:aus-semleg": {
+  "title": "Írd be: milyen katonai-politikai státuszt vállalt Ausztria 1955-ben? (egy szó)",
+  "mode": "fill",
+  "answer": [
+   "semlegesség",
+   "semlegességet",
+   "örökös semlegesség",
+   "semleges"
+  ],
+  "why": "Nem csatlakozhatott egyik katonai tömbhöz sem."
+ },
+ "quiz:aus-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Sztálin halála",
+   "Berlini munkásfelkelés",
+   "Bandungi konferencia",
+   "Genfi csúcs"
+  ],
+  "events": [
+   "sztalin-halala",
+   "berlini-munkasfelkeles",
+   "bandung",
+   "genfi-csucs"
+  ]
+ },
+ "table:ket-ut": {
+  "title": "Lengyel és magyar út 1956-ban",
+  "rows": [
+   [
+    "Kérdés",
+    "Lengyelország",
+    "Magyarország"
+   ],
+   [
+    "Vezető",
+    "Gomułka",
+    "Nagy Imre"
+   ],
+   [
+    "Párturalom",
+    "Megmaradt",
+    "Helyreállt a többpártrendszer"
+   ],
+   [
+    "Varsói Szerződés",
+    "Tag maradt",
+    "Bejelentette a kilépést"
+   ],
+   [
+    "Kimenetel",
+    "Egyezség Moszkvával",
+    "Szovjet támadás és megtorlás"
+   ]
+  ]
+ },
+ "remember:hatar-1956": {
+  "title": "Jegyezd meg",
+  "text": "A desztalinizáció határa: Moszkva tűrte a belső engedményeket, de azt nem, hogy egy ország feladja a párturalmat és kilépjen a szövetségből."
+ },
+ "quiz:o56-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "XX. pártkongresszus",
+   "Poznańi felkelés",
+   "Magyar forradalom kitörése",
+   "Római szerződések"
+  ],
+  "events": [
+   "xx-partkongresszus",
+   "poznan-gomulka",
+   "magyar-forradalom",
+   "romai-szerzodesek"
+  ]
+ },
+ "quiz:o56-kul": {
+  "title": "Miért fogadta el Moszkva Gomułkát, de verte le a magyar forradalmat?",
+  "mode": "single",
+  "options": [
+   "Lengyelországban nem voltak tüntetések",
+   "Gomułka a szövetségen belül maradt",
+   "A Nyugat csak Lengyelországot védte",
+   "Magyarország NATO-tag lett"
+  ],
+  "answer": "Gomułka a szövetségen belül maradt",
+  "why": "Gomułka a szövetségen belül maradt, a magyar kormány kilépett és többpártrendszert állított vissza."
+ },
+ "quiz:o56-nov": {
+  "title": "Mi történt 1956. november 4-én?",
+  "mode": "single",
+  "options": [
+   "Tűzszünetet hirdettek",
+   "Nagy erejű szovjet támadás indult",
+   "Nagy Imre lett miniszterelnök",
+   "Kivégezték Nagy Imrét"
+  ],
+  "answer": "Nagy erejű szovjet támadás indult",
+  "why": "A szovjet támadás napján Kádár kormánya is megalakult."
+ },
+ "table:ket-valsag": {
+  "title": "Két válság 1956 őszén",
+  "rows": [
+   [
+    "Kérdés",
+    "Szuez",
+    "Magyarország"
+   ],
+   [
+    "Ki lépett fel erőszakkal?",
+    "Izrael, Nagy-Britannia, Franciaország",
+    "Szovjetunió"
+   ],
+   [
+    "Az USA magatartása",
+    "Nyomást gyakorolt a szövetségeseire",
+    "Nem avatkozott be"
+   ],
+   [
+    "Eredmény",
+    "A támadók visszavonultak",
+    "A forradalmat leverték"
+   ]
+  ]
+ },
+ "quiz:sz-ok": {
+  "title": "Mit lépett Nasszer az asszuáni gát finanszírozásának visszavonása után?",
+  "mode": "single",
+  "options": [
+   "Államosította a csatornatársaságot",
+   "Belépett a NATO-ba",
+   "Megtámadta Izraelt",
+   "Lezárta a berlini határt"
+  ],
+  "answer": "Államosította a csatornatársaságot",
+  "why": "A csatorna bevételéből akarta megépíteni a gátat."
+ },
+ "quiz:sz-tagok": {
+  "title": "Melyik ország NEM volt az EGK alapítója?",
+  "mode": "single",
+  "options": [
+   "Belgium",
+   "Olaszország",
+   "Nagy-Britannia",
+   "Luxemburg"
+  ],
+  "answer": "Nagy-Britannia",
+  "why": "Nagy-Britannia nem tartozott a hat alapító közé."
+ },
+ "quiz:sz-par": {
+  "title": "Párosítsd!",
+  "mode": "match",
+  "options": [
+   "EGK",
+   "Euratom",
+   "Szén- és Acélközösség"
+  ],
+  "answer": [
+   "Közös piac és vámunió",
+   "Az atomenergia békés felhasználása",
+   "Az 1951-es előzmény"
+  ],
+  "why": "Mindhárom a hat alapító ország együttműködése."
+ },
+ "table:ur": {
+  "title": "Az űrverseny és a titkos felderítés",
+  "rows": [
+   [
+    "Esemény",
+    "Mit mutatott a világnak?",
+    "Mi volt mögötte?"
+   ],
+   [
+    "Szputnyik (1957)",
+    "Szovjet technikai siker",
+    "Nagy hatótávolságú rakéta"
+   ],
+   [
+    "U–2 lelövése (1960)",
+    "Lebukott amerikai kémkedés",
+    "A rakétabázisok felmérése"
+   ],
+   [
+    "Gagarin (1961)",
+    "Első ember az űrben",
+    "Atomtöltet célba juttatására is alkalmas technika"
+   ]
+  ]
+ },
+ "quiz:ur-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Szputnyik",
+   "U–2 incidens",
+   "Gagarin űrrepülése",
+   "Berlini fal építése"
+  ],
+  "events": [
+   "szputnyik",
+   "u2-incidens",
+   "gagarin",
+   "berlini-fal"
+  ]
+ },
+ "quiz:ur-raketa": {
+  "title": "Miért volt katonailag fontos a Szputnyik fellövése?",
+  "mode": "single",
+  "options": [
+   "A műhold fegyvert hordozott",
+   "A hordozórakéta interkontinentális csapásra is alkalmas volt",
+   "A műhold zavarta az amerikai rádiót",
+   "A szovjetek ezzel elérték a Holdat"
+  ],
+  "answer": "A hordozórakéta interkontinentális csapásra is alkalmas volt",
+  "why": "A műholdat vivő rakéta atomtöltetet is eljuttathatott volna Amerikába."
+ },
+ "quiz:ur-par": {
+  "title": "Párosítsd!",
+  "mode": "match",
+  "options": [
+   "Gagarin",
+   "Powers",
+   "Kennedy"
+  ],
+  "answer": [
+   "Első űrrepülés",
+   "Lelőtt kémrepülőgép pilótája",
+   "A holdraszállás célkitűzése"
+  ],
+  "why": "Mindhárman az űr- és technikai verseny szereplői."
+ },
+ "table:ket-berlin": {
+  "title": "A két nagy berlini válság",
+  "rows": [
+   [
+    "Szempont",
+    "1948–1949",
+    "1958–1961"
+   ],
+   [
+    "Szovjet lépés",
+    "Utak és vízi útvonalak elzárása",
+    "Ultimátum, majd határzár"
+   ],
+   [
+    "Cél",
+    "A nyugati államalapítás megakadályozása",
+    "A menekülés megállítása, a Nyugat kiszorítása"
+   ],
+   [
+    "Kimenetel",
+    "Légihíd, a blokád feloldása",
+    "A fal, tartós kettéosztás"
+   ]
+  ]
+ },
+ "quiz:ber-ok": {
+  "title": "Mi volt a fal megépítésének fő oka?",
+  "mode": "single",
+  "options": [
+   "Egy nyugati katonai támadás",
+   "A tömeges menekülés az NDK-ból",
+   "Az U–2 lelövése",
+   "A KGST megalakulása"
+  ],
+  "answer": "A tömeges menekülés az NDK-ból",
+  "why": "A tömeges kivándorlás a keletnémet gazdaságot fenyegette."
+ },
+ "quiz:ber-ev": {
+  "title": "Írd be: melyik évben épült a berlini fal?",
+  "mode": "fill",
+  "answer": [
+   "1961"
+  ],
+  "why": "A határt 1961. augusztus 13-án zárták le."
+ },
+ "quiz:ber-szabad": {
+  "title": "Igaz vagy hamis: a nyugati hatalmak 1961-ben fegyverrel lebontották a falat.",
+  "mode": "boolean",
+  "answer": false,
+  "why": "Tiltakoztak, de nem léptek fel erővel."
+ },
+ "table:kuba-lanc": {
+  "title": "Lépés és ellenlépés",
+  "rows": [
+   [
+    "Kuba lépése",
+    "Amerikai válasz",
+    "Következmény"
+   ],
+   [
+    "Földreform és államosítás",
+    "Gazdasági intézkedések",
+    "Közeledés a szovjetekhez"
+   ],
+   [
+    "Szovjet kapcsolatok",
+    "A diplomáciai kapcsolat megszakítása",
+    "Mélyülő ellentét"
+   ],
+   [
+    "Az invázió visszaverése",
+    "A Disznó-öböli kudarc",
+    "Nyílt szocialista irány"
+   ]
+  ]
+ },
+ "quiz:kub-ok": {
+  "title": "Melyek táplálták a kubai forradalmat? Több válasz is jó.",
+  "mode": "multiple",
+  "options": [
+   "Batista erőszakos rendszere",
+   "Nagy társadalmi különbségek",
+   "Az amerikai vállalatok túlsúlya",
+   "A berlini fal"
+  ],
+  "answer": [
+   "Batista erőszakos rendszere",
+   "Nagy társadalmi különbségek",
+   "Az amerikai vállalatok túlsúlya"
+  ],
+  "why": "A berlini fal csak 1961-ben épült, és nem kubai ügy."
+ },
+ "quiz:kub-obol": {
+  "title": "Miért bukott el a disznó-öböli partraszállás?",
+  "mode": "single",
+  "options": [
+   "Szovjet hadsereg verte vissza",
+   "A várt lakossági felkelés elmaradt",
+   "Az ENSZ megtiltotta",
+   "A támadók el sem indultak"
+  ],
+  "answer": "A várt lakossági felkelés elmaradt",
+  "why": "A várt felkelés és a nyílt amerikai támogatás is elmaradt."
+ },
+ "quiz:kub-par": {
+  "title": "Párosítsd!",
+  "mode": "match",
+  "options": [
+   "Batista",
+   "Castro",
+   "Che Guevara"
+  ],
+  "answer": [
+   "A megdöntött diktátor",
+   "A forradalom vezetője",
+   "A gerillaharc ismert alakja"
+  ],
+  "why": "A forradalom három kulcsneve."
+ },
+ "table:alku": {
+  "title": "A megegyezés két rétege",
+  "rows": [
+   [
+    "Ki vállalta?",
+    "Nyilvánosan",
+    "Titokban"
+   ],
+   [
+    "Szovjetunió",
+    "A rakéták visszavonása Kubából",
+    "—"
+   ],
+   [
+    "Egyesült Államok",
+    "Nem támadja meg Kubát",
+    "Kivonja a törökországi Jupitereket (1963 áprilisáig megtörtént)"
+   ]
+  ]
+ },
+ "quiz:rak-karantin": {
+  "title": "Miért hívták „karanténnak” a tengeri zárlatot?",
+  "mode": "single",
+  "options": [
+   "Járvány tört ki Kubában",
+   "A blokád szó hadi cselekményt jelentett volna",
+   "Az ENSZ írta elő ezt a nevet",
+   "A szovjetek kérték"
+  ],
+  "answer": "A blokád szó hadi cselekményt jelentett volna",
+  "why": "A blokád a nemzetközi jogban hadi cselekménynek számít."
+ },
+ "quiz:rak-alku": {
+  "title": "Melyik engedményt tartották titokban?",
+  "mode": "single",
+  "options": [
+   "A Kuba elleni támadásról való lemondást",
+   "A Jupiter rakéták kivonását Törökországból",
+   "A szovjet rakéták elszállítását",
+   "A forródrót létesítését"
+  ],
+  "answer": "A Jupiter rakéták kivonását Törökországból",
+  "why": "A törökországi rakéták kivonását nem jelentették be, ezért tűnt Hruscsov vesztesnek."
+ },
+ "quiz:rak-csend": {
+  "title": "Hol NEM tiltotta a robbantást az 1963-as atomcsend-egyezmény?",
+  "mode": "single",
+  "options": [
+   "A légkörben",
+   "A világűrben",
+   "A víz alatt",
+   "A föld alatt"
+  ],
+  "answer": "A föld alatt",
+  "why": "Az ellenőrzés vitája miatt a föld alatti kísérletek kimaradtak."
+ },
+ "table:ket-ut-afr": {
+  "title": "Algéria és Kongó",
+  "rows": [
+   [
+    "Kérdés",
+    "Algéria",
+    "Kongó"
+   ],
+   [
+    "Gyarmattartó",
+    "Franciaország",
+    "Belgium"
+   ],
+   [
+    "Út a függetlenséghez",
+    "Hosszú háború",
+    "Gyors átadás"
+   ],
+   [
+    "Utána",
+    "Az el nem kötelezettek hangadója",
+    "Polgárháborús válság, majd diktatúra"
+   ]
+  ]
+ },
+ "remember:neo": {
+  "title": "Jegyezd meg",
+  "text": "A politikai függetlenség nem jelentett gazdasági önállóságot: az új államokért mindkét tömb versengett."
+ },
+ "quiz:afr-gaulle": {
+  "title": "Ki került vissza a hatalomba az algériai válság nyomán?",
+  "mode": "single",
+  "options": [
+   "de Gaulle",
+   "Mobutu",
+   "Lumumba",
+   "Nasszer"
+  ],
+  "answer": "de Gaulle",
+  "why": "1958-ban megszületett az Ötödik Köztársaság."
+ },
+ "quiz:afr-kongo": {
+  "title": "Párosítsd!",
+  "mode": "match",
+  "options": [
+   "Lumumba",
+   "Mobutu",
+   "Katanga"
+  ],
+  "answer": [
+   "Megölt miniszterelnök",
+   "Puccsal hatalomra jutott katona",
+   "Elszakadt, ásványkincsekben gazdag tartomány"
+  ],
+  "why": "A kongói válság három kulcsszereplője."
+ },
+ "quiz:afr-ev": {
+  "title": "Írd be: melyik év volt „Afrika éve”?",
+  "mode": "fill",
+  "answer": [
+   "1960"
+  ],
+  "why": "Ekkor tizenhét afrikai ország lett független."
+ },
+ "table:bukas": {
+  "title": "Miért bukott meg Hruscsov?",
+  "rows": [
+   [
+    "Terület",
+    "Kifogás"
+   ],
+   [
+    "Külpolitika",
+    "Kubai visszavonulás, szakítás Kínával"
+   ],
+   [
+    "Gazdaság",
+    "Sikertelen mezőgazdasági kísérletek, gabonaimport"
+   ],
+   [
+    "Vezetés",
+    "Gyakori átszervezések, egyéni döntések"
+   ]
+  ]
+ },
+ "quiz:kin-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Kubai rakétaválság",
+   "Atomcsend-egyezmény",
+   "Kennedy meggyilkolása",
+   "Hruscsov bukása",
+   "Kína első atombombája"
+  ],
+  "events": [
+   "kubai-raketavalsag",
+   "atomcsend-forrodrot",
+   "kennedy-meggyilkolasa",
+   "hruscsov-bukasa",
+   "kina-atomhatalom"
+  ]
+ },
+ "quiz:kin-ok": {
+  "title": "Mi NEM volt oka a kínai–szovjet szakításnak?",
+  "mode": "single",
+  "options": [
+   "Vita a desztalinizációról",
+   "Az atombombához ígért segítség visszavonása",
+   "A berlini fal lebontása",
+   "Kína önállósági törekvése"
+  ],
+  "answer": "A berlini fal lebontása",
+  "why": "A berlini fal nem a két kommunista hatalom vitájának tárgya volt."
+ },
+ "quiz:kin-bukas": {
+  "title": "Ki lett Hruscsov után a párt vezetője?",
+  "mode": "single",
+  "options": [
+   "Koszigin",
+   "Brezsnyev",
+   "Andropov",
+   "Malenkov"
+  ],
+  "answer": "Brezsnyev",
+  "why": "A kormány élére Koszigin, a párt élére Brezsnyev került."
+ },
+ "table:v64-szakaszok": {
+  "title": "A háború szakaszai",
+  "rows": [
+   [
+    "Időszak",
+    "Mi történt?"
+   ],
+   [
+    "1964–1965",
+    "Tonkini incidens, bombázások, csapatok érkezése"
+   ],
+   [
+    "1968",
+    "Tet-offenzíva, a közvélemény fordulata"
+   ],
+   [
+    "1969–1973",
+    "Vietnámizálás, párizsi egyezmény, kivonulás"
+   ],
+   [
+    "1975–1976",
+    "Saigon eleste, az ország egyesítése"
+   ]
+  ]
+ },
+ "quiz:v64-tonkin": {
+  "title": "Mire adott felhatalmazást a Kongresszus 1964-ben?",
+  "mode": "single",
+  "options": [
+   "Hivatalos hadüzenetre",
+   "Katonai erő alkalmazására hadüzenet nélkül",
+   "Atomfegyver bevetésére",
+   "A csapatok kivonására"
+  ],
+  "answer": "Katonai erő alkalmazására hadüzenet nélkül",
+  "why": "Az elnök hadüzenet nélkül alkalmazhatott katonai erőt."
+ },
+ "quiz:v64-tet": {
+  "title": "A Tet-offenzíva az amerikaiak katonai veresége volt, ezért változott meg a közhangulat.",
+  "mode": "boolean",
+  "answer": false,
+  "why": "Katonailag visszaverték, politikai hatása volt döntő."
+ },
+ "quiz:v64-viet": {
+  "title": "Mit jelentett a vietnámizálás?",
+  "mode": "single",
+  "options": [
+   "A harc fokozatos átadását a déli hadseregnek",
+   "Az ország egyesítését",
+   "Észak megszállását",
+   "Újabb amerikai csapatok küldését"
+  ],
+  "answer": "A harc fokozatos átadását a déli hadseregnek",
+  "why": "Nixon így készítette elő az amerikai kivonulást."
+ },
+ "table:kr-okok": {
+  "title": "Meghirdetett célok és valós hatások",
+  "rows": [
+   [
+    "Terület",
+    "Mi történt?"
+   ],
+   [
+    "Politika",
+    "Vezetők eltávolítása, Mao hatalmának helyreállítása"
+   ],
+   [
+    "Kultúra",
+    "Műemlékek pusztítása, személyi kultusz"
+   ],
+   [
+    "Gazdaság és oktatás",
+    "Súlyos visszaesés"
+   ]
+  ]
+ },
+ "quiz:kr-cel": {
+  "title": "Mi volt Mao egyik valódi célja a kulturális forradalommal?",
+  "mode": "single",
+  "options": [
+   "A szovjet mintájú pártapparátus erősítése",
+   "Saját hatalmának helyreállítása",
+   "Többpártrendszer bevezetése",
+   "A nagy ugrás vezetőinek jutalmazása"
+  ],
+  "answer": "Saját hatalmának helyreállítása",
+  "why": "A nagy ugrás után meggyengült befolyását akarta visszaszerezni."
+ },
+ "quiz:kr-garda": {
+  "title": "Párosítsd a fogalmat a magyarázattal!",
+  "mode": "match",
+  "options": [
+   "Vörös gárdisták",
+   "Kis vörös könyv",
+   "Négyek bandája"
+  ],
+  "answer": [
+   "Mozgósított fiatalok",
+   "Mao idézeteinek gyűjteménye",
+   "Az 1976-ban letartóztatott vezető csoport"
+  ],
+  "why": "Mindhárom a kulturális forradalom jellegzetes eleme."
+ },
+ "quiz:kr-usszuri": {
+  "title": "1969-ben két kommunista nagyhatalom katonái harcoltak egymással.",
+  "mode": "boolean",
+  "answer": true,
+  "why": "Kínai és szovjet határőrök csaptak össze az Usszúri folyón."
+ },
+ "table:kk-ket": {
+  "title": "A két háború összehasonlítása",
+  "rows": [
+   [
+    "Szempont",
+    "1967",
+    "1973"
+   ],
+   [
+    "Ki csapott le először?",
+    "Izrael",
+    "Egyiptom és Szíria"
+   ],
+   [
+    "Eredmény",
+    "Nagy izraeli területszerzés",
+    "Tűzszünet, diplomáciai nyitás"
+   ],
+   [
+    "Világhatás",
+    "Tartós megszállási vita",
+    "Olajválság"
+   ]
+  ]
+ },
+ "quiz:kk-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Hatnapos háború",
+   "Jom kippuri háború",
+   "Az első gazdasági csúcs (G–7)",
+   "Camp David-i megállapodás"
+  ],
+  "events": [
+   "hatnapos-haboru",
+   "jom-kippuri-haboru",
+   "g7",
+   "camp-david"
+  ]
+ },
+ "quiz:kk-olaj": {
+  "title": "Mivel nyomást gyakoroltak az arab olajtermelők 1973-ban?",
+  "mode": "single",
+  "options": [
+   "Embargóval és az olaj drágulásával",
+   "A Szuezi-csatorna államosításával",
+   "Kilépéssel az ENSZ-ből",
+   "Atomfegyverrel"
+  ],
+  "answer": "Embargóval és az olaj drágulásával",
+  "why": "Az embargó az Izraelt támogató országokat sújtotta."
+ },
+ "quiz:kk-kezdo": {
+  "title": "Melyik két állam támadott 1973. október 6-án?",
+  "mode": "single",
+  "options": [
+   "Jordánia és Irak",
+   "Egyiptom és Szíria",
+   "Izrael és Egyiptom",
+   "Szíria és Libanon"
+  ],
+  "answer": "Egyiptom és Szíria",
+  "why": "A támadás a zsidó engesztelés napján indult."
+ },
+ "table:pr-56": {
+  "title": "1956 és 1968",
+  "rows": [
+   [
+    "Szempont",
+    "Magyarország 1956",
+    "Csehszlovákia 1968"
+   ],
+   [
+    "Kiindulás",
+    "Népfelkelés",
+    "Pártvezetésből induló reform"
+   ],
+   [
+    "Semlegesség, kilépés",
+    "Meghirdették",
+    "Nem tervezték"
+   ],
+   [
+    "Ellenállás",
+    "Fegyveres harc",
+    "Főként fegyvertelen"
+   ]
+  ]
+ },
+ "quiz:pr-doktrina": {
+  "title": "Mit mondott ki a Brezsnyev-doktrína?",
+  "mode": "single",
+  "options": [
+   "A szocialista országok szuverenitása korlátozott",
+   "Minden ország szabadon választhat rendszert",
+   "A két német államot egyesíteni kell",
+   "Az atomfegyvereket meg kell semmisíteni"
+  ],
+  "answer": "A szocialista országok szuverenitása korlátozott",
+  "why": "A szovjet vezetés jogot formált a beavatkozásra."
+ },
+ "quiz:pr-roman": {
+  "title": "Melyik Varsói Szerződés-tagállam utasította el a részvételt a bevonulásban?",
+  "mode": "single",
+  "options": [
+   "Magyarország",
+   "Bulgária",
+   "Románia",
+   "Lengyelország"
+  ],
+  "answer": "Románia",
+  "why": "Románia nem küldött csapatokat."
+ },
+ "quiz:pr-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Magyar forradalom",
+   "A prágai tavasz kezdete",
+   "A Brezsnyev-doktrína meghirdetése",
+   "Usszúri-határharc"
+  ],
+  "events": [
+   "magyar-forradalom",
+   "pragai-tavasz",
+   "brezsnyev-doktrina",
+   "usszuri-hatarharc"
+  ]
+ },
+ "table:eu-nyer": {
+  "title": "Ki mit nyert Helsinkiben?",
+  "rows": [
+   [
+    "Fél",
+    "Nyereség"
+   ],
+   [
+    "Keleti tömb",
+    "A határok sérthetetlenségének elismerése"
+   ],
+   [
+    "Nyugat",
+    "Emberi jogi és humanitárius vállalások"
+   ],
+   [
+    "Ellenzéki mozgalmak",
+    "Hivatkozási alap"
+   ]
+  ]
+ },
+ "quiz:eu-kosar": {
+  "title": "Melyik „kosárba” tartozott az emberek és információk szabadabb mozgása?",
+  "mode": "single",
+  "options": [
+   "Biztonsági",
+   "Gazdasági",
+   "Humanitárius",
+   "Katonai leszerelési"
+  ],
+  "answer": "Humanitárius",
+  "why": "A humanitárius együttműködés témái közé tartozott."
+ },
+ "quiz:eu-kotelezo": {
+  "title": "A Helsinki Záróokmány jogilag kötelező békeszerződés volt.",
+  "mode": "boolean",
+  "answer": false,
+  "why": "Politikai vállalásokat tartalmazott."
+ },
+ "quiz:eu-parok": {
+  "title": "Párosítsd az évet az eseménnyel!",
+  "mode": "match",
+  "options": [
+   "1970",
+   "1972",
+   "1973",
+   "1975"
+  ],
+  "answer": [
+   "Moszkvai és varsói szerződés",
+   "A két német állam alapszerződése",
+   "Mindkét német állam ENSZ-tag lesz",
+   "Helsinki Záróokmány"
+  ],
+  "why": "Így épült egymásra az európai enyhülés."
+ },
+ "table:hh-egyezmeny": {
+  "title": "Három megállapodás",
+  "rows": [
+   [
+    "Megállapodás",
+    "Év",
+    "Mit korlátozott?"
+   ],
+   [
+    "Atomsorompó",
+    "1968",
+    "Az atomfegyverek terjedését"
+   ],
+   [
+    "SALT–I",
+    "1972",
+    "A rakétaindító állások számát"
+   ],
+   [
+    "ABM",
+    "1972",
+    "A rakétaelhárító rendszereket"
+   ]
+  ]
+ },
+ "quiz:hh-abm": {
+  "title": "Miért korlátozták a rakétaelhárítást?",
+  "mode": "single",
+  "options": [
+   "Mert védtelenül egyik fél sem kockáztat első csapást",
+   "Mert a technika még nem létezett",
+   "Mert Kína követelte",
+   "Mert az ENSZ betiltotta"
+  ],
+  "answer": "Mert védtelenül egyik fél sem kockáztat első csapást",
+  "why": "A kölcsönös elrettentés logikája ez."
+ },
+ "quiz:hh-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Atomsorompó-egyezmény",
+   "Apollo–11",
+   "Nixon pekingi látogatása",
+   "SALT–I és ABM-szerződés"
+  ],
+  "events": [
+   "atomsorompo",
+   "apollo-11",
+   "nixon-pekingben",
+   "salt-1"
+  ]
+ },
+ "quiz:hh-kartya": {
+  "title": "Mit neveztek „kínai kártyának”?",
+  "mode": "single",
+  "options": [
+   "Kína felhasználását a Szovjetunió elleni nyomásgyakorlásra",
+   "A tajvani hadsereg felfegyverzését",
+   "Kína belépését a NATO-ba",
+   "A vietnámi háború kiterjesztését"
+  ],
+  "answer": "Kína felhasználását a Szovjetunió elleni nyomásgyakorlásra",
+  "why": "Az amerikai–kínai közeledés Moszkvát késztette engedékenységre."
+ },
+ "table:hv-harom": {
+  "title": "Három színtér",
+  "rows": [
+   [
+    "Ország",
+    "Fordulat",
+    "Melyik tömbnek kedvezett?"
+   ],
+   [
+    "Chile",
+    "1973: katonai puccs",
+    "A nyugatinak"
+   ],
+   [
+    "Vietnám",
+    "1975: Saigon eleste",
+    "A keletinek"
+   ],
+   [
+    "Angola",
+    "1975: függetlenség, polgárháború",
+    "Az MPLA révén a keletinek"
+   ]
+  ]
+ },
+ "quiz:hv-proxy": {
+  "title": "Mi a közvetett (proxy) háború?",
+  "mode": "single",
+  "options": [
+   "A nagyhatalmak helyi szövetségeseiken keresztül harcolnak",
+   "Két szuperhatalom közvetlen összecsapása",
+   "Kizárólag gazdasági embargó",
+   "Atomfegyverrel vívott háború"
+  ],
+  "answer": "A nagyhatalmak helyi szövetségeseiken keresztül harcolnak",
+  "why": "Angola ennek tipikus példája."
+ },
+ "quiz:hv-oldal": {
+  "title": "Párosítsd a nevet az országgal!",
+  "mode": "match",
+  "options": [
+   "Allende",
+   "Pinochet",
+   "MPLA"
+  ],
+  "answer": [
+   "A megbuktatott chilei elnök",
+   "A chilei puccs vezetője",
+   "Szovjet és kubai támogatású angolai mozgalom"
+  ],
+  "why": "A hidegháború helyi szereplői."
+ },
+ "quiz:hv-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Chilei puccs",
+   "Saigon eleste",
+   "Helsinki Záróokmány",
+   "Angola függetlensége"
+  ],
+  "events": [
+   "chilei-puccs",
+   "saigon-eleste",
+   "helsinki-zarookmany",
+   "angola"
+  ]
+ },
+ "table:cd-ad-kap": {
+  "title": "Ki mit vállalt és kapott?",
+  "rows": [
+   [
+    "Fél",
+    "Vállalás",
+    "Nyereség"
+   ],
+   [
+    "Izrael",
+    "A Sínai visszaadása",
+    "Béke a legerősebb arab állammal"
+   ],
+   [
+    "Egyiptom",
+    "Béke és kapcsolatok",
+    "A Sínai és amerikai támogatás"
+   ]
+  ]
+ },
+ "quiz:cd-kozvetito": {
+  "title": "Ki közvetített Camp Davidben?",
+  "mode": "single",
+  "options": [
+   "Kissinger",
+   "Carter",
+   "Brezsnyev",
+   "Reagan"
+  ],
+  "answer": "Carter",
+  "why": "Carter személyesen dolgozott a kompromisszumon."
+ },
+ "quiz:cd-sinai": {
+  "title": "A megállapodás alapján Izrael megtartotta a Sínai-félszigetet.",
+  "mode": "boolean",
+  "answer": false,
+  "why": "Izrael vállalta a visszaadását."
+ },
+ "quiz:cd-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Hatnapos háború",
+   "Jom kippuri háború",
+   "Camp David-i megállapodás"
+  ],
+  "events": [
+   "hatnapos-haboru",
+   "jom-kippuri-haboru",
+   "camp-david"
+  ]
+ },
+ "table:tk-reform": {
+  "title": "A reform területei",
+  "rows": [
+   [
+    "Terület",
+    "Változás"
+   ],
+   [
+    "Mezőgazdaság",
+    "Családi gazdálkodás a kommunák helyett"
+   ],
+   [
+    "Külgazdaság",
+    "Különleges gazdasági övezetek"
+   ],
+   [
+    "Politika",
+    "Nincs változás: egypártrendszer"
+   ]
+  ]
+ },
+ "quiz:tk-ovezet": {
+  "title": "Mire szolgáltak a különleges gazdasági övezetek?",
+  "mode": "single",
+  "options": [
+   "Külföldi tőke vonzására",
+   "Politikai foglyok elhelyezésére",
+   "Atomkísérletekre",
+   "A népi kommunák bővítésére"
+  ],
+  "answer": "Külföldi tőke vonzására",
+  "why": "Itt próbálták ki a piaci megoldásokat."
+ },
+ "quiz:tk-tamogato": {
+  "title": "Ki kit támogatott?",
+  "mode": "match",
+  "options": [
+   "Szovjetunió",
+   "Kína"
+  ],
+  "answer": [
+   "Vietnám",
+   "Vörös khmerek"
+  ],
+  "why": "A kínai–szovjet ellentét Délkelet-Ázsiában is megjelent."
+ },
+ "quiz:tk-politika": {
+  "title": "Teng a gazdasággal együtt a többpártrendszert is bevezette.",
+  "mode": "boolean",
+  "answer": false,
+  "why": "A politikai nyitást elutasította."
+ },
+ "table:ii-ket": {
+  "title": "Forradalom és háború",
+  "rows": [
+   [
+    "Szempont",
+    "Forradalom",
+    "Háború"
+   ],
+   [
+    "Idő",
+    "1978–1979",
+    "1980–1988"
+   ],
+   [
+    "Ellenfél",
+    "A sah rendszere",
+    "Irak"
+   ],
+   [
+    "Eredmény",
+    "Iszlám köztársaság",
+    "Tűzszünet, óriási veszteségek"
+   ]
+  ]
+ },
+ "quiz:ii-tusz": {
+  "title": "Kinek a nagykövetségét foglalták el Teheránban 1979-ben?",
+  "mode": "single",
+  "options": [
+   "A Szovjetunióét",
+   "Az Egyesült Államokét",
+   "Irakét",
+   "Nagy-Britanniáét"
+  ],
+  "answer": "Az Egyesült Államokét",
+  "why": "A túszválság Carter elnök súlyos kudarca volt."
+ },
+ "quiz:ii-tamado": {
+  "title": "Melyik állam indította a háborút 1980-ban?",
+  "mode": "single",
+  "options": [
+   "Irán",
+   "Irak",
+   "Kuvait",
+   "Afganisztán"
+  ],
+  "answer": "Irak",
+  "why": "Szaddám Huszein ki akarta használni a forradalom utáni zűrzavart."
+ },
+ "quiz:ii-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Iráni forradalom",
+   "Az iraki–iráni háború kezdete",
+   "Öböl-háború"
+  ],
+  "events": [
+   "irani-forradalom",
+   "irak-iran-haboru",
+   "obol-haboru"
+  ]
+ },
+ "table:af-valasz": {
+  "title": "A nyugati válasz",
+  "rows": [
+   [
+    "Terület",
+    "Lépés"
+   ],
+   [
+    "Fegyverkorlátozás",
+    "A SALT–II ratifikálásának elmaradása"
+   ],
+   [
+    "Gazdaság",
+    "Gabonaembargó"
+   ],
+   [
+    "Katonapolitika",
+    "Carter-doktrína"
+   ],
+   [
+    "Sport",
+    "A moszkvai olimpia bojkottja"
+   ]
+  ]
+ },
+ "quiz:af-doktrina": {
+  "title": "Melyik térséget védte a Carter-doktrína?",
+  "mode": "single",
+  "options": [
+   "A Perzsa-öblöt",
+   "A Balti-tengert",
+   "A Karib-térséget",
+   "A Koreai-félszigetet"
+  ],
+  "answer": "A Perzsa-öblöt",
+  "why": "A nyugati olajellátás jelentős része innen származott."
+ },
+ "quiz:af-roman": {
+  "title": "Melyik keleti tömbbeli ország ment el az 1984-es olimpiára?",
+  "mode": "single",
+  "options": [
+   "Magyarország",
+   "Románia",
+   "Bulgária",
+   "NDK"
+  ],
+  "answer": "Románia",
+  "why": "Ez önállóskodó külpolitikájának jele volt."
+ },
+ "quiz:af-salt": {
+  "title": "Az amerikai Szenátus ratifikálta a SALT–II szerződést.",
+  "mode": "boolean",
+  "answer": false,
+  "why": "Az afganisztáni bevonulás után ez elmaradt."
+ },
+ "table:sz-ut": {
+  "title": "A mozgalom útja",
+  "rows": [
+   [
+    "Év",
+    "Fordulópont"
+   ],
+   [
+    "1980",
+    "Megalakulás a gdański sztrájk után"
+   ],
+   [
+    "1981",
+    "Szükségállapot, betiltás"
+   ],
+   [
+    "1983",
+    "A szükségállapot feloldása"
+   ],
+   [
+    "1989",
+    "Választási győzelem"
+   ]
+  ]
+ },
+ "quiz:sz-hely": {
+  "title": "Melyik városban indult a mozgalom?",
+  "mode": "single",
+  "options": [
+   "Varsó",
+   "Gdańsk",
+   "Poznań",
+   "Krakkó"
+  ],
+  "answer": "Gdańsk",
+  "why": "A Lenin Hajógyár sztrájkjából nőtt ki."
+ },
+ "quiz:sz-ujdonsag": {
+  "title": "Mi volt benne új a keleti tömbben?",
+  "mode": "single",
+  "options": [
+   "Független, tömeges szakszervezet volt",
+   "A párt hozta létre",
+   "Fegyveres felkelést indított",
+   "Csak diákokból állt"
+  ],
+  "answer": "Független, tömeges szakszervezet volt",
+  "why": "A párttól független szervezet addig elképzelhetetlen volt."
+ },
+ "quiz:sz-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Poznań és Gomułka",
+   "Helsinki Záróokmány",
+   "A Szolidaritás megalakulása",
+   "Kelet-európai rendszerváltások"
+  ],
+  "events": [
+   "poznan-gomulka",
+   "helsinki-zarookmany",
+   "szolidaritas",
+   "rendszervaltasok-1989"
+  ]
+ },
+ "table:ka-ket": {
+  "title": "Két eset",
+  "rows": [
+   [
+    "Ország",
+    "Amerikai módszer",
+    "Kimenetel"
+   ],
+   [
+    "Nicaragua",
+    "Közvetett: a kontrák támogatása",
+    "1990: választási vereség"
+   ],
+   [
+    "Grenada",
+    "Közvetlen katonai beavatkozás",
+    "1983: gyors rendszerváltás"
+   ]
+  ]
+ },
+ "quiz:ka-kontra": {
+  "title": "Kik voltak a kontrák?",
+  "mode": "single",
+  "options": [
+   "A sandinista kormány ellen harcoló fegyveresek",
+   "Kubai katonai tanácsadók",
+   "A Somoza-ellenes diákok",
+   "ENSZ-békefenntartók"
+  ],
+  "answer": "A sandinista kormány ellen harcoló fegyveresek",
+  "why": "Az Egyesült Államok támogatta őket."
+ },
+ "quiz:ka-grenada": {
+  "title": "Mire hivatkozott Reagan Grenada esetében?",
+  "mode": "single",
+  "options": [
+   "Az amerikai orvostanhallgatók védelmére",
+   "Olajmezők védelmére",
+   "A Panama-csatorna elfoglalására",
+   "Egy ENSZ-határozat végrehajtására"
+  ],
+  "answer": "Az amerikai orvostanhallgatók védelmére",
+  "why": "Emellett a térség államainak kérését és a kubai–szovjet veszélyt említette."
+ },
+ "quiz:ka-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Kubai forradalom",
+   "Nicaraguai forradalom",
+   "Grenada megszállása"
+  ],
+  "events": [
+   "kubai-forradalom",
+   "nicaragua",
+   "grenada"
+  ]
+ },
+ "table:kh-1983": {
+  "title": "1983 három feszültségforrása",
+  "rows": [
+   [
+    "Hónap",
+    "Esemény"
+   ],
+   [
+    "Március",
+    "Az SDI meghirdetése"
+   ],
+   [
+    "Szeptember",
+    "A dél-koreai gép lelövése"
+   ],
+   [
+    "Az év vége",
+    "Az amerikai rakéták telepítése"
+   ]
+  ]
+ },
+ "quiz:kh-ss20": {
+  "title": "Miért aggasztották az SS–20-as rakéták Nyugat-Európát?",
+  "mode": "single",
+  "options": [
+   "Elérték Európát, Amerikát viszont nem",
+   "Elérték Amerikát, Európát viszont nem",
+   "Nem hordozhattak atomtöltetet",
+   "Az NSZK-ban állították fel őket"
+  ],
+  "answer": "Elérték Európát, Amerikát viszont nem",
+  "why": "Európa attól tartott, hogy elválik a biztonsága az amerikaiakétól."
+ },
+ "quiz:kh-sdi": {
+  "title": "Mi volt az SDI?",
+  "mode": "single",
+  "options": [
+   "Űrre is kiterjedő rakétavédelmi program",
+   "Fegyvercsökkentési szerződés",
+   "Keleti gazdasági szervezet",
+   "Békemozgalom"
+  ],
+  "answer": "Űrre is kiterjedő rakétavédelmi program",
+  "why": "A sajtó „csillagháborús tervnek” nevezte."
+ },
+ "quiz:kh-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "A NATO kettős határozata",
+   "Az SDI meghirdetése",
+   "A dél-koreai gép lelövése"
+  ],
+  "events": [
+   "ss-20-pershing",
+   "reagan-sdi",
+   "del-koreai-gep"
+  ]
+ },
+ "table:go-ket": {
+  "title": "A két jelszó",
+  "rows": [
+   [
+    "Fogalom",
+    "Jelentés",
+    "Terület"
+   ],
+   [
+    "Peresztrojka",
+    "Átalakítás",
+    "Gazdaság és intézmények"
+   ],
+   [
+    "Glasznoszty",
+    "Nyíltság",
+    "Nyilvánosság"
+   ]
+  ]
+ },
+ "quiz:go-jelszo": {
+  "title": "Párosítsd a fogalmat a jelentésével!",
+  "mode": "match",
+  "options": [
+   "Peresztrojka",
+   "Glasznoszty"
+  ],
+  "answer": [
+   "Átalakítás",
+   "Nyíltság"
+  ],
+  "why": "Gorbacsov reformjainak két jelszava."
+ },
+ "quiz:go-csernobil": {
+  "title": "Miről szerzett tudomást a világ a csernobili baleset jele?",
+  "mode": "single",
+  "options": [
+   "A svédországi sugárzásmérésekből",
+   "A szovjet televízió azonnali bejelentéséből",
+   "Az ENSZ közleményéből",
+   "Reagan beszédéből"
+  ],
+  "answer": "A svédországi sugárzásmérésekből",
+  "why": "A szovjet vezetés eleinte hallgatott."
+ },
+ "quiz:go-cel": {
+  "title": "Gorbacsov kezdettől a szocializmus felszámolására törekedett.",
+  "mode": "boolean",
+  "answer": false,
+  "why": "A rendszer megújítása és megmentése volt a célja."
+ },
+ "table:le-lepesek": {
+  "title": "A bizalom lépcsői",
+  "rows": [
+   [
+    "Év",
+    "Lépés",
+    "Eredmény"
+   ],
+   [
+    "1985",
+    "Genfi találkozó",
+    "Személyes kapcsolat"
+   ],
+   [
+    "1986",
+    "Reykjavík",
+    "Nincs aláírás, de nagy közeledés"
+   ],
+   [
+    "1987",
+    "INF-szerződés",
+    "Egy fegyverkategória felszámolása"
+   ],
+   [
+    "1989",
+    "Afganisztáni kivonulás",
+    "Fő vitapont megszűnik"
+   ]
+  ]
+ },
+ "quiz:le-akadaly": {
+  "title": "Min akadt el a reykjavíki megegyezés?",
+  "mode": "single",
+  "options": [
+   "Az SDI korlátozásán",
+   "Berlin státusán",
+   "Kuba kérdésén",
+   "Kína meghívásán"
+  ],
+  "answer": "Az SDI korlátozásán",
+  "why": "Reagan nem mondott le a programról."
+ },
+ "quiz:le-inf": {
+  "title": "Mi volt az INF-szerződés újdonsága a SALT-megállapodásokhoz képest?",
+  "mode": "single",
+  "options": [
+   "Egy egész rakétakategóriát megszüntetett",
+   "Csak a növekedést korlátozta",
+   "A hadseregek létszámát szabályozta",
+   "Megszüntette a NATO-t"
+  ],
+  "answer": "Egy egész rakétakategóriát megszüntetett",
+  "why": "A SALT csak felső határokat szabott."
+ },
+ "quiz:le-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Reykjavíki csúcs",
+   "INF-szerződés",
+   "Szovjet kivonulás Afganisztánból"
+  ],
+  "events": [
+   "reykjaviki-csucs",
+   "inf-szerzodes",
+   "kivonulas-afganisztanbol"
+  ]
+ },
+ "table:ti-ut": {
+  "title": "Kína és Kelet-Európa 1989-ben",
+  "rows": [
+   [
+    "Szempont",
+    "Kína",
+    "Kelet-Európa"
+   ],
+   [
+    "Hatalom válasza",
+    "Katonai erő",
+    "Tárgyalás vagy visszavonulás (Románia kivétel)"
+   ],
+   [
+    "Eredmény",
+    "Egypártrendszer marad",
+    "Rendszerváltás"
+   ]
+  ]
+ },
+ "quiz:ti-kovet": {
+  "title": "Mit követeltek a tüntetők?",
+  "mode": "single",
+  "options": [
+   "Sajtószabadságot és párbeszédet",
+   "A kulturális forradalom visszaállítását",
+   "A népi kommunák bővítését",
+   "Háborút Vietnám ellen"
+  ],
+  "answer": "Sajtószabadságot és párbeszédet",
+  "why": "A korrupció visszaszorítása is követelés volt."
+ },
+ "quiz:ti-kimenet": {
+  "title": "A tüntetések után Kínában többpártrendszer jött létre.",
+  "mode": "boolean",
+  "answer": false,
+  "why": "Az egypártrendszer megmaradt."
+ },
+ "quiz:ti-gorbi": {
+  "title": "Mit jelzett Gorbacsov 1989-es pekingi látogatása?",
+  "mode": "single",
+  "options": [
+   "A kínai–szovjet szakítás lezárását",
+   "Kína belépését a Varsói Szerződésbe",
+   "A koreai háború végét",
+   "Tajvan elismerését"
+  ],
+  "answer": "A kínai–szovjet szakítás lezárását",
+  "why": "Évtizedes ellentét zárult le."
+ },
+ "table:ta-ket": {
+  "title": "Két tárgyalásos átmenet",
+  "rows": [
+   [
+    "Ország",
+    "Kulcslépés",
+    "Fordulópont"
+   ],
+   [
+    "Lengyelország",
+    "Kerekasztal",
+    "1989. június 4-i választás"
+   ],
+   [
+    "Magyarország",
+    "Tárgyalások, határnyitás",
+    "Köztársaság kikiáltása, 1990-es szabad választás"
+   ]
+  ]
+ },
+ "quiz:ta-elv": {
+  "title": "Mit jelentett a „Sinatra-doktrína”?",
+  "mode": "single",
+  "options": [
+   "Minden ország a maga útját járhatja",
+   "A Szovjetunió bármikor beavatkozhat",
+   "A határokat le kell zárni",
+   "A blokkok egyesülnek"
+  ],
+  "answer": "Minden ország a maga útját járhatja",
+  "why": "A Brezsnyev-doktrína ellentéte."
+ },
+ "quiz:ta-hatar": {
+  "title": "Kik hagyhatták el Magyarországot Nyugat felé 1989. szeptember 11-től?",
+  "mode": "single",
+  "options": [
+   "A területén tartózkodó keletnémetek",
+   "Csak a szovjet katonák",
+   "Csak a lengyel diákok",
+   "A román kormány tagjai"
+  ],
+  "answer": "A területén tartózkodó keletnémetek",
+  "why": "Ausztrián át távozhattak."
+ },
+ "quiz:ta-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Szolidaritás megalakulása",
+   "Magyar határnyitás",
+   "A berlini fal leomlása"
+  ],
+  "events": [
+   "szolidaritas",
+   "hatarnyitas-1989",
+   "berlini-fal-leomlasa"
+  ]
+ },
+ "table:fa-domino": {
+  "title": "A dominó 1989 végén",
+  "rows": [
+   [
+    "Ország",
+    "Mi történt?"
+   ],
+   [
+    "NDK",
+    "A fal megnyitása"
+   ],
+   [
+    "Bulgária",
+    "Zsivkov leváltása"
+   ],
+   [
+    "Csehszlovákia",
+    "Bársonyos forradalom"
+   ],
+   [
+    "Románia",
+    "Fegyveres harcok, Ceauşescu kivégzése"
+   ]
+  ]
+ },
+ "quiz:fa-szovivo": {
+  "title": "Ki jelentette be tévesen, hogy az utazási szabály azonnal érvényes?",
+  "mode": "single",
+  "options": [
+   "Egon Krenz",
+   "Günter Schabowski",
+   "Erich Honecker",
+   "Helmut Kohl"
+  ],
+  "answer": "Günter Schabowski",
+  "why": "A sajtótájékoztató indította el a tömeget."
+ },
+ "quiz:fa-veres": {
+  "title": "Melyik országban volt véres az átmenet?",
+  "mode": "single",
+  "options": [
+   "Csehszlovákiában",
+   "Bulgáriában",
+   "Romániában",
+   "Lengyelországban"
+  ],
+  "answer": "Romániában",
+  "why": "Temesváron és Bukarestben harcok törtek ki."
+ },
+ "quiz:fa-par": {
+  "title": "Párosítsd a nevet az országgal!",
+  "mode": "match",
+  "options": [
+   "Havel",
+   "Zsivkov",
+   "Ceauşescu"
+  ],
+  "answer": [
+   "Csehszlovákia",
+   "Bulgária",
+   "Románia"
+  ],
+  "why": "Az 1989-es fordulat kulcsszereplői."
+ },
+ "table:uv-merfold": {
+  "title": "Három mérföldkő",
+  "rows": [
+   [
+    "Esemény",
+    "Mit mutatott meg?"
+   ],
+   [
+    "Máltai csúcs",
+    "A két fél nem tekinti egymást ellenségnek"
+   ],
+   [
+    "Német egység",
+    "Lezárult Európa fő vitakérdése"
+   ],
+   [
+    "Öböl-háború",
+    "A nagyhatalmak együtt is felléphetnek"
+   ]
+  ]
+ },
+ "quiz:uv-nato": {
+  "title": "Az egyesült Németország semleges állam lett.",
+  "mode": "boolean",
+  "answer": false,
+  "why": "A NATO tagja maradt."
+ },
+ "quiz:uv-obol": {
+  "title": "Miért volt szokatlan az 1990-es szovjet–amerikai közös nyilatkozat?",
+  "mode": "single",
+  "options": [
+   "A hidegháború idején szinte elképzelhetetlen lett volna",
+   "Először írta alá Kína is",
+   "A NATO feloszlatásáról szólt",
+   "Irak támogatását ígérte"
+  ],
+  "answer": "A hidegháború idején szinte elképzelhetetlen lett volna",
+  "why": "A két fél korábban a válságokban szemben állt."
+ },
+ "quiz:uv-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Máltai csúcs",
+   "Az Öböl-háború kezdete",
+   "Német egység"
+  ],
+  "events": [
+   "maltai-csucs",
+   "obol-haboru",
+   "nemet-egyseg"
+  ]
+ },
+ "table:tv-1991": {
+  "title": "Az 1991-es nyár",
+  "rows": [
+   [
+    "Dátum",
+    "Esemény"
+   ],
+   [
+    "Június 19.",
+    "Az utolsó szovjet katona elhagyja Magyarországot"
+   ],
+   [
+    "Július 1.",
+    "A Varsói Szerződés megszűnése"
+   ],
+   [
+    "Július 31.",
+    "START–I"
+   ]
+  ]
+ },
+ "quiz:tv-silov": {
+  "title": "Hol lépte át a határt az utolsó szovjet katona?",
+  "mode": "single",
+  "options": [
+   "Sopronnál",
+   "Záhonynál",
+   "Hegyeshalomnál",
+   "Szegednél"
+  ],
+  "answer": "Záhonynál",
+  "why": "Silov altábornagy 1991. június 19-én távozott."
+ },
+ "quiz:tv-start": {
+  "title": "Hány beszámított robbanófejet engedett meg a START–I egy-egy félnek?",
+  "mode": "single",
+  "options": [
+   "1600",
+   "6000",
+   "572",
+   "10 000"
+  ],
+  "answer": "6000",
+  "why": "A hordozóeszközök határa volt 1600."
+ },
+ "quiz:tv-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Az utolsó szovjet katona távozása",
+   "A Varsói Szerződés megszűnése",
+   "START–I",
+   "Moszkvai puccs"
+  ],
+  "events": [
+   "szovjet-csapatkivonas-1991",
+   "varsoi-szerzodes-megszunese",
+   "start-1",
+   "moszkvai-puccs"
+  ]
+ },
+ "table:sv-ut": {
+  "title": "Az utolsó év",
+  "rows": [
+   [
+    "1991",
+    "Fordulat"
+   ],
+   [
+    "Június",
+    "Jelcin orosz elnök lesz"
+   ],
+   [
+    "Augusztus",
+    "Sikertelen puccs"
+   ],
+   [
+    "December",
+    "FÁK, Gorbacsov lemondása"
+   ]
+  ]
+ },
+ "quiz:sv-puccs": {
+  "title": "Mi lett a moszkvai puccs hatása?",
+  "mode": "single",
+  "options": [
+   "Felgyorsította a köztársaságok elszakadását",
+   "Megerősítette a központi hatalmat",
+   "Visszaállította a Varsói Szerződést",
+   "Megbuktatta Jelcint"
+  ],
+  "answer": "Felgyorsította a köztársaságok elszakadását",
+  "why": "A kudarc a pártot és a központot járatta le."
+ },
+ "quiz:sv-utod": {
+  "title": "Ki örökölte a Szovjetunió ENSZ BT-helyét?",
+  "mode": "single",
+  "options": [
+   "Ukrajna",
+   "Oroszország",
+   "Kazahsztán",
+   "Belorusszia"
+  ],
+  "answer": "Oroszország",
+  "why": "Oroszország az atomfegyvereket is örökölte."
+ },
+ "quiz:sv-sorrend": {
+  "title": "Tedd időrendbe!",
+  "mode": "order",
+  "options": [
+   "Moszkvai puccs",
+   "A Szovjetunió felbomlása"
+  ],
+  "events": [
+   "moszkvai-puccs",
+   "szovjetunio-felbomlasa"
+  ]
+ }
+}

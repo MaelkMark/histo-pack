@@ -1,0 +1,870 @@
+{
+ "description": "Érettségi jellegű próbateszt a teljes anyagból (1943–1991): időrend, ok-okozat, forrás- és térképfeladatok. A megoldásokat beadás után ellenőrizheted.",
+ "sections": [
+  {
+   "title": "A kétpólusú világ kialakulása (1943–1949)",
+   "questions": [
+    {
+     "type": "order",
+     "topic": "Időrend",
+     "prompt": "Állítsd időrendbe az eseményeket!",
+     "source": "event:nato",
+     "evidence": "1949. április 4-én Washingtonban tizenkét állam aláírta",
+     "explanation": "1943 vége, 1945 februárja, 1946 márciusa, 1947 márciusa, 1948 júniusa, 1949 áprilisa.",
+     "options": [
+      "A berlini blokád kezdete",
+      "Teheráni konferencia",
+      "A NATO megalakulása",
+      "Truman-doktrína meghirdetése",
+      "Jaltai konferencia",
+      "Fultoni beszéd"
+     ],
+     "answer": [
+      1,
+      4,
+      5,
+      3,
+      0,
+      2
+     ],
+     "points": 5,
+     "events": [
+      "berlini-blokad",
+      "teherani-konferencia",
+      "nato",
+      "truman-doktrina",
+      "jaltai-konferencia",
+      "fultoni-beszed"
+     ]
+    },
+    {
+     "type": "single",
+     "topic": "Berlini blokád",
+     "prompt": "Melyik lépés váltotta ki közvetlenül a berlini blokádot?",
+     "source": "event:berlini-blokad",
+     "evidence": "1948 júniusában a nyugati zónákban új német márkát vezettek be, majd Nyugat-Berlinben is.",
+     "explanation": "A valutareform egy külön nyugatnémet gazdaság alapja lett. A NATO és az NSZK csak 1949-ben, a válság alatt, illetve annak végén jött létre.",
+     "points": 1,
+     "options": [
+      "A NATO megalakulása",
+      "A Marshall-terv meghirdetése a Harvard Egyetemen",
+      "A Német Szövetségi Köztársaság kikiáltása",
+      "A nyugati zónákban, majd Nyugat-Berlinben bevezetett új márka"
+     ],
+     "answer": [
+      3
+     ]
+    },
+    {
+     "type": "multiple",
+     "topic": "Berlini blokád",
+     "prompt": "Mely állítások igazak a berlini válság következményeire és lefolyására? Több helyes válasz van.",
+     "source": "event:berlini-blokad",
+     "evidence": "A nyugati megszállók a németek szemében védelmezővé váltak.",
+     "explanation": "Az erőszakos áttörést háborús kockázata miatt elvetették, Nyugat-Berlin pedig nem került szovjet kézre.",
+     "points": 3,
+     "options": [
+      "A nyugati megszállók a németek szemében védelmezővé váltak",
+      "A nyugati hatalmak konvojjal törték át a szárazföldi zárat",
+      "Berlin teljes egésze a szovjet övezet része lett",
+      "A légihíd a blokád feloldása után is működött egy ideig",
+      "A válság után még 1949-ben létrejött két német állam"
+     ],
+     "answer": [
+      0,
+      3,
+      4
+     ]
+    },
+    {
+     "type": "input",
+     "topic": "Fogalmak",
+     "prompt": "Melyik brit politikus beszélt 1946-ban Fultonban a „vasfüggönyről”? Írd be a vezetéknevét vagy a teljes nevét!",
+     "source": "event:fultoni-beszed",
+     "evidence": "az amerikai Fultonban arról beszélt, hogy Európát „vasfüggöny” vágta ketté",
+     "explanation": "Winston Churchill fultoni beszéde a hidegháború egyik nyitánya volt.",
+     "points": 1,
+     "inputType": "person",
+     "answer": [
+      "Churchill",
+      "Winston Churchill"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Az első válságok és az olvadás (1949–1956)",
+   "questions": [
+    {
+     "type": "group",
+     "topic": "Német és osztrák kérdés, szövetségek",
+     "prompt": "Melyik évben történt? Rendeld az évszámot az eseményhez!",
+     "source": "event:ndk-megalakulasa",
+     "evidence": "1949. október 7-én a szovjet övezetben kikiáltották",
+     "explanation": "Az osztrák államszerződés és a Varsói Szerződés egyaránt 1955 májusában született.",
+     "items": [
+      "Az NDK kikiáltása",
+      "Észak-Korea megtámadja Dél-Koreát",
+      "Sztálin halála",
+      "A berlini munkásfelkelés",
+      "A Varsói Szerződés aláírása",
+      "Az osztrák államszerződés"
+     ],
+     "points": 6,
+     "options": [
+      "1953",
+      "1948",
+      "1950",
+      "1955",
+      "1956",
+      "1949"
+     ],
+     "answer": [
+      5,
+      2,
+      0,
+      0,
+      3,
+      3
+     ],
+     "optionTypes": [
+      "date",
+      "date",
+      "date",
+      "date",
+      "date",
+      "date"
+     ]
+    },
+    {
+     "type": "boolean",
+     "topic": "Indokína",
+     "prompt": "Az 1954-es genfi egyezmény Vietnamot véglegesen, két önálló államra osztotta, választások kiírása nélkül.",
+     "source": "section:indokina-bandung",
+     "evidence": "ideiglenesen kettéosztotta, és 1956-ra választásokat írt elő",
+     "explanation": "A kettéosztást ideiglenesnek szánták, a tervezett választásokat azonban a dél-vietnami vezetés elutasította.",
+     "points": 1,
+     "options": [
+      "Igaz",
+      "Hamis"
+     ],
+     "answer": [
+      1
+     ]
+    },
+    {
+     "type": "source",
+     "topic": "Forráskritika",
+     "prompt": "Azonosítsd a szöveg alapján a szereplőket és az évet!",
+     "source": "section:ev-1956",
+     "evidence": "Október 28-án tűzszünet jött, a kormány a mozgalom mellé állt, majd helyreállt a többpártrendszer. November 1-jén Nagy Imre kormánya kilépett a Varsói Szerződésből, és semlegességet hirdetett. November 4-én nagy erejű szovjet támadás indult, Kádár János pedig szovjet támogatással új kormányt alakított.",
+     "explanation": "A leírás Hruscsov zárt ülésen elmondott bírálatára illik az SZKP XX. kongresszusán.",
+     "passage": "Átfogalmazott helyzetleírás: A párt első embere zárt ülésen mondja el, hogy a korábbi vezér személye köré kultuszt építettek, és törvénytelen kivégzések történtek. A rendszer alapjait nem vitatja, a szövetséges országokban mégis sokan reformokat kezdenek remélni.",
+     "items": [
+      "Ki a beszélő?",
+      "Kinek a bűneiről beszél?",
+      "Melyik évben hangzik el?"
+     ],
+     "points": 3,
+     "options": [
+      "1953",
+      "1956",
+      "Lenin",
+      "Tito",
+      "Hruscsov",
+      "1968",
+      "Gomułka",
+      "Sztálin",
+      "Brezsnyev"
+     ],
+     "answer": [
+      4,
+      7,
+      1
+     ],
+     "optionTypes": [
+      "date",
+      "date",
+      "person",
+      "person",
+      "person",
+      "date",
+      "person",
+      "person",
+      "person"
+     ]
+    },
+    {
+     "type": "chain",
+     "topic": "1956",
+     "prompt": "Rendezd sorba a magyar forradalom előzményeit és eseményeit ok-okozati láncba!",
+     "source": "section:ev-1956",
+     "evidence": "November 1-jén Nagy Imre kormánya kilépett a Varsói Szerződésből, és semlegességet hirdetett.",
+     "explanation": "A desztalinizáció reményeket keltett, a lengyel fordulat szikrát adott, a kilépés után pedig november 4-én megindult a szovjet támadás.",
+     "options": [
+      "Lengyelországban Gomułka kerül a párt élére",
+      "Budapesten a lengyelek melletti tüntetés forradalommá válik",
+      "A XX. kongresszuson elítélik a korábbi vezér bűneit",
+      "Nagy Imre kormánya kilép a Varsói Szerződésből",
+      "Nagy erejű szovjet támadás indul"
+     ],
+     "answer": [
+      2,
+      0,
+      1,
+      3,
+      4
+     ],
+     "points": 4
+    },
+    {
+     "type": "multiple",
+     "topic": "Bandung",
+     "prompt": "Mely politikusok voltak az el nem kötelezettek mozgalmának vezéralakjai? Több helyes válasz van.",
+     "source": "section:indokina-bandung",
+     "evidence": "Vezéralakjai",
+     "explanation": "A mozgalom vezéralakjai Nehru, Nasszer és Tito voltak.",
+     "points": 3,
+     "options": [
+      "Ho Si Minh",
+      "Tito",
+      "Mao Ce-tung",
+      "Nasszer",
+      "Adenauer",
+      "Nehru"
+     ],
+     "answer": [
+      1,
+      3,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Falak, rakéták, enyhülés (1957–1975)",
+   "questions": [
+    {
+     "type": "map",
+     "topic": "Térkép",
+     "prompt": "A térkép 1962 októberét mutatja. Melyik számmal melyik országot jelöltük?",
+     "source": "section:raketavalsag",
+     "evidence": "szovjet rakétakilövő helyeket fényképezett",
+     "explanation": "A szovjet rakéták Kubába, az amerikai Jupiterek Törökországba kerültek.",
+     "items": [
+      "1. ország: ide telepítettek szovjet rakétákat",
+      "2. ország: innen vonták ki titkos megállapodás alapján az amerikai Jupitereket"
+     ],
+     "points": 2,
+     "options": [
+      "Görögország",
+      "Irán",
+      "Olaszország",
+      "Kuba",
+      "Haiti",
+      "Törökország"
+     ],
+     "answer": [
+      3,
+      5
+     ],
+     "optionTypes": [
+      "country",
+      "country",
+      "country",
+      "country",
+      "country",
+      "country"
+     ],
+     "date": "1962-10-15",
+     "markers": [
+      {
+       "country": "kuba"
+      },
+      {
+       "country": "torokorszag"
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "topic": "Időrend",
+     "prompt": "Állítsd időrendbe az eseményeket!",
+     "source": "event:hruscsov-bukasa",
+     "evidence": "1964 októberében a szovjet pártvezetés leváltotta",
+     "explanation": "1957, 1961 áprilisa, 1961 augusztusa, 1962, 1963, 1964.",
+     "options": [
+      "Hruscsov bukása",
+      "Kubai rakétaválság",
+      "A berlini fal felépítése",
+      "Szputnyik–1",
+      "Disznó-öböli partraszállás",
+      "Részleges atomcsend-egyezmény"
+     ],
+     "answer": [
+      3,
+      4,
+      2,
+      1,
+      5,
+      0
+     ],
+     "points": 5,
+     "events": [
+      "hruscsov-bukasa",
+      "kubai-raketavalsag",
+      "berlini-fal",
+      "szputnyik",
+      "diszno-obol",
+      "atomcsend-forrodrot"
+     ]
+    },
+    {
+     "type": "single",
+     "topic": "Rakétaválság",
+     "prompt": "Miért beszélt Kennedy „karanténról” blokád helyett?",
+     "source": "section:raketavalsag",
+     "evidence": "szót kerülte, mert az hadi cselekménynek számít",
+     "explanation": "A karantén megállította a fegyverszállítmányokat, és időt hagyott a tárgyalásra.",
+     "points": 1,
+     "options": [
+      "Mert a szovjet hajókat egyáltalán nem akarta ellenőrizni",
+      "Mert Kuba lakosságát járvány veszélye miatt kellett elzárni",
+      "Mert a blokád a nemzetközi jogban hadi cselekménynek számít",
+      "Mert a zárlatot az ENSZ Biztonsági Tanácsa rendelte el"
+     ],
+     "answer": [
+      2
+     ]
+    },
+    {
+     "type": "boolean",
+     "topic": "Atomcsend",
+     "prompt": "Az 1963-as részleges atomcsend-egyezmény a föld alatti kísérleti robbantásokat is megtiltotta.",
+     "source": "section:raketavalsag",
+     "evidence": "a föld alatt nem",
+     "explanation": "A tilalom a légkörre, a világűrre és a víz alá vonatkozott.",
+     "points": 1,
+     "options": [
+      "Igaz",
+      "Hamis"
+     ],
+     "answer": [
+      1
+     ]
+    },
+    {
+     "type": "match",
+     "topic": "Személyek és döntések",
+     "prompt": "Párosítsd a tettet a személlyel!",
+     "source": "event:uj-keleti-politika",
+     "evidence": "nyugatnémet kancellár",
+     "explanation": "Allende a puccsal megdöntött elnök volt, nem a puccs vezetője.",
+     "items": [
+      "1968-ban az „emberarcú szocializmus” programját képviselte",
+      "1972-ben amerikai elnökként Pekingbe látogatott",
+      "1973-ban puccsot vezetett Chilében",
+      "Az új keleti politikát vezető nyugatnémet kancellár"
+     ],
+     "points": 4,
+     "options": [
+      "Husák",
+      "Pinochet",
+      "Allende",
+      "Johnson",
+      "Brandt",
+      "Nixon",
+      "Adenauer",
+      "Dubček"
+     ],
+     "answer": [
+      7,
+      5,
+      1,
+      4
+     ],
+     "optionTypes": [
+      "person",
+      "person",
+      "person",
+      "person",
+      "person",
+      "person",
+      "person",
+      "person"
+     ]
+    },
+    {
+     "type": "multiple",
+     "topic": "Prága 1968",
+     "prompt": "Mely országok csapatai vettek részt a csehszlovákiai bevonulásban? Több helyes válasz van.",
+     "source": "section:praga",
+     "evidence": "elutasította a részvételt",
+     "explanation": "A Szovjetunió mellett lengyel, bolgár és magyar csapatok vonultak be; Románia elutasította a részvételt.",
+     "points": 3,
+     "options": [
+      "Ausztria",
+      "Magyarország",
+      "Lengyelország",
+      "Bulgária",
+      "Románia",
+      "Jugoszlávia"
+     ],
+     "answer": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "type": "gap",
+     "topic": "Fogalmak",
+     "prompt": "Egészítsd ki a mondatokat a megfelelő kifejezéssel!",
+     "source": "section:haromszog",
+     "evidence": "a kínai–szovjet ellentétet használta fel Moszkva ellen",
+     "explanation": "A három fogalom az enyhülés korának logikáját írja le.",
+     "items": [
+      "Washington a kínai–szovjet ellentétet Moszkva ellen fordította: ez a … kijátszása.",
+      "Aki nem tudja megvédeni magát, nem kockáztat első csapást: ez a … logikája.",
+      "Az 1973-as arab embargó és áremelés az …"
+     ],
+     "points": 3,
+     "options": [
+      "dominóelv",
+      "feltartóztatás",
+      "olajválság",
+      "kínai kártya",
+      "szalámitaktika",
+      "kölcsönös elrettentés"
+     ],
+     "answer": [
+      3,
+      5,
+      2
+     ]
+    },
+    {
+     "type": "single",
+     "topic": "Közel-Kelet",
+     "prompt": "Mit NEM foglalt el Izrael az 1967-es hatnapos háborúban?",
+     "source": "section:kozel-kelet",
+     "evidence": "és elfoglalta a Sínai-félszigetet",
+     "explanation": "Izrael a Sínai-félszigetet, Gázát, Ciszjordániát, Kelet-Jeruzsálemet és a Golánt szerezte meg.",
+     "points": 1,
+     "options": [
+      "Kairót",
+      "A Golán-fennsíkot",
+      "A Sínai-félszigetet",
+      "Kelet-Jeruzsálemet"
+     ],
+     "answer": [
+      0
+     ]
+    },
+    {
+     "type": "input",
+     "topic": "Enyhülés",
+     "prompt": "Melyik évben írták alá a Helsinki Záróokmányt? Évszámmal válaszolj.",
+     "source": "event:helsinki-zarookmany",
+     "evidence": "1975. augusztus 1-jén",
+     "explanation": "A záróokmányt 35 állam írta alá 1975-ben.",
+     "points": 1,
+     "inputType": "year",
+     "answer": [
+      "1975"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Az enyhülés vége (1975–1985)",
+   "questions": [
+    {
+     "type": "map",
+     "topic": "Térkép",
+     "prompt": "A térkép 1980 őszét mutatja. Azonosítsd a számozott országokat!",
+     "source": "event:irak-iran-haboru",
+     "evidence": "A nyolc évig tartó háború",
+     "explanation": "Afganisztánt a Szovjetunió szállta meg, Iránban győzött az iszlám forradalom, Irak pedig megtámadta Iránt.",
+     "items": [
+      "1. ország: 1979 végén szovjet csapatok vonultak be ide",
+      "2. ország: 1979-ben iszlám köztársaság lett",
+      "3. ország: 1980 szeptemberében megtámadta keleti szomszédját"
+     ],
+     "points": 3,
+     "options": [
+      "Pakisztán",
+      "Irán",
+      "Szaúd-Arábia",
+      "Törökország",
+      "Afganisztán",
+      "Szíria",
+      "Irak"
+     ],
+     "answer": [
+      4,
+      1,
+      6
+     ],
+     "optionTypes": [
+      "country",
+      "country",
+      "country",
+      "country",
+      "country",
+      "country",
+      "country"
+     ],
+     "date": "1980-10-01",
+     "bounds": [
+      25,
+      12,
+      80,
+      45
+     ],
+     "markers": [
+      {
+       "country": "afghanistan"
+      },
+      {
+       "country": "iran-persia"
+      },
+      {
+       "country": "iraq"
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "topic": "Dátumok",
+     "prompt": "Párosítsd az eseményt a pontos dátummal!",
+     "source": "event:salt-2",
+     "evidence": "1979. június 18-án Bécsben",
+     "explanation": "A kimaradt dátumok a NATO kettős határozata (1979. december 12.) és Grenada megszállása (1983. október 25.).",
+     "items": [
+      "A Carter-doktrína meghirdetése",
+      "Reagan meghirdeti az SDI-t",
+      "A dél-koreai utasszállító lelövése",
+      "A SALT–II aláírása Bécsben"
+     ],
+     "points": 4,
+     "options": [
+      "1980. január 23.",
+      "1979. december 12.",
+      "1979. június 18.",
+      "1983. október 25.",
+      "1983. szeptember 1.",
+      "1983. március 23."
+     ],
+     "answer": [
+      0,
+      5,
+      4,
+      2
+     ],
+     "optionTypes": [
+      "date",
+      "date",
+      "date",
+      "date",
+      "date",
+      "date"
+     ]
+    },
+    {
+     "type": "single",
+     "topic": "Eurorakéták",
+     "prompt": "Mire volt válasz a NATO 1979 decemberi kettős határozata?",
+     "source": "event:ss-20-pershing",
+     "evidence": "új közepes hatótávolságú rakétákat (SS–20) telepített",
+     "explanation": "A kettős határozat a szovjet SS–20 telepítésre adott válasz volt.",
+     "points": 1,
+     "options": [
+      "Az Egyesült Államok kilépésére a SALT–I megállapodásból",
+      "A szovjet csapatok afganisztáni bevonulására",
+      "A Stratégiai Védelmi Kezdeményezés meghirdetésére",
+      "A Szovjetunió új SS–20 rakétáinak telepítésére"
+     ],
+     "answer": [
+      3
+     ]
+    },
+    {
+     "type": "boolean",
+     "topic": "Olimpiai bojkottok",
+     "prompt": "A moszkvai olimpia 1980-as bojkottját a Szovjetunió 1984-ben a Los Angeles-i játékok bojkottjával viszonozta.",
+     "source": "event:olimpiai-bojkottok",
+     "evidence": "1984-ben pedig",
+     "explanation": "1984-ben a Szovjetunió és szövetségesei maradtak távol.",
+     "points": 1,
+     "options": [
+      "Igaz",
+      "Hamis"
+     ],
+     "answer": [
+      0
+     ]
+    },
+    {
+     "type": "input",
+     "topic": "Szolidaritás",
+     "prompt": "Ki volt a lengyel Szolidaritás vezetője? Írd be a nevét!",
+     "source": "person:walesa",
+     "evidence": "élére állt, 1983-ban Nobel-békedíjat kapott.",
+     "explanation": "Lech Wałęsa a gdański mozgalom és a Szolidaritás vezetője volt.",
+     "points": 1,
+     "inputType": "person",
+     "answer": [
+      "Wałęsa",
+      "Walesa",
+      "Lech Wałęsa",
+      "Lech Walesa"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A hidegháború vége (1985–1991)",
+   "questions": [
+    {
+     "type": "order",
+     "topic": "Időrend",
+     "prompt": "Állítsd időrendbe az eseményeket!",
+     "source": "event:moszkvai-puccs",
+     "evidence": "A puccs három nap alatt összeomlott.",
+     "explanation": "1985, 1986, 1987, 1989, 1990, 1991 augusztusa, 1991 decembere.",
+     "options": [
+      "Gorbacsov főtitkár lesz",
+      "A berlini fal leomlása",
+      "Csernobili atomkatasztrófa",
+      "Az INF-szerződés aláírása",
+      "A moszkvai puccs",
+      "Német egység",
+      "A Szovjetunió felbomlása"
+     ],
+     "answer": [
+      0,
+      2,
+      3,
+      1,
+      5,
+      4,
+      6
+     ],
+     "points": 6,
+     "events": [
+      "gorbacsov-hatalomra",
+      "berlini-fal-leomlasa",
+      "csernobil",
+      "inf-szerzodes",
+      "moszkvai-puccs",
+      "nemet-egyseg",
+      "szovjetunio-felbomlasa"
+     ]
+    },
+    {
+     "type": "multiple",
+     "topic": "INF",
+     "prompt": "Mely állítások igazak az INF-szerződésre? Több helyes válasz van.",
+     "source": "section:leszereles",
+     "evidence": "Először tűnt el egy egész fegyverkategória.",
+     "explanation": "A hadászati fegyverek csökkentéséről az 1991-es START–I szólt; az SDI korlátozását Reagan elutasította.",
+     "points": 3,
+     "options": [
+      "Egy egész rakétakategória felszámolását írta elő",
+      "Helyszíni ellenőrzést vezetett be",
+      "Az 500–5500 km hatótávolságú szárazföldi rakétákra vonatkozott",
+      "Az interkontinentális rakéták számát felezte meg",
+      "Megtiltotta az SDI kutatását"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "type": "match",
+     "topic": "1989",
+     "prompt": "Párosítsd az országot az 1989-es fordulat jellemzőjével!",
+     "source": "section:fal-leomlik",
+     "evidence": "vér folyt",
+     "explanation": "Románia volt az egyetlen, ahol a fordulat ennyire véres lett.",
+     "items": [
+      "A pártszóvivő téves bejelentése után megnyíltak a határátkelők",
+      "Bársonyos forradalom emelte Havelt az elnöki székbe",
+      "Véres felkelés, a diktátort kivégezték",
+      "Todor Zsivkovot leváltották"
+     ],
+     "points": 4,
+     "options": [
+      "Csehszlovákia",
+      "Jugoszlávia",
+      "Albánia",
+      "Bulgária",
+      "Románia",
+      "Lengyelország",
+      "NDK"
+     ],
+     "answer": [
+      6,
+      0,
+      4,
+      3
+     ],
+     "optionTypes": [
+      "country",
+      "country",
+      "country",
+      "country",
+      "country",
+      "country",
+      "country"
+     ]
+    },
+    {
+     "type": "source",
+     "topic": "Forráskritika",
+     "prompt": "Melyik eseményre és szereplőkre vonatkozik a leírás?",
+     "source": "section:szu-vege",
+     "evidence": "keményvonalas vezetők",
+     "explanation": "Az 1991. augusztusi puccs idején Gorbacsovot Foroszban elszigetelték, Jelcin pedig ellenállásra hívott.",
+     "passage": "Átfogalmazott tudósítás: A főtitkárt krími nyaralójában elvágták a külvilágtól, a fővárosban rendkívüli bizottság jelentette be, hogy átvette a hatalmat. Az orosz elnök egy harckocsira állva hívta ellenállásra a lakosságot.",
+     "items": [
+      "Kit szigeteltek el?",
+      "Ki hívott ellenállásra?",
+      "Melyik évben történt?"
+     ],
+     "points": 3,
+     "options": [
+      "1993",
+      "Brezsnyev",
+      "Jelcin",
+      "Janajev",
+      "1991",
+      "1989",
+      "Kohl",
+      "Gorbacsov"
+     ],
+     "answer": [
+      7,
+      2,
+      4
+     ],
+     "optionTypes": [
+      "date",
+      "person",
+      "person",
+      "person",
+      "date",
+      "date",
+      "person",
+      "person"
+     ]
+    },
+    {
+     "type": "map",
+     "topic": "Térkép",
+     "prompt": "A térkép 1989 őszét mutatja. Melyik szám melyik országot jelöli?",
+     "source": "event:hatarnyitas-1989",
+     "evidence": "a területén tartózkodó keletnémetek",
+     "explanation": "A menekülők Magyarországról Ausztrián át jutottak Nyugatra.",
+     "items": [
+      "1. ország: 1989. szeptember 11-én megnyitotta a határát a keletnémetek előtt",
+      "2. ország: ezen keresztül távozhattak Nyugatra a keletnémetek",
+      "3. ország: itt 1989-ben bársonyos forradalom zajlott"
+     ],
+     "points": 3,
+     "options": [
+      "Svájc",
+      "Jugoszlávia",
+      "Ausztria",
+      "Lengyelország",
+      "Magyarország",
+      "Csehszlovákia",
+      "Románia"
+     ],
+     "answer": [
+      4,
+      2,
+      5
+     ],
+     "optionTypes": [
+      "country",
+      "country",
+      "country",
+      "country",
+      "country",
+      "country",
+      "country"
+     ],
+     "date": "1989-09-11",
+     "bounds": [
+      4,
+      40,
+      30,
+      56
+     ],
+     "markers": [
+      {
+       "country": "hungary"
+      },
+      {
+       "country": "austria"
+      },
+      {
+       "country": "czechoslovakia"
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "topic": "Öböl-háború",
+     "prompt": "Melyik ország lerohanása váltotta ki az 1990–1991-es Öböl-háborút?",
+     "source": "event:obol-haboru",
+     "evidence": "Januárban hetekig tartó légitámadás kezdődött, februárban gyors szárazföldi offenzíva következett. Kuvait felszabadult, a koalíció azonban nem döntötte meg Szaddám hatalmát.",
+     "explanation": "Irak 1990. augusztus 2-án rohanta le Kuvaitot.",
+     "points": 1,
+     "options": [
+      "Szaúd-Arábia",
+      "Jordánia",
+      "Irán",
+      "Kuvait"
+     ],
+     "answer": [
+      3
+     ]
+    },
+    {
+     "type": "boolean",
+     "topic": "START–I",
+     "prompt": "A START–I a hadászati támadó fegyvereket csökkentette, és még a Szovjetunió fennállása idején írták alá.",
+     "source": "event:start-1",
+     "evidence": "1991. július 31-én Moszkvában",
+     "explanation": "Az aláírás 1991 júliusában, a felbomlás decemberében történt.",
+     "points": 1,
+     "options": [
+      "Igaz",
+      "Hamis"
+     ],
+     "answer": [
+      0
+     ]
+    },
+    {
+     "type": "input",
+     "topic": "Magyarország",
+     "prompt": "Melyik évben hagyták el az utolsó szovjet katonák Magyarországot? Évszámmal válaszolj.",
+     "source": "event:szovjet-csapatkivonas-1991",
+     "evidence": "1991 júniusában az utolsó szovjet katonák is elhagyták",
+     "explanation": "A kivonulás 1991 júniusában fejeződött be.",
+     "points": 1,
+     "inputType": "year",
+     "answer": [
+      "1991"
+     ]
+    }
+   ]
+  }
+ ]
+}

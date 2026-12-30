@@ -1,0 +1,125 @@
+{
+ "event": "diszno-obol",
+ "focus": [
+  -81.2,
+  22.4,
+  34
+ ],
+ "forces": {
+  "ex": [
+   "Kubai emigránsok (CIA)",
+   "Cuban exiles (CIA)",
+   "#8fb4d9"
+  ],
+  "cu": [
+   "Kubai kormányerők",
+   "Cuban government forces",
+   "#ed8a75"
+  ]
+ },
+ "stages": [
+  [
+   "1961-04-17",
+   "Partraszállás",
+   "Landing"
+  ],
+  [
+   "1961-04-19",
+   "A kubai ellentámadás felülkerekedik",
+   "Cuban counter-attack prevails"
+  ],
+  [
+   "1961-04-20",
+   "A brigád megadja magát",
+   "The brigade surrenders"
+  ]
+ ],
+ "sources": {
+  "camp-diszno-obol": {
+   "title": "Wikipédia · Bay of Pigs Invasion",
+   "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion"
+  }
+ },
+ "moves": [
+  {
+   "start": 0,
+   "end": 0,
+   "force": "ex",
+   "hu": "Partraszállás",
+   "en": "Landing",
+   "type": "advance",
+   "path": [
+    [
+     -81.4,
+     21.4
+    ],
+    [
+     -81.3,
+     21.8
+    ],
+    [
+     -81.05,
+     22.07
+    ]
+   ]
+  },
+  {
+   "start": 0,
+   "end": 1,
+   "force": "cu",
+   "hu": "Ellentámadás",
+   "en": "Counter-attack",
+   "type": "advance",
+   "path": [
+    [
+     -80.8,
+     22.6
+    ],
+    [
+     -81.0,
+     22.45
+    ],
+    [
+     -81.15,
+     22.25
+    ]
+   ]
+  }
+ ],
+ "sites": [
+  {
+   "title": "Playa Girón",
+   "x": -81.03,
+   "y": 22.07,
+   "first": "1961-04-17",
+   "last": "1961-04-20",
+   "forces": [
+    "ex",
+    "cu"
+   ],
+   "icon": "anchor",
+   "summary": "A fő partraszállási hely.",
+   "body": "A brigád eleinte felülkerekedett a helyi milícián, de légi támogatás nélkül három napon belül vereséget szenvedett.",
+   "sources": [
+    "camp-diszno-obol"
+   ]
+  },
+  {
+   "title": "Playa Larga",
+   "x": -81.2,
+   "y": 22.3,
+   "first": "1961-04-17",
+   "last": "1961-04-18",
+   "forces": [
+    "ex",
+    "cu"
+   ],
+   "icon": "khanda",
+   "summary": "A másik hídfő az öböl végében.",
+   "body": "A kubai hadsereg és a milícia itt ismételten ellentámadott.",
+   "sources": [
+    "camp-diszno-obol"
+   ]
+  }
+ ]
+}

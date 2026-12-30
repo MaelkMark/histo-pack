@@ -1,0 +1,1732 @@
+{
+ "berlini-blokad": {
+  "places": [
+   "berlin"
+  ],
+  "focus": [
+   13.4,
+   52.5,
+   12
+  ],
+  "activeCountries": [
+   "szu",
+   "usa",
+   "nbr"
+  ],
+  "relatedCountries": [
+   "fro"
+  ]
+ },
+ "kubai-raketavalsag": {
+  "places": [
+   "havanna",
+   "washington",
+   "moszkva"
+  ],
+  "focus": [
+   -80,
+   23,
+   9
+  ],
+  "activeCountries": [
+   "usa",
+   "szu",
+   "kuba"
+  ],
+  "relatedCountries": [
+   "torokorszag"
+  ]
+ },
+ "fultoni-beszed": {
+  "places": [
+   "fulton"
+  ],
+  "focus": [
+   -92,
+   39,
+   7
+  ]
+ },
+ "truman-doktrina": {
+  "places": [
+   "washington",
+   "athen"
+  ],
+  "focus": [
+   29,
+   39,
+   8
+  ],
+  "activeCountries": [
+   "usa",
+   "gorogorszag",
+   "torokorszag"
+  ],
+  "relatedCountries": [
+   "nbr"
+  ]
+ },
+ "nato": {
+  "places": [
+   "washington"
+  ],
+  "focus": [
+   -77,
+   39,
+   7
+  ],
+  "activeCountries": [
+   "usa",
+   "canada",
+   "nbr",
+   "fro",
+   "belgium",
+   "netherlands",
+   "luxembourg",
+   "norway",
+   "denmark",
+   "iceland",
+   "portugal",
+   "italy-sardinia"
+  ]
+ },
+ "teherani-konferencia": {
+  "places": [
+   "teheran"
+  ],
+  "focus": [
+   51.39,
+   35.69,
+   8
+  ],
+  "activeCountries": []
+ },
+ "jaltai-konferencia": {
+  "places": [
+   "jalta"
+  ],
+  "focus": [
+   34.17,
+   44.5,
+   8
+  ],
+  "activeCountries": []
+ },
+ "potsdami-konferencia": {
+  "places": [
+   "potsdam"
+  ],
+  "focus": [
+   13.06,
+   52.4,
+   11
+  ],
+  "activeCountries": []
+ },
+ "ensz": {
+  "places": [
+   "sf"
+  ],
+  "focus": [
+   -122.42,
+   37.77,
+   6
+  ],
+  "activeCountries": []
+ },
+ "marshall-terv": {
+  "places": [
+   "harvard"
+  ],
+  "focus": [
+   -71.12,
+   42.37,
+   6
+  ],
+  "activeCountries": []
+ },
+ "szazalekegyezmeny": {
+  "places": [
+   "moszkva"
+  ],
+  "focus": [
+   25,
+   45,
+   5
+  ],
+  "activeCountries": [
+   "hungary",
+   "rumania",
+   "bulgaria",
+   "yugoslavia",
+   "gorogorszag"
+  ],
+  "relatedCountries": [
+   "nbr",
+   "szu"
+  ]
+ },
+ "nurnbergi-per": {
+  "places": [
+   "nurnberg"
+  ],
+  "focus": [
+   11.08,
+   49.45,
+   11
+  ],
+  "activeCountries": []
+ },
+ "hosszu-tavirat": {
+  "places": [
+   "moszkva"
+  ],
+  "focus": [
+   37.62,
+   55.75,
+   6
+  ],
+  "activeCountries": []
+ },
+ "irani-valsag": {
+  "places": [
+   "tabriz"
+  ],
+  "focus": [
+   46.29,
+   38.08,
+   8
+  ],
+  "activeCountries": [
+   "iran-persia",
+   "szu"
+  ]
+ },
+ "parizsi-bekek": {
+  "places": [
+   "parizs"
+  ],
+  "focus": [
+   2.35,
+   48.86,
+   7
+  ],
+  "activeCountries": [
+   "hungary",
+   "rumania",
+   "bulgaria",
+   "finland",
+   "italy-sardinia"
+  ]
+ },
+ "kominform": {
+  "places": [
+   "szklarska"
+  ],
+  "focus": [
+   15.52,
+   50.83,
+   9
+  ],
+  "activeCountries": []
+ },
+ "kelet-europai-fordulat": {
+  "places": [
+   "budapest",
+   "praga",
+   "belgrad"
+  ],
+  "focus": [
+   20,
+   47,
+   6
+  ],
+  "activeCountries": [
+   "poland",
+   "rumania",
+   "bulgaria",
+   "hungary",
+   "czechoslovakia",
+   "yugoslavia",
+   "albania"
+  ]
+ },
+ "kekcedulas-valasztas": {
+  "places": [
+   "budapest"
+  ],
+  "focus": [
+   19.3,
+   47.2,
+   14
+  ],
+  "activeCountries": [
+   "hungary"
+  ]
+ },
+ "pragai-puccs": {
+  "places": [
+   "praga"
+  ],
+  "focus": [
+   15.5,
+   49.8,
+   12
+  ],
+  "activeCountries": [
+   "czechoslovakia"
+  ]
+ },
+ "jugoszlav-szakitas": {
+  "places": [
+   "belgrad"
+  ],
+  "focus": [
+   20,
+   44,
+   9
+  ],
+  "activeCountries": [
+   "yugoslavia",
+   "szu"
+  ]
+ },
+ "kgst-cocom": {
+  "places": [
+   "moszkva",
+   "parizs"
+  ],
+  "focus": [
+   20,
+   52,
+   3
+  ],
+  "activeCountries": []
+ },
+ "nszk-megalakulasa": {
+  "places": [
+   "bonn"
+  ],
+  "focus": [
+   9,
+   51,
+   10
+  ],
+  "activeCountries": [
+   "nszk"
+  ]
+ },
+ "ndk-megalakulasa": {
+  "places": [
+   "berlin"
+  ],
+  "focus": [
+   12.5,
+   52,
+   11
+  ],
+  "activeCountries": [
+   "ndk"
+  ]
+ },
+ "szovjet-atombomba": {
+  "places": [
+   "szemi"
+  ],
+  "focus": [
+   79,
+   49,
+   6
+  ],
+  "activeCountries": [
+   "szu"
+  ]
+ },
+ "india-fuggetlensege": {
+  "places": [
+   "delhi"
+  ],
+  "focus": [
+   76,
+   24,
+   4
+  ],
+  "activeCountries": [
+   "india",
+   "pakistan"
+  ]
+ },
+ "izrael-megalakulasa": {
+  "places": [
+   "telaviv"
+  ],
+  "focus": [
+   35,
+   31.5,
+   14
+  ],
+  "activeCountries": [
+   "israel"
+  ]
+ },
+ "kina-kommunista-gyozelme": {
+  "places": [
+   "peking"
+  ],
+  "focus": [
+   108,
+   34,
+   3.5
+  ],
+  "activeCountries": [
+   "china",
+   "taiwan"
+  ]
+ },
+ "koreai-haboru": {
+  "places": [
+   "panmindzson"
+  ],
+  "focus": [
+   127,
+   38,
+   9
+  ],
+  "activeCountries": [
+   "korea-people-s-republic-of",
+   "korea-republic-of"
+  ]
+ },
+ "sztalin-halala": {
+  "places": [
+   "moszkva"
+  ],
+  "focus": [
+   37.62,
+   55.75,
+   6
+  ],
+  "activeCountries": [
+   "szu"
+  ]
+ },
+ "berlini-munkasfelkeles": {
+  "places": [
+   "berlin"
+  ],
+  "focus": [
+   13.4,
+   52.5,
+   12
+  ],
+  "activeCountries": [
+   "ndk",
+   "szu"
+  ]
+ },
+ "hidrogenbomba": {
+  "places": [
+   "enewetak",
+   "szemi"
+  ],
+  "focus": [
+   120,
+   35,
+   2
+  ],
+  "activeCountries": [
+   "usa",
+   "szu"
+  ]
+ },
+ "indokina": {
+  "places": [
+   "dienbienphu"
+  ],
+  "focus": [
+   105,
+   17,
+   7
+  ],
+  "activeCountries": [
+   "fro",
+   "vietnam-democratic-republic-of",
+   "vietnam-republic-of",
+   "laos",
+   "cambodia-kampuchea"
+  ]
+ },
+ "varsoi-szerzodes": {
+  "places": [
+   "varso"
+  ],
+  "focus": [
+   21,
+   50,
+   5
+  ],
+  "activeCountries": [
+   "szu",
+   "poland",
+   "czechoslovakia",
+   "hungary",
+   "rumania",
+   "bulgaria",
+   "albania",
+   "ndk"
+  ]
+ },
+ "osztrak-allamszerzodes": {
+  "places": [
+   "becs"
+  ],
+  "focus": [
+   14.5,
+   47.6,
+   11
+  ],
+  "activeCountries": [
+   "austria"
+  ]
+ },
+ "bandung": {
+  "places": [
+   "bandung"
+  ],
+  "focus": [
+   107.6,
+   -6.9,
+   5
+  ],
+  "activeCountries": [
+   "indonesia",
+   "india",
+   "china",
+   "egypt"
+  ]
+ },
+ "genfi-csucs": {
+  "places": [
+   "genf"
+  ],
+  "focus": [
+   6.14,
+   46.2,
+   9
+  ],
+  "activeCountries": []
+ },
+ "xx-partkongresszus": {
+  "places": [
+   "moszkva"
+  ],
+  "focus": [
+   37.6,
+   55.7,
+   5
+  ],
+  "activeCountries": [
+   "szu"
+  ]
+ },
+ "poznan-gomulka": {
+  "places": [
+   "poznan",
+   "varso"
+  ],
+  "focus": [
+   19,
+   52,
+   9
+  ],
+  "activeCountries": [
+   "poland",
+   "szu"
+  ]
+ },
+ "magyar-forradalom": {
+  "places": [
+   "budapest"
+  ],
+  "focus": [
+   19.05,
+   47.3,
+   11
+  ],
+  "activeCountries": [
+   "hungary",
+   "szu"
+  ]
+ },
+ "szuezi-valsag": {
+  "places": [
+   "szuez"
+  ],
+  "focus": [
+   32.5,
+   30,
+   7
+  ],
+  "activeCountries": [
+   "egypt",
+   "israel",
+   "nbr",
+   "fro"
+  ]
+ },
+ "romai-szerzodesek": {
+  "places": [
+   "roma"
+  ],
+  "focus": [
+   9,
+   48,
+   5
+  ],
+  "activeCountries": [
+   "nszk",
+   "fro",
+   "italy-sardinia",
+   "belgium",
+   "netherlands",
+   "luxembourg"
+  ]
+ },
+ "szputnyik": {
+  "places": [
+   "bajkonur",
+   "washington"
+  ],
+  "focus": [
+   63,
+   46,
+   3
+  ],
+  "activeCountries": [
+   "szu"
+  ]
+ },
+ "masodik-berlini-valsag": {
+  "places": [
+   "berlin"
+  ],
+  "focus": [
+   13.4,
+   52.5,
+   12
+  ],
+  "activeCountries": [
+   "szu",
+   "usa",
+   "nbr",
+   "fro",
+   "ndk"
+  ]
+ },
+ "kubai-forradalom": {
+  "places": [
+   "havanna"
+  ],
+  "focus": [
+   -80,
+   22,
+   8
+  ],
+  "activeCountries": [
+   "kuba",
+   "usa"
+  ]
+ },
+ "san-franciscoi-beke": {
+  "places": [
+   "sf"
+  ],
+  "focus": [
+   -122.42,
+   37.77,
+   8
+  ],
+  "activeCountries": [
+   "japan",
+   "usa"
+  ]
+ },
+ "szovjet-kinai-szerzodes": {
+  "places": [
+   "moszkva",
+   "peking"
+  ],
+  "focus": [
+   80,
+   50,
+   2
+  ],
+  "activeCountries": [
+   "szu",
+   "china"
+  ]
+ },
+ "nagy-ugras": {
+  "places": [
+   "peking"
+  ],
+  "focus": [
+   105,
+   35,
+   3
+  ],
+  "activeCountries": [
+   "china"
+  ]
+ },
+ "algeriai-haboru": {
+  "places": [
+   "algir"
+  ],
+  "focus": [
+   3,
+   33,
+   5
+  ],
+  "activeCountries": [
+   "algeria",
+   "fro"
+  ]
+ },
+ "u2-incidens": {
+  "focus": [
+   60.6,
+   56.8,
+   3
+  ],
+  "places": [
+   "szverdlovszk"
+  ],
+  "activeCountries": [
+   "szu",
+   "usa"
+  ],
+  "relatedCountries": []
+ },
+ "diszno-obol": {
+  "focus": [
+   -81,
+   22.3,
+   10
+  ],
+  "places": [
+   "giron",
+   "havanna"
+  ],
+  "activeCountries": [
+   "kuba"
+  ],
+  "relatedCountries": [
+   "usa"
+  ]
+ },
+ "gagarin": {
+  "focus": [
+   63,
+   46,
+   3
+  ],
+  "places": [
+   "bajkonur"
+  ],
+  "activeCountries": [
+   "szu"
+  ],
+  "relatedCountries": []
+ },
+ "berlini-fal": {
+  "focus": [
+   13.4,
+   52.5,
+   14
+  ],
+  "places": [
+   "berlin"
+  ],
+  "activeCountries": [
+   "ndk"
+  ],
+  "relatedCountries": [
+   "szu",
+   "usa"
+  ]
+ },
+ "afrika-eve": {
+  "focus": [
+   5,
+   10,
+   2
+  ],
+  "places": [],
+  "activeCountries": [
+   "congo-democratic-republic-of-zaire",
+   "nigeria",
+   "senegal",
+   "mali",
+   "somalia"
+  ],
+  "relatedCountries": [],
+  "date": "1960-12-31"
+ },
+ "kongoi-valsag": {
+  "focus": [
+   22,
+   -4,
+   3.5
+  ],
+  "places": [
+   "leopoldville"
+  ],
+  "activeCountries": [
+   "congo-democratic-republic-of-zaire"
+  ],
+  "relatedCountries": [
+   "belgium",
+   "usa",
+   "szu"
+  ],
+  "date": "1960-07-15"
+ },
+ "kinai-szovjet-szakitas": {
+  "focus": [
+   95,
+   45,
+   2
+  ],
+  "places": [
+   "moszkva",
+   "peking"
+  ],
+  "activeCountries": [
+   "china",
+   "szu"
+  ],
+  "relatedCountries": []
+ },
+ "atomcsend-forrodrot": {
+  "places": [
+   "moszkva",
+   "washington"
+  ],
+  "focus": [
+   37.6,
+   55.75,
+   4
+  ],
+  "activeCountries": [
+   "usa",
+   "szu",
+   "nbr"
+  ]
+ },
+ "kennedy-meggyilkolasa": {
+  "places": [
+   "dallas"
+  ],
+  "focus": [
+   -96.8,
+   32.8,
+   7
+  ],
+  "activeCountries": [
+   "usa"
+  ]
+ },
+ "hruscsov-bukasa": {
+  "places": [
+   "moszkva"
+  ],
+  "focus": [
+   37.6,
+   55.75,
+   6
+  ],
+  "activeCountries": [
+   "szu"
+  ]
+ },
+ "kina-atomhatalom": {
+  "places": [
+   "lopnor"
+  ],
+  "focus": [
+   89.5,
+   41.5,
+   5
+  ],
+  "activeCountries": [
+   "china"
+  ],
+  "relatedCountries": [
+   "szu",
+   "usa"
+  ]
+ },
+ "vietnami-haboru": {
+  "places": [
+   "tonkin"
+  ],
+  "focus": [
+   106,
+   16,
+   7
+  ],
+  "activeCountries": [
+   "vietnam-democratic-republic-of",
+   "vietnam-republic-of",
+   "usa"
+  ],
+  "relatedCountries": [
+   "china",
+   "szu",
+   "laos",
+   "cambodia-kampuchea"
+  ]
+ },
+ "kulturalis-forradalom": {
+  "places": [
+   "peking"
+  ],
+  "focus": [
+   105,
+   35,
+   3
+  ],
+  "activeCountries": [
+   "china"
+  ]
+ },
+ "hatnapos-haboru": {
+  "places": [
+   "sinai",
+   "telaviv"
+  ],
+  "focus": [
+   34,
+   31,
+   10
+  ],
+  "activeCountries": [
+   "israel",
+   "egypt",
+   "syria",
+   "jordan"
+  ],
+  "relatedCountries": [
+   "usa",
+   "szu"
+  ]
+ },
+ "atomsorompo": {
+  "places": [
+   "newyork",
+   "moszkva",
+   "washington"
+  ],
+  "focus": [
+   0,
+   45,
+   1.5
+  ],
+  "activeCountries": [
+   "usa",
+   "szu",
+   "nbr"
+  ]
+ },
+ "pragai-tavasz": {
+  "places": [
+   "praga"
+  ],
+  "focus": [
+   15.5,
+   49.8,
+   9
+  ],
+  "activeCountries": [
+   "czechoslovakia",
+   "szu",
+   "poland",
+   "hungary",
+   "bulgaria"
+  ],
+  "relatedCountries": [
+   "ndk",
+   "rumania",
+   "usa"
+  ]
+ },
+ "brezsnyev-doktrina": {
+  "places": [
+   "varso"
+  ],
+  "focus": [
+   21,
+   52,
+   6
+  ],
+  "activeCountries": [
+   "szu",
+   "czechoslovakia"
+  ],
+  "relatedCountries": [
+   "rumania",
+   "yugoslavia",
+   "china"
+  ]
+ },
+ "usszuri-hatarharc": {
+  "places": [
+   "zhenbao"
+  ],
+  "focus": [
+   133.8,
+   46.5,
+   6
+  ],
+  "activeCountries": [
+   "china",
+   "szu"
+  ],
+  "relatedCountries": [
+   "usa"
+  ]
+ },
+ "apollo-11": {
+  "places": [
+   "kennedyfok"
+  ],
+  "focus": [
+   -80.6,
+   28.5,
+   5
+  ],
+  "activeCountries": [
+   "usa"
+  ],
+  "relatedCountries": [
+   "szu"
+  ]
+ },
+ "uj-keleti-politika": {
+  "places": [
+   "bonn",
+   "moszkva",
+   "varso"
+  ],
+  "focus": [
+   20,
+   52,
+   4
+  ],
+  "activeCountries": [
+   "nszk",
+   "szu",
+   "poland"
+  ],
+  "relatedCountries": [
+   "ndk"
+  ]
+ },
+ "nixon-pekingben": {
+  "places": [
+   "peking"
+  ],
+  "focus": [
+   116.4,
+   39.9,
+   4
+  ],
+  "activeCountries": [
+   "usa",
+   "china"
+  ],
+  "relatedCountries": [
+   "szu",
+   "taiwan"
+  ]
+ },
+ "salt-1": {
+  "places": [
+   "moszkva"
+  ],
+  "focus": [
+   37.62,
+   55.75,
+   4
+  ],
+  "activeCountries": [
+   "usa",
+   "szu"
+  ]
+ },
+ "chilei-puccs": {
+  "places": [
+   "santiago"
+  ],
+  "focus": [
+   -70.67,
+   -33.45,
+   4
+  ],
+  "activeCountries": [
+   "chile"
+  ],
+  "relatedCountries": [
+   "usa",
+   "kuba",
+   "szu"
+  ]
+ },
+ "jom-kippuri-haboru": {
+  "places": [
+   "sinai",
+   "telaviv",
+   "szuez"
+  ],
+  "focus": [
+   34,
+   31,
+   9
+  ],
+  "activeCountries": [
+   "israel",
+   "egypt",
+   "syria"
+  ],
+  "relatedCountries": [
+   "usa",
+   "szu"
+  ]
+ },
+ "helsinki-zarookmany": {
+  "places": [
+   "helsinki"
+  ],
+  "focus": [
+   20,
+   54,
+   3
+  ],
+  "activeCountries": [
+   "finland",
+   "usa",
+   "szu",
+   "nszk",
+   "ndk"
+  ]
+ },
+ "saigon-eleste": {
+  "places": [
+   "saigon"
+  ],
+  "focus": [
+   106.7,
+   13,
+   7
+  ],
+  "activeCountries": [
+   "vietnam-democratic-republic-of",
+   "vietnam-republic-of"
+  ],
+  "relatedCountries": [
+   "usa"
+  ]
+ },
+ "angola": {
+  "places": [
+   "luanda"
+  ],
+  "focus": [
+   17,
+   -11,
+   4
+  ],
+  "activeCountries": [
+   "angola",
+   "kuba",
+   "south-africa"
+  ],
+  "relatedCountries": [
+   "usa",
+   "szu",
+   "portugal",
+   "mozambique"
+  ]
+ },
+ "irani-forradalom": {
+  "places": [
+   "teheran"
+  ],
+  "focus": [
+   52,
+   33,
+   5
+  ],
+  "activeCountries": [
+   "iran-persia"
+  ],
+  "relatedCountries": [
+   "usa",
+   "szu",
+   "iraq"
+  ]
+ },
+ "afganisztan-megszallasa": {
+  "places": [
+   "kabul"
+  ],
+  "focus": [
+   67,
+   34,
+   5
+  ],
+  "activeCountries": [
+   "afghanistan",
+   "szu"
+  ],
+  "relatedCountries": [
+   "usa",
+   "pakistan"
+  ]
+ },
+ "ss-20-pershing": {
+  "places": [
+   "brusszel",
+   "moszkva"
+  ],
+  "focus": [
+   18,
+   52,
+   3
+  ],
+  "activeCountries": [
+   "szu",
+   "usa",
+   "nszk",
+   "nbr",
+   "italy-sardinia"
+  ],
+  "relatedCountries": [
+   "belgium",
+   "netherlands"
+  ]
+ },
+ "kambodzsa-lerohanasa": {
+  "places": [
+   "phnompen"
+  ],
+  "focus": [
+   105,
+   13,
+   6
+  ],
+  "activeCountries": [
+   "cambodia-kampuchea",
+   "vietnam-democratic-republic-of"
+  ],
+  "relatedCountries": [
+   "china",
+   "szu"
+  ]
+ },
+ "nicaragua": {
+  "places": [
+   "managua"
+  ],
+  "focus": [
+   -85,
+   13,
+   6
+  ],
+  "activeCountries": [
+   "nicaragua"
+  ],
+  "relatedCountries": [
+   "usa",
+   "kuba",
+   "szu"
+  ]
+ },
+ "carter-doktrina": {
+  "places": [
+   "washington",
+   "teheran"
+  ],
+  "focus": [
+   30,
+   32,
+   2
+  ],
+  "activeCountries": [
+   "usa"
+  ],
+  "relatedCountries": [
+   "iran-persia",
+   "szu",
+   "afghanistan"
+  ]
+ },
+ "szolidaritas": {
+  "places": [
+   "gdansk",
+   "varso"
+  ],
+  "focus": [
+   19,
+   52.5,
+   7
+  ],
+  "activeCountries": [
+   "poland"
+  ],
+  "relatedCountries": [
+   "szu"
+  ]
+ },
+ "reagan-sdi": {
+  "places": [
+   "washington"
+  ],
+  "focus": [
+   -77,
+   39,
+   4
+  ],
+  "activeCountries": [
+   "usa"
+  ],
+  "relatedCountries": [
+   "szu"
+  ]
+ },
+ "gorbacsov-hatalomra": {
+  "places": [
+   "moszkva"
+  ],
+  "focus": [
+   50,
+   55,
+   3
+  ],
+  "activeCountries": [
+   "szu"
+  ]
+ },
+ "inf-szerzodes": {
+  "places": [
+   "washington"
+  ],
+  "focus": [
+   -20,
+   45,
+   2
+  ],
+  "activeCountries": [
+   "usa",
+   "szu"
+  ]
+ },
+ "tienanmen": {
+  "places": [
+   "peking"
+  ],
+  "focus": [
+   116.4,
+   39.9,
+   6
+  ],
+  "activeCountries": [
+   "china"
+  ],
+  "relatedCountries": [
+   "szu"
+  ]
+ },
+ "rendszervaltasok-1989": {
+  "places": [
+   "varso",
+   "budapest",
+   "praga",
+   "berlin",
+   "bukarest"
+  ],
+  "focus": [
+   19,
+   48.5,
+   5
+  ],
+  "activeCountries": [
+   "poland",
+   "hungary",
+   "czechoslovakia",
+   "ndk",
+   "bulgaria",
+   "rumania"
+  ],
+  "relatedCountries": [
+   "szu"
+  ]
+ },
+ "berlini-fal-leomlasa": {
+  "places": [
+   "berlin"
+  ],
+  "focus": [
+   13.4,
+   52.5,
+   12
+  ],
+  "activeCountries": [
+   "ndk"
+  ],
+  "relatedCountries": [
+   "nszk"
+  ]
+ },
+ "nemet-egyseg": {
+  "places": [
+   "berlin",
+   "moszkva"
+  ],
+  "focus": [
+   18,
+   52,
+   5
+  ],
+  "activeCountries": [
+   "nszk",
+   "ndk"
+  ],
+  "relatedCountries": [
+   "usa",
+   "szu",
+   "nbr",
+   "fro"
+  ]
+ },
+ "varsoi-szerzodes-megszunese": {
+  "places": [
+   "praga"
+  ],
+  "focus": [
+   25,
+   50,
+   4
+  ],
+  "activeCountries": [
+   "szu",
+   "poland",
+   "hungary",
+   "czechoslovakia",
+   "bulgaria",
+   "rumania"
+  ]
+ },
+ "szovjetunio-felbomlasa": {
+  "places": [
+   "moszkva",
+   "almaata"
+  ],
+  "focus": [
+   60,
+   52,
+   2
+  ],
+  "activeCountries": [
+   "szu"
+  ],
+  "relatedCountries": [
+   "usa"
+  ]
+ },
+ "camp-david": {
+  "places": [
+   "campdavid"
+  ],
+  "focus": [
+   20,
+   35,
+   2
+  ],
+  "activeCountries": [
+   "egypt",
+   "israel",
+   "usa"
+  ]
+ },
+ "teng-reformjai": {
+  "places": [
+   "peking"
+  ],
+  "focus": [
+   110,
+   33,
+   3
+  ],
+  "activeCountries": [
+   "china"
+  ],
+  "relatedCountries": [
+   "usa"
+  ]
+ },
+ "salt-2": {
+  "places": [
+   "becs"
+  ],
+  "focus": [
+   16.37,
+   48.21,
+   7
+  ],
+  "activeCountries": [
+   "usa",
+   "szu"
+  ]
+ },
+ "irak-iran-haboru": {
+  "places": [
+   "bagdad",
+   "teheran"
+  ],
+  "focus": [
+   49,
+   32,
+   5
+  ],
+  "activeCountries": [
+   "iraq",
+   "iran-persia"
+  ],
+  "relatedCountries": [
+   "usa",
+   "szu",
+   "fro"
+  ]
+ },
+ "olimpiai-bojkottok": {
+  "places": [
+   "moszkva",
+   "losangeles"
+  ],
+  "focus": [
+   0,
+   40,
+   1
+  ],
+  "activeCountries": [
+   "usa",
+   "szu"
+  ],
+  "relatedCountries": [
+   "hungary",
+   "rumania"
+  ]
+ },
+ "del-koreai-gep": {
+  "places": [
+   "szahalin"
+  ],
+  "focus": [
+   140,
+   47,
+   4
+  ],
+  "activeCountries": [
+   "szu",
+   "korea-republic-of"
+  ],
+  "relatedCountries": [
+   "usa",
+   "japan"
+  ]
+ },
+ "grenada": {
+  "places": [
+   "stgeorges"
+  ],
+  "focus": [
+   -66,
+   15,
+   6
+  ],
+  "activeCountries": [
+   "usa"
+  ],
+  "relatedCountries": [
+   "kuba",
+   "szu"
+  ]
+ },
+ "g7": {
+  "places": [
+   "rambouillet"
+  ],
+  "focus": [
+   0,
+   45,
+   2
+  ],
+  "activeCountries": [
+   "usa",
+   "nbr",
+   "fro",
+   "nszk",
+   "italy-sardinia",
+   "japan"
+  ],
+  "relatedCountries": [
+   "canada"
+  ]
+ },
+ "csernobil": {
+  "places": [
+   "csernobil"
+  ],
+  "focus": [
+   30.1,
+   51.4,
+   5
+  ],
+  "activeCountries": [
+   "szu"
+  ]
+ },
+ "reykjaviki-csucs": {
+  "places": [
+   "reykjavik"
+  ],
+  "focus": [
+   -21.9,
+   64.1,
+   4
+  ],
+  "activeCountries": [
+   "usa",
+   "szu"
+  ],
+  "relatedCountries": [
+   "iceland"
+  ]
+ },
+ "hatarnyitas-1989": {
+  "places": [
+   "sopron"
+  ],
+  "focus": [
+   16.6,
+   48,
+   8
+  ],
+  "activeCountries": [
+   "hungary",
+   "austria"
+  ],
+  "relatedCountries": [
+   "ndk",
+   "nszk"
+  ]
+ },
+ "kivonulas-afganisztanbol": {
+  "places": [
+   "kabul"
+  ],
+  "focus": [
+   67,
+   34,
+   6
+  ],
+  "activeCountries": [
+   "afghanistan",
+   "szu"
+  ],
+  "relatedCountries": [
+   "pakistan",
+   "usa"
+  ]
+ },
+ "maltai-csucs": {
+  "places": [
+   "valletta"
+  ],
+  "focus": [
+   14.5,
+   36,
+   4
+  ],
+  "activeCountries": [
+   "usa",
+   "szu"
+  ],
+  "relatedCountries": [
+   "malta"
+  ]
+ },
+ "obol-haboru": {
+  "places": [
+   "kuvait",
+   "bagdad"
+  ],
+  "focus": [
+   46,
+   31,
+   6
+  ],
+  "activeCountries": [
+   "iraq",
+   "kuwait",
+   "usa"
+  ],
+  "relatedCountries": [
+   "szu"
+  ]
+ },
+ "moszkvai-puccs": {
+  "places": [
+   "moszkva"
+  ],
+  "focus": [
+   37.6,
+   55.7,
+   5
+  ],
+  "activeCountries": [
+   "szu"
+  ]
+ },
+ "start-1": {
+  "places": [
+   "moszkva"
+  ],
+  "focus": [
+   0,
+   50,
+   1
+  ],
+  "activeCountries": [
+   "usa",
+   "szu"
+  ]
+ },
+ "szovjet-csapatkivonas-1991": {
+  "places": [
+   "zahony",
+   "budapest"
+  ],
+  "focus": [
+   20,
+   47.3,
+   9
+  ],
+  "activeCountries": [
+   "hungary",
+   "szu"
+  ]
+ }
+}
