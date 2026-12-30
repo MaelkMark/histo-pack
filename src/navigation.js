@@ -24,11 +24,11 @@ function locationTabSelected(index){
   locationTab=index;
   writeLocation();
 }
-function locationAction(fn){
+function locationAction(fn,replace=false){
   const previous=restoringLocation;
   restoringLocation=true;
   try {fn()} finally {restoringLocation=previous}
-  if(!previous) writeLocation();
+  if(!previous) writeLocation(replace);
 }
 function restoreLocation(){
   if(locationTab===4 && root.classList.contains('examLocked')) return writeLocation(true);

@@ -151,7 +151,7 @@ function populate(view,kind) {
   const keys = recordsOf(kind);
   const eventKeys=kind==='event'?[...keys].sort((a,b)=>instant(topic.records[a].date)-instant(topic.records[b].date)):null;
   const list = node('div','recordList '+kind+'List');
-  const select = key=>{
+  const select = (key,tour=false)=>{
     renderRecord(scroll,key);
     if(kind==='event'){
       const prose=scroll.querySelector('.prose'),title=prose.querySelector('h2');
@@ -165,12 +165,12 @@ function populate(view,kind) {
       if(i>0) pager.append(action('‹ '+topic.records[eventKeys[i-1]].title,()=>routes.event(eventKeys[i-1])));
       if(i+1<eventKeys.length) pager.append(action(topic.records[eventKeys[i+1]].title+' ›',()=>routes.event(eventKeys[i+1]),'chip next'));
       pager.scrollTop=0;
-      root.showEventMap?.(key);
+      if(!tour) root.showEventMap?.(key);
     }
     if(kind==='term') view.classList.toggle('noMap',!topic.records[key].map);
     for(const button of list.children) button.setAttribute('aria-pressed',button.dataset.key===key);
     // On phones the tab is one scrolling page: go back up to the new event if the reader is past its start.
-    if(kind==='event'&&phone.matches) showTop(view,view.querySelector('.columns'));
+    if(kind==='event'&&phone.matches&&!tour) showTop(view,view.querySelector('.columns'));
     locationSelection(kind,key);
   };
   routes[kind]=select;
@@ -201,6 +201,12 @@ function mountContent() {
   // Each tab's map reports its date to the timeline above it.
   views[0].timeline=full;
   views[3].timeline=mini;
+  // Playback: the main tab follows with its article; the textbook stays on the passage being read.
+  views[0].tour={events:full.events,show:key=>{
+    // Replaces the history entry, so Back does not step through every event of a playback.
+    locationAction(()=>{full.follow(key);choose(key,true)},true);
+  }};
+  views[3].tour={events:mini.events,show:mini.follow};
   routes.event=key=>locationAction(()=>{full.reveal(key);choose(key)});
   previews();
   if(topic.sidebar) openRecord(views[0],'person:'+topic.sidebar);

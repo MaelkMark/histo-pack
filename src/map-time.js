@@ -21,9 +21,10 @@ function mapDates(data,raw){
 
 function mapPlayback(data,state,panels,render){
   state.delay=1800;
-  let timer,owner;
+  let timer,frame,owner;
   function stop(){
     clearTimeout(timer);
+    cancelAnimationFrame(frame);
     owner?.playing(false);
     owner=null;
   }
@@ -40,6 +41,11 @@ function mapPlayback(data,state,panels,render){
     owner=panel;
     panel.playing(true);
     const campaign=state.limited&&campaignAt(state.day,state);
+    // Outside a campaign or comparison, play tours the events; battle maps inside the text keep their dates.
+    // A map without its own timeline (the terms tab) tours the main one.
+    const source=!campaign&&!state.compare&&data.edition&&panel.main&&
+      (panel.box.closest('article').tour||root.querySelector('#view0').tour);
+    if(source && tour(panel,source)) return;
     const dates=campaign?campaign.stages.map(s=>s[0]):mapDates(data,state.raw);
     let i=state.overview?0:dates.findIndex(d=>d>state.day);
     if(i<0) i=0;
@@ -53,6 +59,45 @@ function mapPlayback(data,state,panels,render){
       else timer=setTimeout(next,state.delay);
     }
     timer=setTimeout(next,state.delay);
+  }
+  // Glides the date to each event in turn and pauses on it; the playback speed sets the pause.
+  function tour(panel,source){
+    const stops=source.events().map(key=>({key,day:state.sceneDay(key)})).sort((a,b)=>a.day.localeCompare(b.day));
+    if(!stops.length) return false;
+    const at=stops.findIndex(s=>s.key===state.scene?.key && s.day===state.day);
+    let i=at<0?stops.findIndex(s=>s.day>state.day):at+1;
+    if(i<0||i===stops.length) i=0;
+    const hidden=()=>!panel.box.offsetHeight||document.hidden;
+    function arrive(){
+      const {key}=stops[i++];
+      source.show(key);
+      state.selectScene(key,false,true);
+      if(i===stops.length) stop();
+      else timer=setTimeout(travel,state.delay);
+    }
+    function travel(){
+      if(hidden()) return stop();
+      const from=Date.parse(state.day),to=Date.parse(stops[i].day);
+      // Longer for a bigger gap, within limits. Going back to the start is a plain jump.
+      if(!(to>from)) return arrive();
+      const length=Math.min(1500,400+(to-from)/mapDay*3);
+      state.clearScene();
+      state.war=undefined;
+      state.limited=state.overview=false;
+      let began;
+      function step(now){
+        if(hidden()) return stop();
+        began??=now;
+        const part=Math.max(0,(now-began)/length);
+        if(part>=1) return arrive();
+        state.day=new Date(from+(to-from)*part).toISOString().slice(0,10);
+        render();
+        frame=requestAnimationFrame(step);
+      }
+      frame=requestAnimationFrame(step);
+    }
+    travel();
+    return true;
   }
   document.addEventListener('visibilitychange',()=>{if(document.hidden) stop()});
   root.addEventListener('click',e=>{if(owner && !owner.box.offsetHeight) stop()});
@@ -146,7 +191,13 @@ function mapTimeBar(panel,data,state,clock){
   const heading=node('div','campaignHeading');
   bar.append(heading,play,slider,year);
   panel.box.prepend(bar,picker);
+  // Names the event that playback is paused on.
+  const tourCaption=node('div','tourCaption');
+  panel.box.append(tourCaption);
   panel.time=()=>{
+    const toured=state.scene?.tour&&topic.records[state.scene.key];
+    tourCaption.hidden=!toured;
+    if(toured) tourCaption.replaceChildren(node('span','',dateLabel(toured.date)),node('strong','',toured.title));
     bar.hidden=!panel.visible('slider');
     const campaign=state.limited&&campaignAt(state.day,state);
     panel.box.classList.toggle('narrowCampaign',!!campaign);

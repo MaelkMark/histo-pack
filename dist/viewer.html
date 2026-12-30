@@ -632,6 +632,10 @@ button,.filterMenu,.filterRow,.filterRow input,.strip .ph,.bookMap .ph,summary{u
  .narrowCampaign .mapPicker{inset:2px;max-height:none}
  .narrowCampaign .warCaption{display:none}
 }
+.tourCaption{position:absolute;top:12px;left:50%;transform:translateX(-50%);z-index:1;width:max-content;max-width:calc(100% - 220px);padding:6px 12px;border:1px solid var(--rule);border-radius:8px;background:#120f0bf5;font:12px var(--ui);color:var(--muted);text-align:center;pointer-events:none}
+.tourCaption strong{display:block;color:var(--person);font-size:14px}
+.locatorBadge:not([hidden])~.tourCaption{top:52px}
+@container (width < 640px){.tourCaption{top:52px;max-width:calc(100% - 20px)}}
 
 .sheet{min-height:100%;border-bottom:3px double var(--rule)}
 .sheet .prose{margin:auto;min-height:inherit}
@@ -1823,6 +1827,16 @@ function mountTimeline(view,data,compact,select) {
   phone.addEventListener('change',()=>{fit=null;forced=true;zoomed=false;left=first;span=last-first;draw(true)});
   draw(true);
   return {
+    events:()=>visible.flatMap(group=>group.events.map(e=>e.key)),
+    // Marks the event without changing the zoom, and scrolls its row into sight.
+    follow(key){
+      selected=key;
+      draw();
+      const mark=canvas.querySelector('.mark[data-key="'+key+'"]');
+      if(!mark) return;
+      const at=mark.getBoundingClientRect(),box=scroller.getBoundingClientRect();
+      if(at.top<box.top||at.bottom>box.bottom) scroller.scrollTop+=at.top-box.top-scroller.clientHeight/2;
+    },
     // Only a new date moves the view, so the reader can still pan away from the line.
     markDate(date){
       const next=instant(date);
@@ -2077,11 +2091,11 @@ function locationTabSelected(index){
   locationTab=index;
   writeLocation();
 }
-function locationAction(fn){
+function locationAction(fn,replace=false){
   const previous=restoringLocation;
   restoringLocation=true;
   try {fn()} finally {restoringLocation=previous}
-  if(!previous) writeLocation();
+  if(!previous) writeLocation(replace);
 }
 function restoreLocation(){
   if(locationTab===4 && root.classList.contains('examLocked')) return writeLocation(true);
@@ -3410,7 +3424,7 @@ function populate(view,kind) {
   const keys = recordsOf(kind);
   const eventKeys=kind==='event'?[...keys].sort((a,b)=>instant(topic.records[a].date)-instant(topic.records[b].date)):null;
   const list = node('div','recordList '+kind+'List');
-  const select = key=>{
+  const select = (key,tour=false)=>{
     renderRecord(scroll,key);
     if(kind==='event'){
       const prose=scroll.querySelector('.prose'),title=prose.querySelector('h2');
@@ -3424,12 +3438,12 @@ function populate(view,kind) {
       if(i>0) pager.append(action('‹ '+topic.records[eventKeys[i-1]].title,()=>routes.event(eventKeys[i-1])));
       if(i+1<eventKeys.length) pager.append(action(topic.records[eventKeys[i+1]].title+' ›',()=>routes.event(eventKeys[i+1]),'chip next'));
       pager.scrollTop=0;
-      root.showEventMap?.(key);
+      if(!tour) root.showEventMap?.(key);
     }
     if(kind==='term') view.classList.toggle('noMap',!topic.records[key].map);
     for(const button of list.children) button.setAttribute('aria-pressed',button.dataset.key===key);
     // On phones the tab is one scrolling page: go back up to the new event if the reader is past its start.
-    if(kind==='event'&&phone.matches) showTop(view,view.querySelector('.columns'));
+    if(kind==='event'&&phone.matches&&!tour) showTop(view,view.querySelector('.columns'));
     locationSelection(kind,key);
   };
   routes[kind]=select;
@@ -3460,6 +3474,12 @@ function mountContent() {
   // Each tab's map reports its date to the timeline above it.
   views[0].timeline=full;
   views[3].timeline=mini;
+  // Playback: the main tab follows with its article; the textbook stays on the passage being read.
+  views[0].tour={events:full.events,show:key=>{
+    // Replaces the history entry, so Back does not step through every event of a playback.
+    locationAction(()=>{full.follow(key);choose(key,true)},true);
+  }};
+  views[3].tour={events:mini.events,show:mini.follow};
   routes.event=key=>locationAction(()=>{full.reveal(key);choose(key)});
   previews();
   if(topic.sidebar) openRecord(views[0],'person:'+topic.sidebar);
@@ -4172,19 +4192,25 @@ function sceneController(data,geometry,state,panels,clock,render){
     state.scene=null;
     state.locator=false;
   };
+  const sceneDate=key=>topic.scenes?.[key.slice(6)]?.date||atlasDay(topic.records[key].date);
+  state.sceneDay=key=>{
+    const date=sceneDate(key);
+    const day=date.length===4?date+'-01-01':date.length===7?date+'-01':date;
+    return day<data.first?data.first:day>data.last?data.last:day;
+  };
   // keep: apply the new date, borders and layers, but leave the camera where the reader put it.
-  state.selectScene=(key,keep=false)=>{
+  // tour: shown by playback, which goes on, keeps open menus and never opens a battle map.
+  state.selectScene=(key,keep=false,tour=false)=>{
     const wasLocator=state.locator, compare=keep&&state.compare;
-    clock.stop();
+    if(!tour) clock.stop();
     state.clearScene();
     state.compare=compare;
-    const event=topic.records[key];
     const scene=topic.scenes?.[key.slice(6)]||{};
-    const date=scene.date||atlasDay(event.date);
+    const date=sceneDate(key);
     const day=date.length===4?date+'-01-01':date.length===7?date+'-01':date;
-    state.day=day<data.first?data.first:day>data.last?data.last:day;
-    state.scene={...scene,key,day,date};
-    state.war=key.slice(6);
+    state.day=state.sceneDay(key);
+    state.scene={...scene,key,day,date,tour};
+    state.war=tour?undefined:key.slice(6);
     const campaign=topic.campaigns?.[state.war];
     // A battle layer the reader switched off stays off; the battle button brings it back.
     state.limited=state.overview=!!campaign&&state.military;
@@ -4208,7 +4234,7 @@ function sceneController(data,geometry,state,panels,clock,render){
     state.homeView=state.locator?[450,geometry.height/2,1]:[x,y,focus[2]];
     for(const panel of panels) {
       const hold=keep||panel.locked;
-      panel.dismiss();
+      if(!tour) panel.dismiss();
       // The schematic locator needs its own framing; the reader's view returns afterwards.
       if(state.locator){
         if(!hold) delete panel.kept;
@@ -4602,9 +4628,10 @@ function mapDates(data,raw){
 
 function mapPlayback(data,state,panels,render){
   state.delay=1800;
-  let timer,owner;
+  let timer,frame,owner;
   function stop(){
     clearTimeout(timer);
+    cancelAnimationFrame(frame);
     owner?.playing(false);
     owner=null;
   }
@@ -4621,6 +4648,11 @@ function mapPlayback(data,state,panels,render){
     owner=panel;
     panel.playing(true);
     const campaign=state.limited&&campaignAt(state.day,state);
+    // Outside a campaign or comparison, play tours the events; battle maps inside the text keep their dates.
+    // A map without its own timeline (the terms tab) tours the main one.
+    const source=!campaign&&!state.compare&&data.edition&&panel.main&&
+      (panel.box.closest('article').tour||root.querySelector('#view0').tour);
+    if(source && tour(panel,source)) return;
     const dates=campaign?campaign.stages.map(s=>s[0]):mapDates(data,state.raw);
     let i=state.overview?0:dates.findIndex(d=>d>state.day);
     if(i<0) i=0;
@@ -4634,6 +4666,45 @@ function mapPlayback(data,state,panels,render){
       else timer=setTimeout(next,state.delay);
     }
     timer=setTimeout(next,state.delay);
+  }
+  // Glides the date to each event in turn and pauses on it; the playback speed sets the pause.
+  function tour(panel,source){
+    const stops=source.events().map(key=>({key,day:state.sceneDay(key)})).sort((a,b)=>a.day.localeCompare(b.day));
+    if(!stops.length) return false;
+    const at=stops.findIndex(s=>s.key===state.scene?.key && s.day===state.day);
+    let i=at<0?stops.findIndex(s=>s.day>state.day):at+1;
+    if(i<0||i===stops.length) i=0;
+    const hidden=()=>!panel.box.offsetHeight||document.hidden;
+    function arrive(){
+      const {key}=stops[i++];
+      source.show(key);
+      state.selectScene(key,false,true);
+      if(i===stops.length) stop();
+      else timer=setTimeout(travel,state.delay);
+    }
+    function travel(){
+      if(hidden()) return stop();
+      const from=Date.parse(state.day),to=Date.parse(stops[i].day);
+      // Longer for a bigger gap, within limits. Going back to the start is a plain jump.
+      if(!(to>from)) return arrive();
+      const length=Math.min(1500,400+(to-from)/mapDay*3);
+      state.clearScene();
+      state.war=undefined;
+      state.limited=state.overview=false;
+      let began;
+      function step(now){
+        if(hidden()) return stop();
+        began??=now;
+        const part=Math.max(0,(now-began)/length);
+        if(part>=1) return arrive();
+        state.day=new Date(from+(to-from)*part).toISOString().slice(0,10);
+        render();
+        frame=requestAnimationFrame(step);
+      }
+      frame=requestAnimationFrame(step);
+    }
+    travel();
+    return true;
   }
   document.addEventListener('visibilitychange',()=>{if(document.hidden) stop()});
   root.addEventListener('click',e=>{if(owner && !owner.box.offsetHeight) stop()});
@@ -4727,7 +4798,13 @@ function mapTimeBar(panel,data,state,clock){
   const heading=node('div','campaignHeading');
   bar.append(heading,play,slider,year);
   panel.box.prepend(bar,picker);
+  // Names the event that playback is paused on.
+  const tourCaption=node('div','tourCaption');
+  panel.box.append(tourCaption);
   panel.time=()=>{
+    const toured=state.scene?.tour&&topic.records[state.scene.key];
+    tourCaption.hidden=!toured;
+    if(toured) tourCaption.replaceChildren(node('span','',dateLabel(toured.date)),node('strong','',toured.title));
     bar.hidden=!panel.visible('slider');
     const campaign=state.limited&&campaignAt(state.day,state);
     panel.box.classList.toggle('narrowCampaign',!!campaign);
@@ -5187,6 +5264,25 @@ function mountMap(data) {
     mountMapGroup(data,geometry,'#'+holder.id,false)('event:'+holder.dataset.event);
   }
   root.bookScene=mountMapGroup(data,geometry,'.bookMap',false,prefs);
+  playKey();
+}
+
+// Space plays and pauses the map in view. Controls outside the map and timeline keep their own use of it.
+function playKey(){
+  document.addEventListener('keydown',e=>{
+    if(e.key!==' '||e.defaultPrevented||e.repeat||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey) return;
+    const view=root.querySelector('article:not([hidden])'), target=e.target;
+    if(!view||!(target instanceof Element)||document.querySelector('dialog:modal')) return;
+    if(target.isContentEditable||target.closest('input:not(.mapSlider),textarea,select')) return;
+    if(target.closest('button,a,summary,[role=button],[role=option],[role=separator]')
+      &&!target.closest('.mapPlay,.mark,[role=tab]')) return;
+    // In the textbook space scrolls the text, unless the map has the focus.
+    if(view.id==='view3'&&!target.closest('.bookMap')) return;
+    const play=view.querySelector('.map .mapPlay, .bookMap .mapPlay');
+    if(!play?.closest('.mapViewport').offsetHeight) return;
+    e.preventDefault();
+    play.click();
+  });
 }
 
 function mountMapGroup(data,geometry,selector,lockable,prefs){

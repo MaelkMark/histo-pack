@@ -76,3 +76,7 @@
  .narrowCampaign .mapPicker{inset:2px;max-height:none}
  .narrowCampaign .warCaption{display:none}
 }
+.tourCaption{position:absolute;top:12px;left:50%;transform:translateX(-50%);z-index:1;width:max-content;max-width:calc(100% - 220px);padding:6px 12px;border:1px solid var(--rule);border-radius:8px;background:#120f0bf5;font:12px var(--ui);color:var(--muted);text-align:center;pointer-events:none}
+.tourCaption strong{display:block;color:var(--person);font-size:14px}
+.locatorBadge:not([hidden])~.tourCaption{top:52px}
+@container (width < 640px){.tourCaption{top:52px;max-width:calc(100% - 20px)}}

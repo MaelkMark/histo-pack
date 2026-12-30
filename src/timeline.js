@@ -286,6 +286,16 @@ function mountTimeline(view,data,compact,select) {
   phone.addEventListener('change',()=>{fit=null;forced=true;zoomed=false;left=first;span=last-first;draw(true)});
   draw(true);
   return {
+    events:()=>visible.flatMap(group=>group.events.map(e=>e.key)),
+    // Marks the event without changing the zoom, and scrolls its row into sight.
+    follow(key){
+      selected=key;
+      draw();
+      const mark=canvas.querySelector('.mark[data-key="'+key+'"]');
+      if(!mark) return;
+      const at=mark.getBoundingClientRect(),box=scroller.getBoundingClientRect();
+      if(at.top<box.top||at.bottom>box.bottom) scroller.scrollTop+=at.top-box.top-scroller.clientHeight/2;
+    },
     // Only a new date moves the view, so the reader can still pan away from the line.
     markDate(date){
       const next=instant(date);

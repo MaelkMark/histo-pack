@@ -20,6 +20,25 @@ function mountMap(data) {
     mountMapGroup(data,geometry,'#'+holder.id,false)('event:'+holder.dataset.event);
   }
   root.bookScene=mountMapGroup(data,geometry,'.bookMap',false,prefs);
+  playKey();
+}
+
+// Space plays and pauses the map in view. Controls outside the map and timeline keep their own use of it.
+function playKey(){
+  document.addEventListener('keydown',e=>{
+    if(e.key!==' '||e.defaultPrevented||e.repeat||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey) return;
+    const view=root.querySelector('article:not([hidden])'), target=e.target;
+    if(!view||!(target instanceof Element)||document.querySelector('dialog:modal')) return;
+    if(target.isContentEditable||target.closest('input:not(.mapSlider),textarea,select')) return;
+    if(target.closest('button,a,summary,[role=button],[role=option],[role=separator]')
+      &&!target.closest('.mapPlay,.mark,[role=tab]')) return;
+    // In the textbook space scrolls the text, unless the map has the focus.
+    if(view.id==='view3'&&!target.closest('.bookMap')) return;
+    const play=view.querySelector('.map .mapPlay, .bookMap .mapPlay');
+    if(!play?.closest('.mapViewport').offsetHeight) return;
+    e.preventDefault();
+    play.click();
+  });
 }
 
 function mountMapGroup(data,geometry,selector,lockable,prefs){

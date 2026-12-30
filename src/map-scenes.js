@@ -28,19 +28,25 @@ function sceneController(data,geometry,state,panels,clock,render){
     state.scene=null;
     state.locator=false;
   };
+  const sceneDate=key=>topic.scenes?.[key.slice(6)]?.date||atlasDay(topic.records[key].date);
+  state.sceneDay=key=>{
+    const date=sceneDate(key);
+    const day=date.length===4?date+'-01-01':date.length===7?date+'-01':date;
+    return day<data.first?data.first:day>data.last?data.last:day;
+  };
   // keep: apply the new date, borders and layers, but leave the camera where the reader put it.
-  state.selectScene=(key,keep=false)=>{
+  // tour: shown by playback, which goes on, keeps open menus and never opens a battle map.
+  state.selectScene=(key,keep=false,tour=false)=>{
     const wasLocator=state.locator, compare=keep&&state.compare;
-    clock.stop();
+    if(!tour) clock.stop();
     state.clearScene();
     state.compare=compare;
-    const event=topic.records[key];
     const scene=topic.scenes?.[key.slice(6)]||{};
-    const date=scene.date||atlasDay(event.date);
+    const date=sceneDate(key);
     const day=date.length===4?date+'-01-01':date.length===7?date+'-01':date;
-    state.day=day<data.first?data.first:day>data.last?data.last:day;
-    state.scene={...scene,key,day,date};
-    state.war=key.slice(6);
+    state.day=state.sceneDay(key);
+    state.scene={...scene,key,day,date,tour};
+    state.war=tour?undefined:key.slice(6);
     const campaign=topic.campaigns?.[state.war];
     // A battle layer the reader switched off stays off; the battle button brings it back.
     state.limited=state.overview=!!campaign&&state.military;
@@ -64,7 +70,7 @@ function sceneController(data,geometry,state,panels,clock,render){
     state.homeView=state.locator?[450,geometry.height/2,1]:[x,y,focus[2]];
     for(const panel of panels) {
       const hold=keep||panel.locked;
-      panel.dismiss();
+      if(!tour) panel.dismiss();
       // The schematic locator needs its own framing; the reader's view returns afterwards.
       if(state.locator){
         if(!hold) delete panel.kept;
