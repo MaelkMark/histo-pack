@@ -124,7 +124,6 @@ function mapTimeBar(panel,data,state,clock){
       slider.onlostpointercapture=null;
       state.scrubbing=false;
       if(state.day===initial && state.scene) return;
-      if(state.military && campaignAt(state.day,state)) state.limited=true;
       clock.change(state.day,state.overview);
     };
   };

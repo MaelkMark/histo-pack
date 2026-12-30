@@ -13,16 +13,18 @@ for(const file of ['campaign','atlas','map-scenes']){
     .replace(/^import .*$/gm,''),context);
 }
 
-test('overlapping event and full-range scrubbing suppress campaign art',()=>{
-  const state={military:true,day:'1953-03-05',scene:{key:'event:city'}};
+test('campaign art appears only for the selected battle event',()=>{
+  const state={military:true,day:'1953-03-05'};
+  assert.ok(!context.activeWar(state),'a date alone does not bring up a war');
+  state.war='city';
   assert.ok(!context.activeWar(state));
-  state.scene.key='event:war';
+  state.war='war';
   assert.ok(context.activeWar(state));
-  state.scene=null;
+  state.day='1960-01-01';
+  assert.ok(!context.activeWar(state));
+  state.day='1953-03-05';
   state.scrubbing=true;
   assert.ok(!context.activeWar(state));
-  state.scrubbing=false;
-  assert.ok(context.activeWar(state));
 });
 
 test('world map gives a small country interior label candidates',()=>{

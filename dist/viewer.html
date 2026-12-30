@@ -3655,20 +3655,16 @@ const warIcons={
   "star": "<svg aria-hidden=\"true\" fill=\"currentColor\" width=\"14\" height=\"14\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 576 512\"><path fill=\"currentColor\" d=\"M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z\"/></svg>"
 };
 
-// Wars overlap: the one last selected wins over any other covering the same day.
+// Only the war of the event selected on the timeline: a date alone never brings up a battle map.
 function campaignAt(day,state){
-  const covers=c=>c&&c.stages[0][0]<=day&&day<=c.stages.at(-1)[0];
-  const own=topic.campaigns?.[state?.war];
-  return covers(own)?own:Object.values(topic.campaigns||{}).find(covers);
+  const c=topic.campaigns?.[state?.war];
+  return c && c.stages[0][0]<=day && day<=c.stages.at(-1)[0] ? c : undefined;
 }
 function warStage(c,day){
   return c.stages.findLastIndex(([date])=>date<=day);
 }
 function activeWar(state){
-  if(!state.military || state.scrubbing) return;
-  if(!state.scene) return campaignAt(state.day,state);
-  const c=topic.campaigns?.[state.scene.key.slice(6)];
-  return c && c.stages[0][0]<=state.day && state.day<=c.stages.at(-1)[0] ? c : undefined;
+  return state.military && !state.scrubbing ? campaignAt(state.day,state) : undefined;
 }
 // Month and day within one year; year and month once a war spans several.
 function siteDate(site,campaign){
@@ -3721,7 +3717,7 @@ function campaignControls(panel,state,clock,render){
     else glide(legend,fold,()=>panel.camera.paint());
     legend.open=state.warOpen;
     head.setAttribute('aria-expanded',state.warOpen);
-    if(!state.scrubbing) range.hidden=!campaignAt(state.day,state)||!!(state.scene&&!topic.campaigns?.[state.scene.key.slice(6)]);
+    if(!state.scrubbing) range.hidden=!campaignAt(state.day,state);
     range.textContent=state.limited?tr('Teljes','Full'):tr('Hadjárat','Campaign');
     range.title=state.limited?tr('Teljes időszak','Full range'):tr('Csak a hadjárat','Campaign only');
     caption.hidden=!c||state.compare;
@@ -4667,7 +4663,6 @@ function mapTimeBar(panel,data,state,clock){
       slider.onlostpointercapture=null;
       state.scrubbing=false;
       if(state.day===initial && state.scene) return;
-      if(state.military && campaignAt(state.day,state)) state.limited=true;
       clock.change(state.day,state.overview);
     };
   };

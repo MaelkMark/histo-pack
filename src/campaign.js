@@ -1,19 +1,15 @@
 import "./war-icons.js";
 
-// Wars overlap: the one last selected wins over any other covering the same day.
+// Only the war of the event selected on the timeline: a date alone never brings up a battle map.
 function campaignAt(day,state){
-  const covers=c=>c&&c.stages[0][0]<=day&&day<=c.stages.at(-1)[0];
-  const own=topic.campaigns?.[state?.war];
-  return covers(own)?own:Object.values(topic.campaigns||{}).find(covers);
+  const c=topic.campaigns?.[state?.war];
+  return c && c.stages[0][0]<=day && day<=c.stages.at(-1)[0] ? c : undefined;
 }
 function warStage(c,day){
   return c.stages.findLastIndex(([date])=>date<=day);
 }
 function activeWar(state){
-  if(!state.military || state.scrubbing) return;
-  if(!state.scene) return campaignAt(state.day,state);
-  const c=topic.campaigns?.[state.scene.key.slice(6)];
-  return c && c.stages[0][0]<=state.day && state.day<=c.stages.at(-1)[0] ? c : undefined;
+  return state.military && !state.scrubbing ? campaignAt(state.day,state) : undefined;
 }
 // Month and day within one year; year and month once a war spans several.
 function siteDate(site,campaign){
@@ -66,7 +62,7 @@ function campaignControls(panel,state,clock,render){
     else glide(legend,fold,()=>panel.camera.paint());
     legend.open=state.warOpen;
     head.setAttribute('aria-expanded',state.warOpen);
-    if(!state.scrubbing) range.hidden=!campaignAt(state.day,state)||!!(state.scene&&!topic.campaigns?.[state.scene.key.slice(6)]);
+    if(!state.scrubbing) range.hidden=!campaignAt(state.day,state);
     range.textContent=state.limited?tr('Teljes','Full'):tr('Hadjárat','Campaign');
     range.title=state.limited?tr('Teljes időszak','Full range'):tr('Csak a hadjárat','Campaign only');
     caption.hidden=!c||state.compare;
