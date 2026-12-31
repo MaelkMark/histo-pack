@@ -6,10 +6,10 @@ The agent writes only the content (Markdown and JSON). A prebuilt viewer and Pyt
 
 ![The timeline, map and article view](docs/screenshot.png)
 
-**Try it:** download an example document and open it in Chrome:
+**Try it:** open an example in your browser from the [demo page](https://maelkmark.github.io/histo-pack/), or download it to use offline:
 
-- [Norman Conquest](https://github.com/MaelkMark/histo-pack/releases/latest/download/norman-conquest.html) (English)
-- [Cold War](https://github.com/MaelkMark/histo-pack/releases/latest/download/cold-war.html) (Hungarian, comprehensive, about 11 MB)
+- [Norman Conquest](https://maelkmark.github.io/histo-pack/norman-conquest) (English) · [download](https://github.com/MaelkMark/histo-pack/releases/latest/download/norman-conquest.html)
+- [Cold War](https://maelkmark.github.io/histo-pack/cold-war) (Hungarian, comprehensive, about 11 MB) · [download](https://github.com/MaelkMark/histo-pack/releases/latest/download/cold-war.html)
 
 ## What you get
 

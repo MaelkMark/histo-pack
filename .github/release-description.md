@@ -1,3 +1,5 @@
+**Try it in your browser:** [Norman Conquest](https://maelkmark.github.io/histo-pack/norman-conquest) (English) · [Cold War](https://maelkmark.github.io/histo-pack/cold-war) (Hungarian, about 11 MB)
+
 ## Which file to download
 
 **Most people need only `histo-pack.skill` or `histo-pack.zip`.** The two have identical contents, so pick the one your tool accepts.
