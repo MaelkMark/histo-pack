@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Example history documents built with histo-pack: interactive timelines, historical maps, articles and tests.">
+<title>histo-pack demos</title>
+<style>
+  :root { color-scheme: dark; --paper:#1b1712; --panel:#241e17; --ink:#e8dcc3; --brass:#c9a14a; --muted:#b3a283; --edge:#3a3025; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.6 system-ui, sans-serif; }
+  main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem; }
+  h1, h2 { font-family: Georgia, serif; line-height: 1.25; }
+  h1 { margin: 0 0 .5rem; color: var(--brass); }
+  h2 { margin: 0 0 .25rem; font-size: 1.35rem; }
+  p { margin: 0; }
+  a { color: var(--brass); }
+  ul { list-style: none; margin: 2rem 0; padding: 0; display: grid; gap: 1rem; }
+  li a { display: block; padding: 1.25rem; background: var(--panel); border: 1px solid var(--edge); border-radius: 8px; color: var(--ink); text-decoration: none; }
+  li a:hover, li a:focus-visible { border-color: var(--brass); }
+  li p, footer { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>histo-pack demos</h1>
+  <p>Example documents made with histo-pack, an agent skill that turns a history topic into one HTML file with a timeline, a map, articles and a test.</p>
+
+  <ul>
+    <li>
+      <a href="norman-conquest">
+        <h2>The Norman Conquest · 1066</h2>
+        <p>English · a short overview</p>
+      </a>
+    </li>
+    <li>
+      <a href="cold-war">
+        <h2 lang="hu">A hidegháború · 1943–1991</h2>
+        <p>Hungarian · comprehensive, a large download of about 11 MB</p>
+      </a>
+    </li>
+  </ul>
+
+  <footer>
+    <a href="https://github.com/MaelkMark/histo-pack">Source code and installation on GitHub</a>
+  </footer>
+</main>
+</body>
+</html>

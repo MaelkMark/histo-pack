@@ -1,0 +1,67 @@
+name: Publish demos
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Cache atlas data
+        uses: actions/cache@v6
+        with:
+          path: |
+            .review/CShapes-2.0.csv
+            .cache
+          key: atlas-${{ hashFiles('atlas/source.json', 'tools/make_atlas.py') }}
+
+      - name: Prepare atlas data
+        run: |
+          if [ -f .review/CShapes-2.0.csv ]; then
+            python tools/prepare_atlas.py
+          else
+            python tools/prepare_atlas.py --download
+          fi
+
+      # Every folder in examples/ becomes <name>.html, served at /histo-pack/<name>.
+      - name: Build the demos
+        run: |
+          mkdir -p site
+          cp .github/pages/index.html site/
+          for folder in examples/*/; do
+            name=$(basename "$folder")
+            python tools/bundle.py "$folder" "site/$name.html"
+          done
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
