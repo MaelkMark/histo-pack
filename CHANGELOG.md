@@ -7,7 +7,7 @@ This project follows [Semantic Versioning](https://semver.org/).
 ### Textbook
 
 - The Textbook tab now follows your reading within a section: the map shows the last event mentioned above a faint reading line near the top of the text, and that mention is highlighted. Within a paragraph, mentions from the years of the section's event take priority over looks back or ahead.
-- A textbook paragraph can now name the event it is about (`{event:id}`). The map and the date line show it while you read that paragraph.
+- A textbook paragraph can now name the event it is about (`{event:id}`). The map and the date line show it while you read that paragraph. The Cold War and Norman Conquest examples use it.
 - Opening an event from the timeline no longer pauses following; dragging or zooming it still does.
 - A new Compact timeline switch, on by default. Turn it off to see event labels on the timeline, as on the Timeline tab; the zoom, position and height stay the same.
 - Resume sync and following the text no longer reset the zoom of the timeline. The highlighted period is centred, and the timeline zooms out only if the period does not fit.

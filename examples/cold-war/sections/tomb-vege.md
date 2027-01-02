@@ -2,11 +2,11 @@
 
 Mi marad egy szövetségből, ha tagjai már nem akarnak benne lenni?
 
-[[country:hungary|Magyarország]] és a [[country:szu|Szovjetunió]] 1990. március 10-én Moszkvában egyezményt írt alá a szovjet csapatok kivonásáról, **1991. június 30-i** végső határidővel. Az utolsó katona, **Viktor Silov** altábornagy 1991. június 19-én **Záhonynál** lépte át a határt. A [[event:szovjet-csapatkivonas-1991|csapatkivonás]] az ország szuverenitásának helyreállítását jelentette, ezt a [[event:magyar-forradalom|1956-os forradalom]] még nem érhette el.
+{event:szovjet-csapatkivonas-1991} [[country:hungary|Magyarország]] és a [[country:szu|Szovjetunió]] 1990. március 10-én Moszkvában egyezményt írt alá a szovjet csapatok kivonásáról, **1991. június 30-i** végső határidővel. Az utolsó katona, **Viktor Silov** altábornagy 1991. június 19-én **Záhonynál** lépte át a határt. A [[event:szovjet-csapatkivonas-1991|csapatkivonás]] az ország szuverenitásának helyreállítását jelentette, ezt a [[event:magyar-forradalom|1956-os forradalom]] még nem érhette el.
 
-1991 februárjában Budapesten döntöttek a [[event:varsoi-szerzodes|Varsói Szerződés]] katonai szervezetének megszüntetéséről, július 1-jén Prágában pedig a [[event:varsoi-szerzodes-megszunese|szövetség egésze megszűnt]]. A [[event:kgst-cocom|KGST]] is feloszlott.
+{event:varsoi-szerzodes-megszunese} 1991 februárjában Budapesten döntöttek a [[event:varsoi-szerzodes|Varsói Szerződés]] katonai szervezetének megszüntetéséről, július 1-jén Prágában pedig a [[event:varsoi-szerzodes-megszunese|szövetség egésze megszűnt]]. A [[event:kgst-cocom|KGST]] is feloszlott.
 
-A fegyverzetet is csökkentették. 1991. július 31-én Moszkvában [[person:bush|Bush]] és [[person:gorbacsov|Gorbacsov]] aláírta a [[event:start-1|START–I]] szerződést: mindkét fél legfeljebb **1600** hordozóeszközt és **6000** beszámított robbanófejet tarthatott meg. A szerződés 1994-ben lépett hatályba.
+{event:start-1} A fegyverzetet is csökkentették. 1991. július 31-én Moszkvában [[person:bush|Bush]] és [[person:gorbacsov|Gorbacsov]] aláírta a [[event:start-1|START–I]] szerződést: mindkét fél legfeljebb **1600** hordozóeszközt és **6000** beszámított robbanófejet tarthatott meg. A szerződés 1994-ben lépett hatályba.
 
 ![[table:tv-1991]]
 

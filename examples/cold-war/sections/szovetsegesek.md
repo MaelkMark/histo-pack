@@ -2,9 +2,9 @@
 
 Miért fordult egymás ellen két olyan hatalom, amely együtt győzte le Hitlert?
 
-A második világháborúban az [[country:usa|Egyesült Államok]], [[country:nbr|Nagy-Britannia]] és a [[country:szu|Szovjetunió]] szövetségben harcolt. Legfőbb vezetőik háromszor ültek tárgyalóasztalhoz a jövőről: először a [[event:teherani-konferencia|teheráni konferencián]], majd a [[event:jaltai-konferencia|jaltai konferencián]], végül a [[event:potsdami-konferencia|potsdami konferencián]].
+{event:jaltai-konferencia} A második világháborúban az [[country:usa|Egyesült Államok]], [[country:nbr|Nagy-Britannia]] és a [[country:szu|Szovjetunió]] szövetségben harcolt. Legfőbb vezetőik háromszor ültek tárgyalóasztalhoz a jövőről: először a [[event:teherani-konferencia|teheráni konferencián]], majd a [[event:jaltai-konferencia|jaltai konferencián]], végül a [[event:potsdami-konferencia|potsdami konferencián]].
 
-A közös ellenség eltűnésével előtérbe kerültek az ellentétek. A szovjet vezetés baráti kormányokkal vett biztonsági övezetet akart a határai mentén. A nyugatiak szabad választásokat vártak. A kettő Lengyelországban nem volt egyszerre teljesíthető.
+{event:jaltai-konferencia} A közös ellenség eltűnésével előtérbe kerültek az ellentétek. A szovjet vezetés baráti kormányokkal vett biztonsági övezetet akart a határai mentén. A nyugatiak szabad választásokat vártak. A kettő Lengyelországban nem volt egyszerre teljesíthető.
 
 ![[remember:felelos]]
 

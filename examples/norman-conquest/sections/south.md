@@ -1,6 +1,6 @@
 {"title": "Hastings and after", "chapter": "The year of three battles", "order": 2, "event": "invasion", "sources": ["hastings", "william", "conquest", "domesday-book"]}
 
-Three days after the victory in the north, [[person:william|William]] landed on the south coast. Harold had to turn round and march the length of the country again.
+{event:invasion} Three days after the victory in the north, [[person:william|William]] landed on the south coast. Harold had to turn round and march the length of the country again.
 
 ![[battle-map:campaign]]
 
@@ -8,7 +8,7 @@ Three days after the victory in the north, [[person:william|William]] landed on 
 
 ## The battle
 
-The English [[term:shield-wall|shield wall]] held a slope near Hastings for most of the day. The Normans attacked with archers, foot soldiers and horsemen. Harold’s death at last broke the English resistance.
+{event:invasion} The English [[term:shield-wall|shield wall]] held a slope near Hastings for most of the day. The Normans attacked with archers, foot soldiers and horsemen. Harold’s death at last broke the English resistance.
 
 ![[figure:tapestry]]
 

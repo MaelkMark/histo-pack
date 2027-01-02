@@ -1,10 +1,10 @@
 {"title": "One throne, three claimants", "chapter": "The year of three battles", "order": 1, "event": "stamford-bridge", "sources": ["conquest", "harold", "stamford"]}
 
-When [[event:edward-dies|Edward the Confessor died]] in January 1066, he left no son. **Who had the right to rule England?** Three men were ready to fight over the answer.
+{event:edward-dies} When [[event:edward-dies|Edward the Confessor died]] in January 1066, he left no son. **Who had the right to rule England?** Three men were ready to fight over the answer.
 
 ![[table:claims]]
 
-[[person:harold|Harold Godwinson]] was already on the spot and had the support of the [[term:witan|Witan]]. His opponents abroad rejected the choice.
+{event:edward-dies} [[person:harold|Harold Godwinson]] was already on the spot and had the support of the [[term:witan|Witan]]. His opponents abroad rejected the choice.
 
 ![[family-tree:godwin]]
 
