@@ -1,4 +1,4 @@
-.chronology{position:absolute;inset:0;overflow:hidden;font:400 12px var(--ui);user-select:none;touch-action:none;cursor:grab}
+.chronology{isolation:isolate;position:absolute;inset:0;overflow:hidden;font:400 12px var(--ui);user-select:none;touch-action:none;cursor:grab}
 .chronology.excerpt{top:26px}
 :not(.folding)>.strip.closed .chronology{visibility:hidden}
 .chronology::before{content:"";position:absolute;inset:2px auto 2px 0;width:var(--gutter);border-radius:4px;background:#33291b}
@@ -13,10 +13,11 @@
 .yearLine,.chapterRange{position:absolute;top:0;bottom:2px;border-left:1px solid var(--edge)}
 .chapterRange{border:1px dashed var(--brass);background:#c9a14a24;border-radius:8px}
 .lane{border-top:1px solid var(--edge)}
-.dateCursor{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--brass);opacity:.6;pointer-events:none}
+.dateCursor{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--brass);opacity:.6;pointer-events:none;z-index:1}
+.mark{z-index:2}
 /* A halo in the background colour breaks the date line around any text it crosses. */
 .markText,.tick{text-shadow:0 0 2px #211b14,0 0 2px #211b14,0 0 3px #211b14}
-.timeAxis .tick{z-index:1}
+.timeAxis .tick{z-index:2}
 .category{display:block;line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:24px;padding-right:4px;font-weight:600}
 .mini .category{line-height:12px}
 .category::before{content:"";position:absolute;left:10px;top:50%;transform:translateY(-50%);width:8px;height:8px;border-radius:50%;background:var(--lane)}

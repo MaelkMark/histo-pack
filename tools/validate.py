@@ -231,6 +231,11 @@ def load(folder, *, memory_demo=False, atlas=None):
             if block['type']=='embed':
                 if not key.startswith('section:'):
                     report(file,block['line'],'EMBED','Not a section','Move this embed to a textbook section.')
+            if 'event' in block:
+                if key.startswith('section:'):
+                    reference('event',block['event'],file,block['line'])
+                else:
+                    report(file,block['line'],'ANCHOR','Not a section','Remove {event:id}; only textbook paragraphs take it.')
             for link in links(block):
                 reference(link['kind'],link['target'],file,link['line'])
     if not any(k.startswith('event:') for k in records):

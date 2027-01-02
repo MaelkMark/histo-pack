@@ -68,7 +68,9 @@
 .tree .event{color:var(--event)}.tree .person{color:var(--person)}.tree .term{color:var(--term)}.tree .country{color:var(--country)}
 .tree .section{color:var(--brass)}
 .sheet h2 .chip{font:13px var(--ui);border:1px solid var(--rule);padding:4px 8px;color:var(--muted);border-radius:8px}
-.reader{container-type:inline-size}
+.reader{position:relative;container-type:inline-size}
+.readingLine{position:absolute;left:12px;right:12px;height:1px;z-index:1;background:var(--brass);opacity:.16;pointer-events:none}
+.sheet .entity.event.driving{background:var(--highlight);border-bottom-style:solid}
 @container (min-width:620px){
   .sheet .figure{float:right;clear:none;width:33%;margin:0 0 14px 22px;padding:8px}
   .sheet .figure img{height:150px}

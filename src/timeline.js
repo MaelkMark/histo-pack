@@ -18,7 +18,7 @@ function mountTimeline(view,data,compact,select) {
   const scroller=node('div','timeRows');
   const canvas=node('div','timeCanvas');
   scroller.append(canvas);
-  // The map's date. Placed here so it lies over the period bands but under the event rows.
+  // The map's date. It lies over the period bands and grid lines, but under the events and years.
   const cursor=node('i','dateCursor');
   cursor.hidden=true;
   chart.append(axis,cursor,scroller);
@@ -33,12 +33,13 @@ function mountTimeline(view,data,compact,select) {
   const measure=text=>widths.get(text)??widths.set(text,pen.measureText(text).width).get(text);
   const fullGutter=Math.max(112,...groups.map(g=>Math.min(230,Math.ceil(measure(g.name)*1.1)+36)));
   let gutter=fullGutter, origin=gutter+10;
-  let left=first, span=last-first, selected=topic.start?'event:'+topic.start:groups[0].events[0].key;
+  // The textbook's timeline selects nothing until the reader's position is known.
+  let left=first, span=last-first, selected=compact?null:topic.start?'event:'+topic.start:groups[0].events[0].key;
   const initial=selected;
   let visible=groups;
   let width=0;
   const project=t=>(t-left)*width/span;
-  let marked=null, follow=false, lineShown=true;
+  let marked=null, follow=false, lineShown=true, held=false;
   // The pan that keeps the date line clear of both edges, as far as the ends of the timeline allow.
   function followed(){
     const edge=span*.18;
@@ -308,19 +309,40 @@ function mountTimeline(view,data,compact,select) {
       const next=instant(date);
       if(next===marked) return;
       marked=next;
-      follow=true;
-      if(chart.clientWidth && width>0){
+      follow=!held;
+      if(follow && chart.clientWidth && width>0){
         if(followed()!==left) return draw();
         follow=false;
       }
       placeCursor();
     },
+    // While held, the date line moves but the view does not.
+    hold(on){held=on;if(on) follow=false},
+    // Brings the date line back into view after the view has moved elsewhere.
+    panToDate(){
+      if(held||marked===null) return;
+      follow=true;
+      if(chart.clientWidth && width>0){
+        if(followed()!==left) return draw();
+        follow=false;
+      }
+    },
+    // Selects an event, or none, without moving the view; only its row is scrolled into sight.
+    select(key){
+      selected=key;
+      for(const mark of canvas.querySelectorAll('.mark')) mark.setAttribute('aria-pressed',mark.dataset.instance===key);
+      const mark=key&&!held&&canvas.querySelector('.mark[data-key="'+key+'"]');
+      if(!mark) return;
+      const at=mark.getBoundingClientRect(),box=scroller.getBoundingClientRect();
+      if(at.top<box.top||at.bottom>box.bottom) scroller.scrollTop+=at.top-box.top-scroller.clientHeight/2;
+    },
     // keep: mark the event without moving the reader's position or zoom.
     reveal(key,keep=false){
       if(compact){const e=topic.records[key];focus=[parseInt(e.date),parseInt(e.end||e.date)]}
-      selected=key;
+      // In the textbook this only shades and centres the period; the reader does the selecting.
+      if(!compact) selected=key;
       if(!compact&&!visible.some(group=>group.events.some(e=>e.key===key))) view.closest('#viewer').querySelector('.resetTimeline').click();
-      selected=key;
+      if(!compact) selected=key;
       if(keep) return draw();
       if(compact){
         // The textbook keeps the reader's zoom: centre the highlighted range, zooming out only if it does not fit.
@@ -340,6 +362,7 @@ function mountTimeline(view,data,compact,select) {
           draw();
         }
       }
+      // The textbook scrolls to the section's row as well, though it does not select it.
       const mark=canvas.querySelector('.mark[data-key="'+key+'"]');
       if(mark) scroller.scrollTop+=mark.getBoundingClientRect().top-scroller.getBoundingClientRect().top-scroller.clientHeight/2;
     },

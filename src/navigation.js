@@ -99,7 +99,10 @@ function navigate(key){
   });
 }
 function closeSide(view){
-  view.querySelector('.sidebar')?.remove();
+  const side=view.querySelector('.sidebar');
+  if(!side) return;
+  side.remove();
+  view.sideChanged?.();
 }
 function openRecord(view,key,back=false,mapInfo=null){
   let side=view.querySelector('.sidebar');
@@ -138,6 +141,7 @@ function openRecord(view,key,back=false,mapInfo=null){
   else if(current.mapInfo) mapSidebar(body,current.key,current.mapInfo);
   else renderRecord(body,current.key,true);
   body.scrollTop=current.top;
+  view.sideChanged?.(current.key);
 }
 function previews(){
   const tip=node('div','linkTip');

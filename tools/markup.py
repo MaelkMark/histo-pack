@@ -3,6 +3,8 @@ import re
 
 LINK = re.compile(r'\[\[(event|term|person|country|url):([^\[\]|\s]+)\|([^\[\]|]+)\]\]')
 TOKEN = re.compile(LINK.pattern + r'|\*\*([^*]+)\*\*|\*([^*]+)\*|\[\[|\]\]')
+# The event a textbook paragraph is about, written before its text.
+ANCHOR = re.compile(r'\{event:([a-z0-9-]+)\}\s*')
 EMBED = re.compile(r'!\[\[(figure|table|chart|battle-map|family-tree|document|quiz|remember):([a-z0-9-]+)\]\]')
 
 
@@ -67,14 +69,23 @@ def parse(lines, error):
         elif text.startswith('## '):
             blocks.append(dict(type='heading', line=line, parts=inline(text[3:],line,error)))
         else:
+            anchor = ANCHOR.match(text)
+            if anchor:
+                text = text[anchor.end():]
             parts = inline(text,line,error)
             while i < len(lines):
                 extra = lines[i].strip()
                 if not extra or extra.startswith(('|','## ','![[')):
                     break
-                parts.extend([' ', *inline(extra,i+2,error)])
+                # A marker on its own line needs no space before the text.
+                parts.extend([*([' '] if parts else []), *inline(extra,i+2,error)])
                 i += 1
-            blocks.append(dict(type='paragraph',line=line,parts=parts))
+            if any(isinstance(part,str) and '{event:' in part for part in parts) or not parts:
+                error(line, 'ANCHOR', 'Misplaced or empty event marker', 'Put {event:id} at the start of the paragraph it describes.')
+            block = dict(type='paragraph',line=line,parts=parts)
+            if anchor:
+                block['event'] = anchor[1]
+            blocks.append(block)
     return blocks
 
 

@@ -33,6 +33,26 @@ class TopicTest(unittest.TestCase):
                 self.assertIn(lang+': Germany',errors[0]['message'])
                 self.assertNotIn('Hungarian',errors[0]['fix'])
 
+    def test_paragraph_event_markers(self):
+        def check(lines):
+            errors=[]
+            blocks=parse(lines,lambda line,code,*_: errors.append(code))
+            return blocks,errors
+        for lines in (['{event:test} Text'],['{event:test}','Text']):
+            blocks,errors=check(lines)
+            self.assertEqual((blocks[0]['event'],blocks[0]['parts'],errors),('test',['Text'],[]))
+        for lines in (['Text {event:test}'],['{event:test}']):
+            self.assertEqual(check(lines)[1],['ANCHOR'])
+        (self.root/'sections').mkdir()
+        section=self.root/'sections/s.md'
+        meta='{"title":"S","chapter":"C","order":1,"sources":["ref"]}\n'
+        for name,codes in [('test',[]),('missing',['REFERENCE'])]:
+            section.write_text(meta+'{event:'+name+'} Lead','utf8')
+            self.assertEqual([e['code'] for e in load(self.root)[1]],codes)
+        section.unlink()
+        self.file.write_text(self.text.replace('One','{event:test} One'),'utf8')
+        self.assertEqual([e['code'] for e in load(self.root)[1]],['ANCHOR'])
+
     def test_description_lengths(self):
         prefs=self.root/'preferences.json'
         for length,count in [('short',2),('medium',4),('long',6)]:

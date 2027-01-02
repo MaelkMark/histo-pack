@@ -121,6 +121,7 @@ function renderRecord(parent,key,compact=false) {
       const heading = b.type==='heading';
       const el = heading ? node('h3','ey') : node('p',['lead','drop'][paragraph++]);
       appendParts(el,b.parts);
+      if(b.event) el.dataset.event=b.event;
       if(el.classList.contains('drop') && !/^[\s\p{P}]*\p{L}/u.test(el.textContent)) el.classList.remove('drop');
       content.append(el);
     }
@@ -206,8 +207,9 @@ function mountContent() {
     compactSwitch.setAttribute('aria-pressed',on);
     mini.setCompact(on);
   };
-  // The map reports its date to the timeline above it; the textbook's small timeline shows no date line.
+  // Each map reports its date to the timeline above it.
   views[0].timeline=full;
+  views[3].timeline=mini;
   // Playback: the main tab follows with its article; the textbook stays on the passage being read.
   views[0].tour={events:full.events,show:key=>{
     // Replaces the history entry, so Back does not step through every event of a playback.

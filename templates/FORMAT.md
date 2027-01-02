@@ -5,6 +5,14 @@ Use sources.json and countries.json as objects keyed by id. Source entries conta
 One .md file per record in events/, people/, terms/ and sections/. Filename stem is its id: lowercase ASCII letters, digits and internal hyphens. First line: JSON object. See [field schema](schema.json); unlisted types are nonempty strings. Use dates YYYY, YYYY-MM or YYYY-MM-DD, negative years for BCE; no year zero. Use end only for intervals. Map is a boolean per term. Section order is a positive integer in reading order across the book.
 After metadata: blank-line-separated paragraphs. First paragraph is the lead. After the lead, events require 2/4/6 body paragraphs minimum for short/medium/long. preferences.json descriptions.length overrides length; default medium. No Markdown lists. Embeds work only in sections. Headings (##), tables and embeds do not count. Use **bold**, *italic*, and [[person:id|label]], [[country:id|label]], [[event:id|label]], [[term:id|label]], [[url:source-id|label]]. URL IDs resolve via sources.json; an absolute HTTP(S) URL also works. Use pipe tables with a header and --- divider. No raw HTML.
 Textbook embed syntax: ![[figure:id]], ![[table:id]], ![[chart:id]], ![[battle-map:id]], ![[family-tree:id]], ![[document:id]], ![[quiz:id]]. See [WORKBOOK.md](./WORKBOOK.md) for the register and Remember boxes.
+A textbook paragraph may name the event it is about: write {event:id} before its first word. While the reader is in that paragraph, the map and the timeline's date line show that event. Only sections accept the marker.
+
+```
+{event:poznan-gomulka} In June the workers of Poznań demanded bread and freedom.
+```
+
+Without a marker the viewer uses the event links in the text, and, within a paragraph, prefers those from the years of the section's event. Add a marker where that would mislead: the paragraph has no event link, it is about an event it does not link, or it is about a year outside the section event's years.
+
 ## Timeline
 Optional topic.json timeline: {"first":1918,"last":1941,"categories":["Politics","Economy"],"periods":[[1918,"Revolutions"],[1920,"Consolidation"]],"focus":[1920,1921]}. Bounds and focus are inclusive years, period starts are ordered. Bounds expand to include all events. Omit configuration for automatic bounds. Use the optional event field short for a compact label. Full titles remain in articles and previews. Omit end for a point. An interval includes its final day, month or year at the stated precision.
 Optional timeline.ticks: increasing years within the bounds for initial labels. Zoomed views calculate their own labels.

@@ -4,14 +4,27 @@ This project follows [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
-- Fixed: fill-in quizzes in the textbook needed Enter to be pressed twice, and the result of a checked answer disappeared when you left the field.
-- Playing a battle map from its overview now goes to the first step at once.
-- Pressing play with the map's date slider at its very end now starts the playback over at once.
-- Life spans is now at the top of the combined Filters menu shown in narrow windows.
-- The All option in the Categories and Countries filters of the timeline now toggles: it hides everything when all options are already checked, and checks all of them otherwise.
+### Textbook
+
+- The Textbook tab now follows your reading within a section: the map shows the last event mentioned above a faint reading line near the top of the text, and that mention is highlighted. Within a paragraph, mentions from the years of the section's event take priority over looks back or ahead.
+- A textbook paragraph can now name the event it is about (`{event:id}`). The map and the date line show it while you read that paragraph.
+- Opening an event from the timeline no longer pauses following; dragging or zooming it still does.
+- A new Compact timeline switch, on by default. Turn it off to see event labels on the timeline, as on the Timeline tab; the zoom, position and height stay the same.
+- Resume sync and following the text no longer reset the zoom of the timeline. The highlighted period is centred, and the timeline zooms out only if the period does not fit.
+- Fixed: fill-in quizzes needed Enter to be pressed twice, and the result of a checked answer disappeared when you left the field.
+
+### Timeline
+
+- The Textbook timeline now has a date line, and selects the event you are reading about, or the one open in the sidebar.
+- The date line is now drawn above the grid lines on both timelines.
 - A new Date line switch on the Timeline tab, on by default. Turn it off to hide the vertical line that marks the date of the map.
-- A new Compact timeline switch on the Textbook tab, on by default. Turn it off to see event labels on the timeline, as on the Timeline tab; the zoom, position and height stay the same.
-- Resume sync, and following the text on the Textbook tab, no longer reset the zoom of the timeline. The highlighted period is centred, and the timeline zooms out only if the period does not fit.
+- The All option in the Categories and Countries filters now toggles: it hides everything when all options are already checked, and checks all of them otherwise.
+- Life spans is now at the top of the combined Filters menu shown in narrow windows.
+
+### Map
+
+- Playing a battle map from its overview now goes to the first step at once.
+- Pressing play with the date slider at its very end now starts the playback over at once.
 
 ## 1.3.0
 

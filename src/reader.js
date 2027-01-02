@@ -69,6 +69,91 @@ function mountReader(view,scroll,keys,list){
   });
   studyTools(view,scroll);
   let current=-1;
+  // The event being read is the last one mentioned above a faint line near the top of the text.
+  // A paragraph that names its event ({event:id}) decides that by itself while the line is in it.
+  // Over the last screenful the line slides down, so that the final mentions can be reached too.
+  const line=node('i','readingLine');
+  line.setAttribute('aria-hidden',true);
+  scroll.parentElement.append(line);
+  let reading=null, driver=null, settle=0;
+  const textBlocks=()=>[...sheets[current].firstChild.querySelectorAll(':scope>:is(p,h3,table)')];
+  const linksIn=block=>[...block.querySelectorAll('.entity.event')];
+  // The page's period is the years of its event, as shaded on the timeline. A page without one has no limit.
+  function inPeriod(key){
+    const section=view.readEvent&&topic.records['event:'+view.readEvent];
+    if(!section) return true;
+    const item=topic.records[key], year=date=>parseInt(date,10);
+    return year(item.date)<=year(section.end||section.date)&&year(item.end||item.date)>=year(section.date);
+  }
+  function lineOffset(){
+    const height=scroll.clientHeight, distance=scroll.scrollHeight-height;
+    const slide=distance>1?clamp(1-(distance-scroll.scrollTop)/Math.min(distance,height),0,1):0;
+    return height*(.2+.8*slide);
+  }
+  function placeLine(){
+    line.hidden=current<0||!scroll.clientHeight||!textBlocks().some(block=>block.dataset.event||linksIn(block).length);
+    if(line.hidden) return;
+    const offset=Math.min(lineOffset(),scroll.clientHeight-1);
+    line.style.top=(scroll.offsetTop+offset)+'px';
+    // Below the last of the text, over the quizzes and other inserts, there is nothing to read.
+    const text=textBlocks().at(-1);
+    line.hidden=text.getBoundingClientRect().bottom<scroll.getBoundingClientRect().top+offset;
+  }
+  // What the line points at: an event key, and the link to highlight if the text has one.
+  function findReading(){
+    const limit=scroll.getBoundingClientRect().top+lineOffset();
+    const top=el=>el.getClientRects()[0]?.top;
+    const blocks=textBlocks();
+    const named=block=>{
+      const key='event:'+block.dataset.event;
+      return {key,link:linksIn(block).find(link=>link.dataset.target===key)};
+    };
+    // Nothing has been scrolled past yet.
+    if(scroll.scrollTop<4) return blocks[0]?.dataset.event?named(blocks[0]):null;
+    let found=null;
+    for(const block of blocks){
+      if(!(top(block)<=limit)) continue;
+      if(block.dataset.event){found=named(block);continue}
+      const links=linksIn(block), above=links.filter(link=>top(link)<=limit).at(-1);
+      if(!above) continue;
+      let link=above;
+      // A look back or ahead gives way to the nearest mention in the paragraph from the page's period.
+      // In a paragraph with none from that period, it stays.
+      if(!inPeriod(link.dataset.target)){
+        const distance=el=>Math.abs(top(el)-limit);
+        link=links.filter(el=>top(el)!==undefined&&inPeriod(el.dataset.target))
+          .sort((a,b)=>distance(a)-distance(b))[0]||above;
+      }
+      found={key:link.dataset.target,link};
+    }
+    return found;
+  }
+  function read(){
+    if(view.hidden||!scroll.clientHeight) return;
+    const found=findReading();
+    const before=reading||(view.readEvent&&'event:'+view.readEvent);
+    reading=found?.key||null;
+    const after=reading||(view.readEvent&&'event:'+view.readEvent);
+    mark(found?.link);
+    // A map the reader has touched stays as it is while scrolling.
+    if(after&&after!==before&&!touched.map) showScene(after);
+    view.sideChanged();
+  }
+  function mark(link){
+    driver?.classList.remove('driving');
+    driver=link;
+    if(!touched.map) driver?.classList.add('driving');
+  }
+  function showScene(key){
+    // Without map scenes there is no map date, so the timeline takes the event's own.
+    if(root.bookScene) root.bookScene(key,touched.map);
+    else view.mini?.markDate(topic.records[key].date);
+  }
+  // The timeline selects the event in the sidebar, or else the one being read.
+  view.sideChanged=()=>{
+    const side=view.querySelector('.sidebar')?.history.at(-1).key;
+    view.mini?.select(side?.startsWith('event:')?side:reading||(view.readEvent?'event:'+view.readEvent:null));
+  };
   // Phones show "In this section" at the end of the page, above the pager.
   function placeSection(){
     if(!phone.matches) return aside.append(section);
@@ -84,8 +169,14 @@ function mountReader(view,scroll,keys,list){
     const percent=Math.floor(100*meter.value/meter.max);
     progress.textContent=tr('Haladás','Progress')+': '+percent+'%';
   }
-  scroll.addEventListener('scroll',updateProgress);
-  const sizes=new ResizeObserver(updateProgress);
+  scroll.addEventListener('scroll',()=>{
+    updateProgress();
+    placeLine();
+    // Waits for the scrolling to pause, so that the map does not jump from event to event.
+    clearTimeout(settle);
+    settle=setTimeout(read,300);
+  });
+  const sizes=new ResizeObserver(()=>{updateProgress();placeLine()});
   for(const el of [scroll,...sheets]) sizes.observe(el);
   function activate(i){
     if(i===current) return;
@@ -102,6 +193,10 @@ function mountReader(view,scroll,keys,list){
       for(const k of members) related.append(entityLink(k,topic.records[k].title,'tag'));
     }
     view.readEvent=topic.records[keys[i]].event;
+    // A new section starts at its top, on its own event.
+    clearTimeout(settle);
+    reading=null;
+    placeLine();
     view.syncBook?.();
     locationSelection('section',keys[i]);
   }
@@ -140,18 +235,37 @@ function mountReader(view,scroll,keys,list){
   reset.insertAdjacentHTML('afterbegin',resetIcon);
   root.querySelectorAll('.tools')[3].prepend(resume,reset);
   view.syncBook=()=>{
-    if(!view.readEvent||!view.mini||view.hidden) return;
-    const key='event:'+view.readEvent;
-    view.mini.reveal(key,touched.timeline);
-    root.bookScene?.(key,touched.map);
+    if(!view.mini||view.hidden) return;
+    const found=findReading();
+    mark(found?.link);
+    reading=found?.key||null;
+    const section=view.readEvent&&'event:'+view.readEvent, key=reading||section;
+    view.mini.hold(touched.timeline);
+    // The shaded period is the section's; the date line shows where in it the reader is.
+    if(section) view.mini.reveal(section,touched.timeline);
+    if(key){
+      showScene(key);
+      view.mini.panToDate();
+    }
+    view.sideChanged();
   };
+  function hold(part){
+    touched[part]=true;
+    resume.hidden=false;
+    if(part==='map') driver?.classList.remove('driving');
+    else view.mini?.hold(true);
+  }
   function pause(e){
     const part=e.target.closest('.mapViewport,.chronology');
-    if(part&&!e.target.closest('.fold')){
-      touched[part.classList.contains('chronology')?'timeline':'map']=true;
-      resume.hidden=false;
-    }
+    if(!part||e.target.closest('.fold')) return;
+    // Opening an event from the timeline does not move it. Dragging still does, see below.
+    if(e.target.closest('.mark')&&e.type!=='wheel'&&
+      !(e.type==='keydown'&&/^(Arrow|Home|[-+=]$)/.test(e.key))) return;
+    hold(part.classList.contains('chronology')?'timeline':'map');
   }
+  view.addEventListener('pointermove',e=>{
+    if(e.target.closest('.chronology.panning')) hold('timeline');
+  });
   for(const name of ['pointerdown','wheel','keydown','click']) view.addEventListener(name,e=>{
     if(!e.target.closest('.reader,.enlarged')) pause(e);
   },true);
