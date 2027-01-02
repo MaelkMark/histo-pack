@@ -232,7 +232,6 @@ function workbookQuiz(box,e,recordKey,id,occurrence){
     storage.remove();
     root.updateScore?.();
   }
-  area.onchange=invalidate;
   area.oninput=invalidate;
   if(e.mode==='multiple') area.addEventListener('click',ev=>{if(ev.target.matches('.quizChoice')) invalidate()},true);
   const saved=storage.load();

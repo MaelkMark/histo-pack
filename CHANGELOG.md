@@ -4,6 +4,7 @@ This project follows [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+- Fixed: fill-in quizzes in the textbook needed Enter to be pressed twice, and the result of a checked answer disappeared when you left the field.
 - Playing a battle map from its overview now goes to the first step at once.
 - Pressing play with the map's date slider at its very end now starts the playback over at once.
 - Life spans is now at the top of the combined Filters menu shown in narrow windows.
