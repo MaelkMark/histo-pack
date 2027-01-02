@@ -1204,7 +1204,7 @@ const search = label => `<label class="sr">${glass}<input type="search" aria-lab
 const chips = labels => labels.map(label=>`<button disabled class="chip">${label}${down}</button>`).join('');
 const toggle = (label,cls='') => `<button disabled class="switch${cls}"><i></i>${label}</button>`;
 const controls = [
-  chips(tr(['Kategóriák','Országok'],['Categories','Countries']))+toggle(tr('Életrajzi sávok','Life spans')),
+  toggle(tr('Dátumvonal','Date line'))+chips(tr(['Kategóriák','Országok'],['Categories','Countries']))+toggle(tr('Életrajzi sávok','Life spans')),
   chips(tr(['Szerep','Ország','Rendezés: születés'],['Role','Country','Sort: birth'])),
   search(tr('Fogalom keresése','Find term'))+chips([tr('Típus: mind','Type: all')]),
   toggle(tr('Tömör idővonal','Compact timeline'),' compactTimeline')+toggle(tr('Tanulási mód','Study mode'),' study')
@@ -1581,7 +1581,7 @@ function mountTimeline(view,data,compact,select) {
   let visible=groups;
   let width=0;
   const project=t=>(t-left)*width/span;
-  let marked=null, follow=false;
+  let marked=null, follow=false, lineShown=true;
   // The pan that keeps the date line clear of both edges, as far as the ends of the timeline allow.
   function followed(){
     const edge=span*.18;
@@ -1589,7 +1589,7 @@ function mountTimeline(view,data,compact,select) {
   }
   function placeCursor(){
     const x=marked===null||width<1?-1:project(marked);
-    cursor.hidden=x<0||x>width;
+    cursor.hidden=!lineShown||x<0||x>width;
     if(!cursor.hidden) cursor.style.left=(origin+x)+'px';
   }
     const tip=node('div','timeTip');
@@ -1886,6 +1886,8 @@ function mountTimeline(view,data,compact,select) {
       const mark=canvas.querySelector('.mark[data-key="'+key+'"]');
       if(mark) scroller.scrollTop+=mark.getBoundingClientRect().top-scroller.getBoundingClientRect().top-scroller.clientHeight/2;
     },
+    // The timeline still follows the date while the line is hidden.
+    showLine(shown){lineShown=shown;placeCursor()},
     resetView:()=>reset(),
     // Keeps the zoom and pan, and scrolls the marked event's row into sight.
     setCompact(on){
@@ -1932,7 +1934,14 @@ function timelineControls(tools,data,full,resetDemo) {
   reset.setAttribute('aria-label',reset.title);
   const united=dropdown(tr('Szűrők','Filters'),'unified');
   wrapper.append(wide,united,menu);
-  tools.append(reset,wrapper);
+  const line=action(tr('Dátumvonal','Date line'),()=>showLine(line.getAttribute('aria-pressed')!=='true'),'switch');
+  line.prepend(node('i'));
+  function showLine(shown){
+    line.setAttribute('aria-pressed',shown);
+    full.showLine(shown);
+  }
+  line.setAttribute('aria-pressed',true);
+  tools.append(line,reset,wrapper);
   function dropdown(name,id) {
     const button=action(name,()=>open(button,id),'chip '+id+'Filter');
     button.insertAdjacentHTML('beforeend',down);
@@ -2012,6 +2021,7 @@ function timelineControls(tools,data,full,resetDemo) {
     resetDemo();
     filters.forEach(f=>f.off.clear());
     lifespan=false;
+    showLine(true);
     apply();
     full.restore();
   }

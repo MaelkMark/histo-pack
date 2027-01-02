@@ -38,7 +38,7 @@ function mountTimeline(view,data,compact,select) {
   let visible=groups;
   let width=0;
   const project=t=>(t-left)*width/span;
-  let marked=null, follow=false;
+  let marked=null, follow=false, lineShown=true;
   // The pan that keeps the date line clear of both edges, as far as the ends of the timeline allow.
   function followed(){
     const edge=span*.18;
@@ -46,7 +46,7 @@ function mountTimeline(view,data,compact,select) {
   }
   function placeCursor(){
     const x=marked===null||width<1?-1:project(marked);
-    cursor.hidden=x<0||x>width;
+    cursor.hidden=!lineShown||x<0||x>width;
     if(!cursor.hidden) cursor.style.left=(origin+x)+'px';
   }
     const tip=node('div','timeTip');
@@ -343,6 +343,8 @@ function mountTimeline(view,data,compact,select) {
       const mark=canvas.querySelector('.mark[data-key="'+key+'"]');
       if(mark) scroller.scrollTop+=mark.getBoundingClientRect().top-scroller.getBoundingClientRect().top-scroller.clientHeight/2;
     },
+    // The timeline still follows the date while the line is hidden.
+    showLine(shown){lineShown=shown;placeCursor()},
     resetView:()=>reset(),
     // Keeps the zoom and pan, and scrolls the marked event's row into sight.
     setCompact(on){

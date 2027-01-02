@@ -11,7 +11,7 @@ const search = label => `<label class="sr">${glass}<input type="search" aria-lab
 const chips = labels => labels.map(label=>`<button disabled class="chip">${label}${down}</button>`).join('');
 const toggle = (label,cls='') => `<button disabled class="switch${cls}"><i></i>${label}</button>`;
 const controls = [
-  chips(tr(['Kategóriák','Országok'],['Categories','Countries']))+toggle(tr('Életrajzi sávok','Life spans')),
+  toggle(tr('Dátumvonal','Date line'))+chips(tr(['Kategóriák','Országok'],['Categories','Countries']))+toggle(tr('Életrajzi sávok','Life spans')),
   chips(tr(['Szerep','Ország','Rendezés: születés'],['Role','Country','Sort: birth'])),
   search(tr('Fogalom keresése','Find term'))+chips([tr('Típus: mind','Type: all')]),
   toggle(tr('Tömör idővonal','Compact timeline'),' compactTimeline')+toggle(tr('Tanulási mód','Study mode'),' study')

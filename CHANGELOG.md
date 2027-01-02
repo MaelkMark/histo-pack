@@ -4,6 +4,7 @@ This project follows [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+- A new Date line switch on the Timeline tab, on by default. Turn it off to hide the vertical line that marks the date of the map.
 - A new Compact timeline switch on the Textbook tab, on by default. Turn it off to see event labels on the timeline, as on the Timeline tab; the zoom, position and height stay the same.
 - Resume sync, and following the text on the Textbook tab, no longer reset the zoom of the timeline. The highlighted period is centred, and the timeline zooms out only if the period does not fit.
 

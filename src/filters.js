@@ -29,7 +29,14 @@ function timelineControls(tools,data,full,resetDemo) {
   reset.setAttribute('aria-label',reset.title);
   const united=dropdown(tr('Szűrők','Filters'),'unified');
   wrapper.append(wide,united,menu);
-  tools.append(reset,wrapper);
+  const line=action(tr('Dátumvonal','Date line'),()=>showLine(line.getAttribute('aria-pressed')!=='true'),'switch');
+  line.prepend(node('i'));
+  function showLine(shown){
+    line.setAttribute('aria-pressed',shown);
+    full.showLine(shown);
+  }
+  line.setAttribute('aria-pressed',true);
+  tools.append(line,reset,wrapper);
   function dropdown(name,id) {
     const button=action(name,()=>open(button,id),'chip '+id+'Filter');
     button.insertAdjacentHTML('beforeend',down);
@@ -109,6 +116,7 @@ function timelineControls(tools,data,full,resetDemo) {
     resetDemo();
     filters.forEach(f=>f.off.clear());
     lifespan=false;
+    showLine(true);
     apply();
     full.restore();
   }
