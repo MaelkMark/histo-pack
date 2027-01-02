@@ -198,6 +198,14 @@ function mountContent() {
   });
   const mini=mountTimeline(views[3],data,true,key=>openRecord(views[3],key));
   views[3].mini=mini;
+  const compactSwitch=root.querySelector('.compactTimeline');
+  compactSwitch.disabled=false;
+  compactSwitch.setAttribute('aria-pressed',true);
+  compactSwitch.onclick=()=>{
+    const on=compactSwitch.getAttribute('aria-pressed')!=='true';
+    compactSwitch.setAttribute('aria-pressed',on);
+    mini.setCompact(on);
+  };
   // The map reports its date to the timeline above it; the textbook's small timeline shows no date line.
   views[0].timeline=full;
   // Playback: the main tab follows with its article; the textbook stays on the passage being read.

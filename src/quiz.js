@@ -248,7 +248,7 @@ function workbookQuiz(box,e,recordKey,id,occurrence){
 }
 
 function studyTools(view,scroll){
-  const tools=root.querySelectorAll('.tools')[3],toggle=tools.querySelector('.switch');
+  const tools=root.querySelectorAll('.tools')[3],toggle=tools.querySelector('.switch.study');
   const score=node('span','score'),quizzes=[...scroll.querySelectorAll('.quiz')];
   tools.append(score);
   root.updateScore=()=>score.textContent=quizzes.length?tr('Helyes: ','Correct: ')+quizzes.filter(q=>q.dataset.result==='right').length+'/'+quizzes.length:'';

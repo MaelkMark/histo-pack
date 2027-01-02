@@ -8,8 +8,11 @@ function horizontalWheelPixels(e,width) {
 function mountTimeline(view,data,compact,select) {
   const panel=view.querySelector('.strip');
   const chart=node('div','chronology');
-  // The textbook strip is a label-less miniature, except on phones where it opens full size.
-  let mini=compact&&!phone.matches;
+  // The textbook strip is a small excerpt, except on phones where it opens full size.
+  // Compact, it is a miniature: thinner rows and no labels.
+  const excerpt=()=>compact&&!phone.matches;
+  let small=true, mini=false;
+  chart.classList.toggle('excerpt',compact);
   chart.setAttribute('aria-label',timeline);
   const axis=node('div','timeAxis');
   const scroller=node('div','timeRows');
@@ -102,7 +105,7 @@ function mountTimeline(view,data,compact,select) {
   // Phones give the timeline a fixed box; a little vertical scrolling beats an extreme zoom.
   const fitLimit=()=>Math.floor(phone.matches?chart.clientHeight*2:innerHeight*.5);
   function reset(auto=false){
-    if(mini) span=last-first;
+    if(excerpt()) span=last-first;
     left=first;
     forced=true;
     zoomed=false;
@@ -179,7 +182,7 @@ function mountTimeline(view,data,compact,select) {
   function draw(auto=false,resizing=false){
     hide();
     if(!chart.clientWidth) return;
-    mini=compact&&!phone.matches;
+    mini=excerpt()&&small;
     chart.classList.toggle('mini',mini);
     gutter=phone.matches?Math.min(fullGutter,Math.max(96,Math.round(chart.clientWidth*.26))):fullGutter;
     origin=gutter+10;
@@ -191,7 +194,7 @@ function mountTimeline(view,data,compact,select) {
     const laneWidth=scroller.clientWidth;
     width=laneWidth-origin-14;
     if(width<1) return;
-    if(!mini){
+    if(!excerpt()){
       if(!(resizing&&fit) && fit?.key!==width+':'+fitLimit()) fit=fitView();
       // A dragged divider means the reader chose the layout: leave their view alone.
       if(forced || !zoomed && !panel.manualHeight()){
@@ -264,7 +267,11 @@ function mountTimeline(view,data,compact,select) {
     canvas.style.height=y+'px';
     placeCursor();
     scroller.scrollTop=saved;
-    panel.fitContent(y+(mini?64:40),auto,fit?.height);
+    // The textbook section is sized for the miniature, so that showing labels never resizes it.
+    const opening=excerpt()
+      ?visible.reduce((sum,group)=>sum+packLane(group.events,project,width,true,measure).rows*12+2,64)
+      :fit?.height;
+    panel.fitContent(y+(excerpt()?64:40),auto,opening);
   }
   // Finding the best zoom is slow on crowded timelines, so while a window or sidebar edge
   // is being dragged the old zoom is kept and the new one is fitted once it stops.
@@ -315,8 +322,13 @@ function mountTimeline(view,data,compact,select) {
       if(!compact&&!visible.some(group=>group.events.some(e=>e.key===key))) view.closest('#viewer').querySelector('.resetTimeline').click();
       selected=key;
       if(keep) return draw();
-      if(mini) reset();
-      else{
+      if(compact){
+        // The textbook keeps the reader's zoom: centre the highlighted range, zooming out only if it does not fit.
+        const [from,to]=[focus[0],focus[1]+1];
+        if(to-from>span){span=Math.min(last-first,(to-from)*1.1);zoomed=true}
+        left=clamp((from+to-span)/2,first,last-span);
+        draw();
+      }else{
         // Back to the default zoom; pan only if the event would be off screen.
         forced=true;
         zoomed=false;
@@ -330,6 +342,12 @@ function mountTimeline(view,data,compact,select) {
       }
       const mark=canvas.querySelector('.mark[data-key="'+key+'"]');
       if(mark) scroller.scrollTop+=mark.getBoundingClientRect().top-scroller.getBoundingClientRect().top-scroller.clientHeight/2;
+    },
+    resetView:()=>reset(),
+    // Keeps the zoom and pan, and scrolls the marked event's row into sight.
+    setCompact(on){
+      small=on;
+      this.follow(selected);
     },
     filter(next){visible=next;fit=null;scroller.scrollTop=0;draw(true)},
     restore(){

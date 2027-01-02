@@ -112,6 +112,8 @@
   .drawerButtons [aria-expanded=true]{color:var(--person);border-color:var(--brass)}
   /* Floats, so that appearing under a finger it never shifts what was tapped. */
   nav .resumeSync{display:none}
+  /* The phone timeline opens full size, always with labels. */
+  nav .compactTimeline{display:none}
 
   .chronology{touch-action:pan-y}
   @media (prefers-reduced-motion:no-preference){

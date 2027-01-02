@@ -2,6 +2,11 @@
 
 This project follows [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+- A new Compact timeline switch on the Textbook tab, on by default. Turn it off to see event labels on the timeline, as on the Timeline tab; the zoom, position and height stay the same.
+- Resume sync, and following the text on the Textbook tab, no longer reset the zoom of the timeline. The highlighted period is centred, and the timeline zooms out only if the period does not fit.
+
 ## 1.3.0
 
 - The play button now tours the events: the date glides to each one and pauses on it, with its name on the map and its article open. It no longer stops at border changes or event end dates. The speed setting sets the length of the pause.

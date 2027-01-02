@@ -132,6 +132,7 @@ function mountReader(view,scroll,keys,list){
     for(const el of scroll.querySelectorAll('details')) el.open=false;
     root.updateScore();
     go(0);
+    view.mini?.resetView();
     resume.click();
     updateProgress();
   },'chip bookReset');
