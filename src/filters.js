@@ -79,7 +79,11 @@ function timelineControls(tools,data,full,resetDemo) {
       }
       for(const value of [null,...f.values]){
         const row=action(value?value.name:tr('Mind','All'),()=>{
-          if(!value) f.off.clear();
+          // All shows everything, or hides everything when all are already shown.
+          if(!value){
+            if(f.off.size) f.off.clear();
+            else f.values.forEach(v=>f.off.add(v.id));
+          }
           else if(f.off.has(value.id)) f.off.delete(value.id);
           else f.off.add(value.id);
           sync();
