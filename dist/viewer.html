@@ -4690,13 +4690,15 @@ function mapPlayback(data,state,panels,render){
     owner=panel;
     panel.playing(true);
     const campaign=state.limited&&campaignAt(state.day,state);
+    // With the slider at its very end, play starts over at once.
+    const ended=!state.overview&&state.day>=(campaign?campaign.stages.at(-1)[0]:data.last);
     // Outside a campaign or comparison, play tours the events; battle maps inside the text keep their dates.
     // A map without its own timeline (the terms tab) tours the main one.
     const source=!campaign&&!state.compare&&data.edition&&panel.main&&
       (panel.box.closest('article').tour||root.querySelector('#view0').tour);
-    if(source && tour(panel,source)) return;
+    if(source && tour(panel,source,ended)) return;
     const dates=campaign?campaign.stages.map(s=>s[0]):mapDates(data,state.raw);
-    let i=state.overview?0:dates.findIndex(d=>d>state.day);
+    let i=state.overview||ended?0:dates.findIndex(d=>d>state.day);
     if(i<0) i=0;
     function next(){
       if(!panel.box.offsetHeight || document.hidden) return stop();
@@ -4707,15 +4709,16 @@ function mapPlayback(data,state,panels,render){
       if(i===dates.length) stop();
       else timer=setTimeout(next,state.delay);
     }
-    timer=setTimeout(next,state.delay);
+    if(ended) next();
+    else timer=setTimeout(next,state.delay);
   }
   // Glides the date to each event in turn and pauses on it; the playback speed sets the pause.
-  function tour(panel,source){
+  function tour(panel,source,ended){
     const stops=source.events().map(key=>({key,day:state.sceneDay(key)})).sort((a,b)=>a.day.localeCompare(b.day));
     if(!stops.length) return false;
     const at=stops.findIndex(s=>s.key===state.scene?.key && s.day===state.day);
     let i=at<0?stops.findIndex(s=>s.day>state.day):at+1;
-    if(i<0||i===stops.length) i=0;
+    if(ended||i<0||i===stops.length) i=0;
     const hidden=()=>!panel.box.offsetHeight||document.hidden;
     function arrive(){
       const {key}=stops[i++];

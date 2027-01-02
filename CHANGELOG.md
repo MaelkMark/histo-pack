@@ -4,6 +4,7 @@ This project follows [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+- Pressing play with the map's date slider at its very end now starts the playback over at once.
 - Life spans is now at the top of the combined Filters menu shown in narrow windows.
 - The All option in the Categories and Countries filters of the timeline now toggles: it hides everything when all options are already checked, and checks all of them otherwise.
 - A new Date line switch on the Timeline tab, on by default. Turn it off to hide the vertical line that marks the date of the map.
