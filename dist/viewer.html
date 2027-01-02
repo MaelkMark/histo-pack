@@ -4709,7 +4709,8 @@ function mapPlayback(data,state,panels,render){
       if(i===dates.length) stop();
       else timer=setTimeout(next,state.delay);
     }
-    if(ended) next();
+    // Neither the end of the slider nor a campaign overview is a step to pause on.
+    if(ended||state.overview) next();
     else timer=setTimeout(next,state.delay);
   }
   // Glides the date to each event in turn and pauses on it; the playback speed sets the pause.
