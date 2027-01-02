@@ -108,8 +108,15 @@ function mountReader(view,scroll,keys,list){
       const key='event:'+block.dataset.event;
       return {key,link:linksIn(block).find(link=>link.dataset.target===key)};
     };
-    // Nothing has been scrolled past yet.
-    if(scroll.scrollTop<4) return blocks[0]?.dataset.event?named(blocks[0]):null;
+    // At the top of the page, and above the first mention, the first one counts.
+    const opening=()=>{
+      const block=blocks.find(block=>block.dataset.event||linksIn(block).length);
+      if(!block) return null;
+      if(block.dataset.event) return named(block);
+      const links=linksIn(block), link=links.find(el=>inPeriod(el.dataset.target))||links[0];
+      return {key:link.dataset.target,link};
+    };
+    if(scroll.scrollTop<4) return opening();
     let found=null;
     for(const block of blocks){
       if(!(top(block)<=limit)) continue;
@@ -126,7 +133,7 @@ function mountReader(view,scroll,keys,list){
       }
       found={key:link.dataset.target,link};
     }
-    return found;
+    return found||opening();
   }
   function read(){
     if(view.hidden||!scroll.clientHeight) return;
@@ -135,14 +142,15 @@ function mountReader(view,scroll,keys,list){
     reading=found?.key||null;
     const after=reading||(view.readEvent&&'event:'+view.readEvent);
     mark(found?.link);
-    // A map the reader has touched stays as it is while scrolling.
-    if(after&&after!==before&&!touched.map) showScene(after);
+    // Playback has the map to itself: scrolling does not interrupt it.
+    const playing=view.querySelector('.bookMap .mapPlay')?.getAttribute('aria-pressed')==='true';
+    if(after&&after!==before&&!playing) showScene(after);
     view.sideChanged();
   }
   function mark(link){
     driver?.classList.remove('driving');
     driver=link;
-    if(!touched.map) driver?.classList.add('driving');
+    driver?.classList.add('driving');
   }
   function showScene(key){
     // Without map scenes there is no map date, so the timeline takes the event's own.
@@ -210,7 +218,7 @@ function mountReader(view,scroll,keys,list){
     activate(i);
   }
   routes.section=key=>go(keys.indexOf(key));
-  // The map and the timeline stop following separately, each only once the reader touches it.
+  // The map's camera and the timeline's view stop following separately, each only once the reader touches it.
   const touched={map:false,timeline:false};
   view.resumeSync=()=>{
     touched.map=touched.timeline=false;
@@ -252,8 +260,7 @@ function mountReader(view,scroll,keys,list){
   function hold(part){
     touched[part]=true;
     resume.hidden=false;
-    if(part==='map') driver?.classList.remove('driving');
-    else view.mini?.hold(true);
+    if(part==='timeline') view.mini?.hold(true);
   }
   function pause(e){
     const part=e.target.closest('.mapViewport,.chronology');
