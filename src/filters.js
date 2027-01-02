@@ -69,6 +69,7 @@ function timelineControls(tools,data,full,resetDemo) {
     active=button;
     button.setAttribute('aria-expanded','true');
     menu.replaceChildren();
+    if(id==='unified') menu.append(switchButton(true));
     for(const f of filters) {
       if(id!==f.id && id!=='unified') continue;
       if(id==='unified') menu.append(node('div','ey',f.name));
@@ -101,7 +102,6 @@ function timelineControls(tools,data,full,resetDemo) {
       }
       sync();
     }
-    if(id==='unified') menu.append(switchButton(true));
     menu.hidden=false;
     menu.style.right=Math.max(0,wrapper.getBoundingClientRect().right-button.getBoundingClientRect().right)+'px';
   }
